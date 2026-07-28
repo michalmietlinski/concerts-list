@@ -1,0 +1,198 @@
+# Warsaw Concerts Calendar 🎵
+
+A beautiful, interactive concert calendar for Warsaw venues.
+
+## Features
+
+- 🔍 **Smart Search** - Search by artist, genre, or venue
+- 🎪 **Multi-Venue Support** - View concerts from multiple venues in one place
+- 📅 **Calendar View** - Browse concerts by month with interactive calendar
+- 📋 **List View** - Detailed list with all concert information
+- 🏷️ **Filters** - Filter by venue, genre, status, and date range
+- 📱 **Responsive** - Works on desktop, tablet, and mobile
+
+## Quick Start
+
+### Option 1: Open Directly (Easiest)
+Simply open `index.html` in your web browser. The concert data is embedded in JavaScript files to work around CORS restrictions.
+
+### Option 2: Local Development Server (Recommended)
+For the best experience, run a local web server:
+
+**Using Python:**
+```bash
+python -m http.server 8000
+```
+
+**Using Node.js:**
+```bash
+npx serve
+```
+
+Then open http://localhost:8000 in your browser.
+
+### Option 3: Deploy to GitHub Pages
+1. Push this repository to GitHub
+2. Go to Settings → Pages
+3. Select your branch and save
+4. Your site will be live at `https://yourusername.github.io/repo-name/`
+
+## File Structure
+
+```
+concerts/
+├── index.html              # Main HTML page
+├── styles.css              # Styling
+├── app.js                  # Main application logic
+├── data-loader.js          # Data loading (handles CORS)
+├── progresja_concerts.json # Progresja concert data (JSON format)
+├── progresja-data.js       # Progresja concert data (JS format)
+├── hydrozagadka.json       # Hydrozagadka concert data (JSON format)
+├── hydrozagadka-data.js    # Hydrozagadka concert data (JS format)
+├── proxima.json            # Proxima concert data (JSON format)
+├── proxima-data.js         # Proxima concert data (JS format)
+├── chmury.json             # Chmury concert data (JSON format)
+├── chmury-data.js          # Chmury concert data (JS format)
+├── chłodna25.json          # Chłodna25 concert data (JSON format)
+├── chłodna25-data.js       # Chłodna25 concert data (JS format)
+├── niebo.json              # Niebo concert data (JSON format)
+├── niebo-data.js           # Niebo concert data (JS format)
+├── odessa.json             # Odessa concert data (JSON format)
+├── odessa-data.js          # Odessa concert data (JS format)
+├── palladium.json          # Palladium concert data (JSON format)
+├── palladium-data.js       # Palladium concert data (JS format)
+├── spatif.json             # Spatif concert data (JSON format)
+├── spatif-data.js          # Spatif concert data (JS format)
+├── stodoła.json            # Stodoła concert data (JSON format)
+├── stodoła-data.js         # Stodoła concert data (JS format)
+├── torwar.json             # Torwar concert data (JSON format)
+├── torwar-data.js          # Torwar concert data (JS format)
+├── voodoo.json             # Voodoo concert data (JSON format)
+├── voodoo-data.js          # Voodoo concert data (JS format)
+├── hybdrydy.json           # Hybrydy concert data (JSON format)
+├── hybdrydy-data.js        # Hybrydy concert data (JS format)
+├── lotnisko-bemowo.json    # Lotnisko Bemowo concert data (JSON format)
+├── lotnisko-bemowo-data.js # Lotnisko Bemowo concert data (JS format)
+├── narodowy.json           # Stadion Narodowy concert data (JSON format)
+├── narodowy-data.js        # Stadion Narodowy concert data (JS format)
+├── tor-sluzewiec.json      # Tor Służewiec concert data (JSON format)
+├── tor-sluzewiec-data.js   # Tor Służewiec concert data (JS format)
+├── bardzo-bardzo.json      # Bardzo Bardzo concert data (JSON format)
+├── bardzo-bardzo-data.js   # Bardzo Bardzo concert data (JS format)
+├── klub-potok.json         # Klub Potok concert data (JSON format)
+├── klub-potok-data.js      # Klub Potok concert data (JS format)
+├── plac-defilad.json       # Plac Defilad concert data (JSON format)
+├── plac-defilad-data.js    # Plac Defilad concert data (JS format)
+├── arena-ursynow.json      # Arena Ursynow concert data (JSON format)
+├── arena-ursynow-data.js   # Arena Ursynow concert data (JS format)
+├── bulwary-wislane.json    # Bułwary Wiślane concert data (JSON format)
+├── bulwary-wislane-data.js # Bułwary Wiślane concert data (JS format)
+├── koneser.json            # Koneser concert data (JSON format)
+├── koneser-data.js         # Koneser concert data (JS format)
+├── mlodsza-siostra.json    # Młodsza Siostra concert data (JSON format)
+├── mlodsza-siostra-data.js # Młodsza Siostra concert data (JS format)
+├── nowy-swiat-muzyki.json  # Nowy Świat Muzyki concert data (JSON format)
+├── nowy-swiat-muzyki-data.js # Nowy Świat Muzyki concert data (JS format)
+├── park-sowinskiego.json   # Park Sowińskiego concert data (JSON format)
+├── park-sowinskiego-data.js # Park Sowińskiego concert data (JS format)
+├── roma.json               # Roma concert data (JSON format)
+├── roma-data.js            # Roma concert data (JS format)
+├── studio-lutoslawskiego.json # Studio Lutosławskiego concert data (JSON format)
+├── studio-lutoslawskiego-data.js # Studio Lutosławskiego concert data (JS format)
+├── cos-torwar-2.json       # COŚ Torwar 2 concert data (JSON format)
+├── cos-torwar-2-data.js    # COŚ Torwar 2 concert data (JS format)
+├── park-szczesliwicki.json # Park Szczęśliwicki concert data (JSON format)
+├── park-szczesliwicki-data.js # Park Szczęśliwicki concert data (JS format)
+├── praga-centrum.json      # Praga Centrum concert data (JSON format)
+├── praga-centrum-data.js   # Praga Centrum concert data (JS format)
+├── prom-kultury.json       # Prom Kultury concert data (JSON format)
+├── prom-kultury-data.js    # Prom Kultury concert data (JS format)
+└── README.md               # This file
+```
+
+## Adding New Venues
+
+When you create a new venue JSON file, you need to convert it to JavaScript format for local file:// usage:
+
+**PowerShell:**
+```powershell
+echo "window.VENUE_NAME_DATA = " > venue-name-data.js
+Get-Content venue-name.json | Add-Content venue-name-data.js
+echo ";" | Add-Content venue-name-data.js
+```
+
+**Or one-liner:**
+```powershell
+powershell "echo 'window.VENUE_NAME_DATA = ' > venue-name-data.js; Get-Content venue-name.json | Add-Content venue-name-data.js; echo ';' | Add-Content venue-name-data.js"
+```
+
+Then update two files:
+
+1. **data-loader.js** - Add your venue data variable:
+```javascript
+if (window.VENUE_NAME_DATA) {
+    console.log('Loaded Venue Name data');
+    datasets.push(window.VENUE_NAME_DATA);
+}
+```
+
+2. **index.html** - Add the script tag before `data-loader.js`:
+```html
+<script src="venue-name-data.js"></script>
+```
+
+That's it! The app will automatically merge and display concerts from all venues.
+
+## JSON Structure
+
+Each venue JSON file should follow this structure:
+
+```json
+{
+  "venue": {
+    "name": "Venue Name",
+    "location": "Warsaw, Poland",
+    "address": "Full Address",
+    "website": "https://venue-website.com"
+  },
+  "concerts": [
+    {
+      "id": 1,
+      "name": "Artist Name",
+      "date": "2026-07-28",
+      "time": "20:00",
+      "venue": "Stage Name",
+      "genre": ["Rock", "Alternative"],
+      "status": "on_sale",
+      "tags": ["recommended"],
+      "url": "https://venue.com/event-link",
+      "priceFrom": "100 PLN"
+    }
+  ]
+}
+```
+
+## Technologies Used
+
+- Vanilla JavaScript (no frameworks)
+- CSS3 with modern features
+- Google Fonts (Poppins & Inter)
+- Responsive design with CSS Grid and Flexbox
+
+## Browser Compatibility
+
+- Chrome/Edge 90+
+- Firefox 88+
+- Safari 14+
+
+## CORS Note
+
+When opening `index.html` directly from your file system (`file://` protocol), browsers block fetch requests for security. This project includes `progresja-data.js` which embeds the JSON data as JavaScript to work around this limitation. When deployed to a web server or GitHub Pages, it will use the JSON files directly.
+
+## License
+
+This is a personal project for tracking concerts in Warsaw.
+
+## Credits
+
+Data sourced from official venue websites and event pages.

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warsaw Concerts Calendar</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-gradient"></div>
+
+    <main class="container">
+        <!-- Controls Section -->
+        <section class="controls">
+            <!-- Basket Mode Indicator -->
+            <div id="basketModeIndicator" class="basket-mode-indicator" style="display: none;">
+                <div class="basket-mode-content">
+                    <span class="basket-mode-icon">🎫</span>
+                    <span class="basket-mode-text">
+                        <strong>Basket Mode:</strong> Showing <span id="basketModeCount">0</span> selected concerts
+                    </span>
+                </div>
+                <button id="exitBasketMode" class="basket-mode-exit">
+                    View All Concerts
+                </button>
+            </div>
+            
+            <div class="filters-container">
+                <div class="filters-header">
+                    <button id="clearFiltersBtn" class="clear-filters-btn" style="display: none;">Clear All</button>
+                </div>
+                
+                <div class="filters">
+                    <div class="filter-group filter-search">
+                        <label for="searchInput">🔍 General search</label>
+                        <input type="text" id="searchInput" placeholder="Search artists, genres, venues..." />
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="venueFilter">🎪 Venue</label>
+                        <select id="venueFilter">
+                            <option value="">All Venues</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="dateFilter">📅 Date Range</label>
+                        <select id="dateFilter">
+                            <option value="">All Dates</option>
+                            <option value="today">Today</option>
+                            <option value="this_week">This Week</option>
+                            <option value="this_month">This Month</option>
+                            <option value="next_month">Next Month</option>
+                            <option value="custom">Custom Range</option>
+                        </select>
+                    </div>
+
+                    <div id="customDateRange" class="filter-group custom-date-inputs" style="display: none;">
+                        <div class="date-input-wrapper">
+                            <label for="dateFrom">From</label>
+                            <input type="date" id="dateFrom" />
+                        </div>
+                        <div class="date-input-wrapper">
+                            <label for="dateTo">To</label>
+                            <input type="date" id="dateTo" />
+                        </div>
+                    </div>
+                </div>
+                
+                <button id="moreFiltersToggle" class="more-filters-toggle">
+                    <span class="toggle-icon">▼</span> More Filters
+                </button>
+                
+                <div id="moreFiltersSection" class="more-filters" style="display: none;">
+                    <div class="filters">
+                        <div class="filter-group" style="flex: 100%; width: 100%;">
+                            <label>🎵 Genre</label>
+                            <select id="genreFilter" class="genre-select">
+                                <option value="">+ Add genre...</option>
+                            </select>
+                            <div id="genrePills" class="genre-pills"></div>
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="statusFilter">📊 Status</label>
+                            <select id="statusFilter">
+                                <option value="">All</option>
+                                <option value="on_sale">On Sale</option>
+                                <option value="sold_out">Sold Out</option>
+                                <option value="cancelled">Cancelled</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Content View Wrapper -->
+        <div class="content-view-wrapper">
+            <!-- View Controls Bar -->
+            <div class="view-controls-bar">
+                <!-- Results Count -->
+                <div class="results-overlay">
+                    <p id="resultsCount">Loading concerts...</p>
+                </div>
+
+                <!-- View Toggle -->
+                <div class="view-toggle-overlay">
+                    <button id="listViewBtn" class="active">
+                        <span class="button-icon">📋</span>
+                        <span>List View</span>
+                    </button>
+                    <button id="calendarViewBtn">
+                        <span class="button-icon">📅</span>
+                        <span>Calendar</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- List View -->
+            <section id="listView" class="concerts-list">
+            <!-- Concert cards will be inserted here -->
+        </section>
+
+        <!-- Calendar View -->
+        <section id="calendarView" class="calendar-container" style="display: none;">
+            <div class="calendar-header">
+                <button id="prevMonth">‹</button>
+                <h2 id="currentMonth"></h2>
+                <button id="nextMonth">›</button>
+            </div>
+            <div class="calendar-grid" id="calendarGrid">
+                <!-- Calendar will be inserted here -->
+            </div>
+            <div id="calendarEvents" class="calendar-events">
+                <!-- Selected day events will appear here -->
+            </div>
+        </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Data sources: Multiple venues in Warsaw</p>
+            <p>Last updated: <span id="lastUpdated"></span></p>
+        </div>
+    </footer>
+
+    <!-- Date Filter Modal -->
+    <div id="dateFilterModal" class="date-modal" style="display: none;">
+        <div class="date-modal-content">
+            <h3 id="dateModalTitle">Show events for this date?</h3>
+            <div class="date-modal-buttons">
+                <button id="dateModalFilter" class="modal-btn modal-btn-primary">Filter in this window</button>
+                <button id="dateModalNewTab" class="modal-btn modal-btn-secondary">Open in new tab</button>
+                <button id="dateModalCancel" class="modal-btn modal-btn-cancel">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Genre Filter Modal -->
+    <div id="genreFilterModal" class="date-modal" style="display: none;">
+        <div class="date-modal-content">
+            <h3 id="genreModalTitle">Filter by this genre?</h3>
+            <div class="date-modal-buttons">
+                <button id="genreModalAdd" class="modal-btn modal-btn-primary">Add to current filters</button>
+                <button id="genreModalNewTab" class="modal-btn modal-btn-secondary">Open in new tab</button>
+                <button id="genreModalCancel" class="modal-btn modal-btn-cancel">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Venue Filter Modal -->
+    <div id="venueFilterModal" class="date-modal" style="display: none;">
+        <div class="date-modal-content">
+            <h3 id="venueModalTitle">Filter by this venue?</h3>
+            <div class="date-modal-buttons">
+                <button id="venueModalFilter" class="modal-btn modal-btn-primary">Filter in this window</button>
+                <button id="venueModalNewTab" class="modal-btn modal-btn-secondary">Open in new tab</button>
+                <button id="venueModalCancel" class="modal-btn modal-btn-cancel">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Basket Panel -->
+    <div id="basketPanel" class="basket-panel">
+        <div class="basket-header">
+            <h4>
+                <span class="basket-icon">🎫</span>
+                <span>My Basket</span>
+                <span class="basket-count" id="basketCount">0</span>
+            </h4>
+            <button id="basketToggle" class="basket-toggle">▼</button>
+        </div>
+        <div id="basketContent" class="basket-content" style="display: none;">
+            <div id="basketItems" class="basket-items">
+                <!-- Selected concerts will appear here -->
+            </div>
+            <div class="basket-actions">
+                <button id="shareBasketBtn" class="basket-action-btn">
+                    <span>📋</span> Copy Share Link
+                </button>
+                <button id="clearBasketBtn" class="basket-action-btn basket-clear">
+                    <span>🗑️</span> Clear All
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Load concert data (works around CORS for local file:// usage) -->
+    <script src="progresja-data.js"></script>
+    <script src="hydrozagadka-data.js"></script>
+    <script src="proxima-data.js"></script>
+    <script src="chmury-data.js"></script>
+    <script src="chłodna25-data.js"></script>
+    <script src="niebo-data.js"></script>
+    <script src="odessa-data.js"></script>
+    <script src="palladium-data.js"></script>
+    <script src="spatif-data.js"></script>
+    <script src="stodoła-data.js"></script>
+    <script src="torwar-data.js"></script>
+    <script src="voodoo-data.js"></script>
+    <script src="hybdrydy-data.js"></script>
+    <script src="lotnisko-bemowo-data.js"></script>
+    <script src="narodowy-data.js"></script>
+    <script src="tor-sluzewiec-data.js"></script>
+    <script src="bardzo-bardzo-data.js"></script>
+    <script src="klub-potok-data.js"></script>
+    <script src="plac-defilad-data.js"></script>
+    <script src="arena-ursynow-data.js"></script>
+    <script src="bulwary-wislane-data.js"></script>
+    <script src="koneser-data.js"></script>
+    <script src="mlodsza-siostra-data.js"></script>
+    <script src="nowy-swiat-muzyki-data.js"></script>
+    <script src="park-sowinskiego-data.js"></script>
+    <script src="roma-data.js"></script>
+    <script src="studio-lutoslawskiego-data.js"></script>
+    <script src="cos-torwar-2-data.js"></script>
+    <script src="park-szczesliwicki-data.js"></script>
+    <script src="praga-centrum-data.js"></script>
+    <script src="prom-kultury-data.js"></script>
+    <script src="data-loader.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
