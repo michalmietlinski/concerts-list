@@ -8,6 +8,11 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Leaflet CSS for Map View -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+     crossorigin=""/>
 </head>
 <body>
     <div class="background-gradient"></div>
@@ -118,6 +123,10 @@
                         <span class="button-icon">📅</span>
                         <span>Calendar</span>
                     </button>
+                    <button id="mapViewBtn">
+                        <span class="button-icon">🗺️</span>
+                        <span>Map</span>
+                    </button>
                 </div>
             </div>
 
@@ -139,6 +148,29 @@
             <div id="calendarEvents" class="calendar-events">
                 <!-- Selected day events will appear here -->
             </div>
+        </section>
+
+        <!-- Map View -->
+        <section id="mapView" class="map-container" style="display: none;">
+            <div class="map-controls">
+                <div class="map-date-scroller">
+                    <button id="mapPrevDate" class="map-date-nav" aria-label="Previous day">◀</button>
+                    <div class="map-current-date">
+                        <div class="map-date-display" id="mapDateDisplay">All Dates</div>
+                        <div class="map-date-options">
+                            <button class="map-date-preset" data-preset="today">Today</button>
+                            <button class="map-date-preset" data-preset="this_week">This Week</button>
+                            <button class="map-date-preset" data-preset="this_month">This Month</button>
+                            <button class="map-date-preset" data-preset="all">All Dates</button>
+                        </div>
+                    </div>
+                    <button id="mapNextDate" class="map-date-nav" aria-label="Next day">▶</button>
+                </div>
+                <div class="map-info">
+                    <span id="mapEventCount">Loading...</span>
+                </div>
+            </div>
+            <div id="map" class="map"></div>
         </section>
         </div>
     </main>
@@ -176,8 +208,22 @@
 
     <!-- Venue Filter Modal -->
     <div id="venueFilterModal" class="date-modal" style="display: none;">
-        <div class="date-modal-content">
+        <div class="date-modal-content venue-modal-content">
             <h3 id="venueModalTitle">Filter by this venue?</h3>
+            <div id="venueDetails" class="venue-details">
+                <div class="venue-detail-item">
+                    <span class="venue-detail-label">📍 Address:</span>
+                    <span id="venueAddress" class="venue-detail-value"></span>
+                </div>
+                <div class="venue-detail-item">
+                    <span class="venue-detail-label">🌐 Website:</span>
+                    <a id="venueWebsite" class="venue-detail-link" target="_blank" rel="noopener noreferrer"></a>
+                </div>
+                <div class="venue-detail-item">
+                    <span class="venue-detail-label">🗺️ Coordinates:</span>
+                    <a id="venueCoordinates" class="venue-detail-link" target="_blank" rel="noopener noreferrer"></a>
+                </div>
+            </div>
             <div class="date-modal-buttons">
                 <button id="venueModalFilter" class="modal-btn modal-btn-primary">Filter in this window</button>
                 <button id="venueModalNewTab" class="modal-btn modal-btn-secondary">Open in new tab</button>
@@ -243,7 +289,25 @@
     <script src="park-szczesliwicki-data.js"></script>
     <script src="praga-centrum-data.js"></script>
     <script src="prom-kultury-data.js"></script>
+    <script src="expoxxi-data.js"></script>
+    <script src="ptak-expo-data.js"></script>
+    <script src="global-expo-data.js"></script>
+    <script src="hala-kolo-data.js"></script>
+    <script src="hala-reduta-data.js"></script>
+    <script src="hala-ursynow-data.js"></script>
+    <script src="pkin-data.js"></script>
+    <script src="elektrownia-powisle-data.js"></script>
+    <script src="soho-factory-data.js"></script>
+    <script src="iluzjon-data.js"></script>
+    <script src="polin-data.js"></script>
+    
+    <!-- Leaflet JS for Map View -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+     integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+     crossorigin=""></script>
+    
     <script src="data-loader.js"></script>
     <script src="app.js"></script>
+    <script src="map.js"></script>
 </body>
 </html>

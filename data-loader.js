@@ -160,6 +160,61 @@ async function loadConcertData() {
         datasets.push(window.PROM_KULTURY_DATA);
     }
     
+    if (window.EXPOXXI_DATA) {
+        console.log('Loaded EXPO XXI data');
+        datasets.push(window.EXPOXXI_DATA);
+    }
+    
+    if (window.PTAK_EXPO_DATA) {
+        console.log('Loaded PTAK Expo data');
+        datasets.push(window.PTAK_EXPO_DATA);
+    }
+    
+    if (window.GLOBAL_EXPO_DATA) {
+        console.log('Loaded Global Expo data');
+        datasets.push(window.GLOBAL_EXPO_DATA);
+    }
+    
+    if (window.HALA_KOLO_DATA) {
+        console.log('Loaded Hala Koło data');
+        datasets.push(window.HALA_KOLO_DATA);
+    }
+    
+    if (window.HALA_REDUTA_DATA) {
+        console.log('Loaded Hala Reduta data');
+        datasets.push(window.HALA_REDUTA_DATA);
+    }
+    
+    if (window.HALA_URSYNOW_DATA) {
+        console.log('Loaded Hala Ursynów data');
+        datasets.push(window.HALA_URSYNOW_DATA);
+    }
+    
+    if (window.PKIN_DATA) {
+        console.log('Loaded PKiN data');
+        datasets.push(window.PKIN_DATA);
+    }
+    
+    if (window.ELEKTROWNIA_POWISLE_DATA) {
+        console.log('Loaded Elektrownia Powiśle data');
+        datasets.push(window.ELEKTROWNIA_POWISLE_DATA);
+    }
+    
+    if (window.SOHO_FACTORY_DATA) {
+        console.log('Loaded Soho Factory data');
+        datasets.push(window.SOHO_FACTORY_DATA);
+    }
+    
+    if (window.ILUZJON_DATA) {
+        console.log('Loaded Iluzjon data');
+        datasets.push(window.ILUZJON_DATA);
+    }
+    
+    if (window.POLIN_DATA) {
+        console.log('Loaded POLIN data');
+        datasets.push(window.POLIN_DATA);
+    }
+    
     // If we have embedded data, use it
     if (datasets.length > 0) {
         console.log(`Using ${datasets.length} embedded venue dataset(s)`);
@@ -198,7 +253,18 @@ async function loadConcertData() {
         'cos-torwar-2.json',
         'park-szczesliwicki.json',
         'praga-centrum.json',
-        'prom-kultury.json'
+        'prom-kultury.json',
+        'expoxxi.json',
+        'ptak-expo.json',
+        'global-expo.json',
+        'hala-kolo.json',
+        'hala-reduta.json',
+        'hala-ursynow.json',
+        'pkin.json',
+        'elektrownia-powisle.json',
+        'soho-factory.json',
+        'iluzjon.json',
+        'polin.json'
     ];
     
     for (const file of jsonFiles) {

@@ -6,8 +6,9 @@ let selectedCalendarDate = null;
 let selectedGenres = [];
 let basket = new Set();
 let isBasketMode = false;
+let allVenues = [];
 
-// Venue code mapping for compact URLs (01-31)
+// Venue code mapping for compact URLs (01-39)
 const VENUE_CODES = {
     'Progresja Music Club': '01',
     'Hydrozagadka': '02',
@@ -39,7 +40,18 @@ const VENUE_CODES = {
     'Coś Torwar 2': '28',
     'Park Szczęśliwicki': '29',
     'Praga Centrum': '30',
-    'Prom Kultury Saska Kępa': '31'
+    'Prom Kultury Saska Kępa': '31',
+    'EXPO XXI': '32',
+    'PTAK Expo': '33',
+    'Global Expo': '34',
+    'Hala Koło': '35',
+    'Hala Reduta Banku Polskiego': '36',
+    'Hala Ursynów': '37',
+    'Pałac Kultury i Nauki': '38',
+    'Elektrownia Powiśle': '39',
+    'Soho Factory': '40',
+    'Kino Iluzjon – Filmoteka Narodowa': '41',
+    'Muzeum Historii Żydów Polskich POLIN': '42'
 };
 
 // Reverse mapping: code to venue name
@@ -77,6 +89,54 @@ function findConcertById(venueCode, concertId) {
     );
 }
 
+// Generate Google Calendar URL for event
+function getGoogleCalendarUrl(concert) {
+    const startDate = new Date(concert.date);
+    
+    // If time is available, parse it (format: "19:00" or "TBA")
+    if (concert.time && concert.time !== 'TBA') {
+        const [hours, minutes] = concert.time.split(':');
+        startDate.setHours(parseInt(hours), parseInt(minutes), 0);
+    } else {
+        // Default to 20:00 if no time specified
+        startDate.setHours(20, 0, 0);
+    }
+    
+    // End time: 3 hours after start
+    const endDate = new Date(startDate);
+    endDate.setHours(endDate.getHours() + 3);
+    
+    // Format dates for Google Calendar (YYYYMMDDTHHMMSS)
+    const formatGoogleDate = (date) => {
+        return date.getFullYear() + 
+               String(date.getMonth() + 1).padStart(2, '0') + 
+               String(date.getDate()).padStart(2, '0') + 
+               'T' + 
+               String(date.getHours()).padStart(2, '0') + 
+               String(date.getMinutes()).padStart(2, '0') + 
+               String(date.getSeconds()).padStart(2, '0');
+    };
+    
+    const title = concert.name + (concert.tour ? ` - ${concert.tour}` : '');
+    const location = concert.venueName;
+    const details = [
+        concert.supportActs ? `Support: ${concert.supportActs.join(', ')}` : '',
+        concert.genre ? `Genre: ${concert.genre.join(', ')}` : '',
+        concert.priceFrom ? `Price from: ${concert.priceFrom}` : '',
+        concert.url ? `More info: ${concert.url}` : ''
+    ].filter(Boolean).join('\n');
+    
+    const params = new URLSearchParams({
+        action: 'TEMPLATE',
+        text: title,
+        dates: `${formatGoogleDate(startDate)}/${formatGoogleDate(endDate)}`,
+        location: location,
+        details: details
+    });
+    
+    return `https://calendar.google.com/calendar/render?${params.toString()}`;
+}
+
 // Initialize the application
 async function init() {
     await loadAllConcerts();
@@ -98,17 +158,25 @@ async function loadAllConcerts() {
         console.log('Loaded data:', results);
         
         allConcerts = [];
+        allVenues = [];
         results.forEach((data) => {
-            if (data && data.concerts) {
-                console.log(`Loading ${data.concerts.length} concerts from ${data.venue.name}`);
-                // Add venue information to each concert
-                const concerts = data.concerts.map(concert => ({
-                    ...concert,
-                    venueName: data.venue.name,
-                    venueAddress: data.venue.address,
-                    venueWebsite: data.venue.website
-                }));
-                allConcerts.push(...concerts);
+            if (data && data.venue) {
+                // Store full venue information
+                allVenues.push(data.venue);
+                
+                if (data.concerts && data.concerts.length > 0) {
+                    console.log(`Loading ${data.concerts.length} concerts from ${data.venue.name}`);
+                    // Add venue information to each concert
+                    const concerts = data.concerts.map(concert => ({
+                        ...concert,
+                        venueName: data.venue.name,
+                        venueAddress: data.venue.address,
+                        venueWebsite: data.venue.website
+                    }));
+                    allConcerts.push(...concerts);
+                } else {
+                    console.log(`No concerts loaded from ${data.venue.name}`);
+                }
             }
         });
 
@@ -127,15 +195,16 @@ async function loadAllConcerts() {
 
 // Populate filter dropdowns
 function populateFilters() {
-    const venues = [...new Set(allConcerts.map(c => c.venueName))].sort();
+    // Use all venues, not just those with concerts
+    const venueNames = [...new Set([...allVenues.map(v => v.name), ...allConcerts.map(c => c.venueName)])].sort();
     window.allGenres = [...new Set(allConcerts.flatMap(c => c.genre || []))].sort();
 
     const venueFilter = document.getElementById('venueFilter');
 
-    venues.forEach(venue => {
+    venueNames.forEach(venueName => {
         const option = document.createElement('option');
-        option.value = venue;
-        option.textContent = venue;
+        option.value = venueName;
+        option.textContent = venueName;
         venueFilter.appendChild(option);
     });
     
@@ -282,6 +351,9 @@ function openInNewTab(dateStr) {
 
 // Filter by venue (quick filter from card click) - Show modal
 function filterByVenue(venueName) {
+    // Find venue data
+    const venueData = allVenues.find(v => v.name === venueName);
+    
     // Show custom modal
     const modal = document.getElementById('venueFilterModal');
     const modalTitle = document.getElementById('venueModalTitle');
@@ -289,7 +361,33 @@ function filterByVenue(venueName) {
     const newTabBtn = document.getElementById('venueModalNewTab');
     const cancelBtn = document.getElementById('venueModalCancel');
     
-    modalTitle.textContent = `Filter by ${venueName}?`;
+    modalTitle.textContent = venueName;
+    
+    // Populate venue details
+    if (venueData) {
+        document.getElementById('venueAddress').textContent = venueData.address || 'N/A';
+        
+        const websiteLink = document.getElementById('venueWebsite');
+        if (venueData.website) {
+            websiteLink.href = venueData.website;
+            websiteLink.textContent = venueData.website.replace(/^https?:\/\//, '');
+            websiteLink.style.display = 'inline';
+        } else {
+            websiteLink.style.display = 'none';
+        }
+        
+        const coordLink = document.getElementById('venueCoordinates');
+        if (venueData.coordinates && venueData.coordinates.latitude && venueData.coordinates.longitude) {
+            const lat = venueData.coordinates.latitude;
+            const lon = venueData.coordinates.longitude;
+            coordLink.href = `https://www.google.com/maps?q=${lat},${lon}`;
+            coordLink.textContent = `${lat.toFixed(6)}, ${lon.toFixed(6)}`;
+            coordLink.style.display = 'inline';
+        } else {
+            coordLink.style.display = 'none';
+        }
+    }
+    
     modal.style.display = 'flex';
     
     // Remove any existing event listeners
@@ -559,6 +657,7 @@ function setupEventListeners() {
 
     document.getElementById('listViewBtn').addEventListener('click', () => switchView('list'));
     document.getElementById('calendarViewBtn').addEventListener('click', () => switchView('calendar'));
+    document.getElementById('mapViewBtn').addEventListener('click', () => switchView('map'));
 
     document.getElementById('prevMonth').addEventListener('click', () => changeMonth(-1));
     document.getElementById('nextMonth').addEventListener('click', () => changeMonth(1));
@@ -612,6 +711,15 @@ function applyFilters() {
     const dateFilter = document.getElementById('dateFilter').value;
 
     filteredConcerts = allConcerts.filter(concert => {
+        // Filter out past events (before today)
+        const today = new Date();
+        today.setHours(0, 0, 0, 0);
+        const concertDate = new Date(concert.date);
+        concertDate.setHours(0, 0, 0, 0);
+        if (concertDate < today) {
+            return false;
+        }
+        
         // Basket mode: only show selected concerts
         if (isBasketMode) {
             const concertId = getConcertId(concert);
@@ -650,8 +758,10 @@ function applyFilters() {
     
     if (currentView === 'list') {
         renderConcertsList();
-    } else {
+    } else if (currentView === 'calendar') {
         renderCalendar();
+    } else if (currentView === 'map') {
+        updateMapMarkers();
     }
 }
 
@@ -722,25 +832,40 @@ function switchView(view, shouldRender = true) {
     
     const listViewBtn = document.getElementById('listViewBtn');
     const calendarViewBtn = document.getElementById('calendarViewBtn');
+    const mapViewBtn = document.getElementById('mapViewBtn');
     const listView = document.getElementById('listView');
     const calendarView = document.getElementById('calendarView');
+    const mapView = document.getElementById('mapView');
+
+    // Remove active class from all buttons
+    listViewBtn.classList.remove('active');
+    calendarViewBtn.classList.remove('active');
+    mapViewBtn.classList.remove('active');
+    
+    // Hide all views
+    listView.style.display = 'none';
+    calendarView.style.display = 'none';
+    mapView.style.display = 'none';
 
     if (view === 'list') {
         listViewBtn.classList.add('active');
-        calendarViewBtn.classList.remove('active');
         listView.style.display = 'grid';
-        calendarView.style.display = 'none';
         if (shouldRender) {
             renderConcertsList();
             serializeFiltersToURL();
         }
-    } else {
+    } else if (view === 'calendar') {
         calendarViewBtn.classList.add('active');
-        listViewBtn.classList.remove('active');
-        listView.style.display = 'none';
         calendarView.style.display = 'block';
         if (shouldRender) {
             renderCalendar();
+            serializeFiltersToURL();
+        }
+    } else if (view === 'map') {
+        mapViewBtn.classList.add('active');
+        mapView.style.display = 'block';
+        if (shouldRender) {
+            initMap();
             serializeFiltersToURL();
         }
     }
@@ -846,7 +971,12 @@ function createConcertCard(concert, isToday = false) {
                 </div>
                 
                 <div class="concert-right">
-                    ${concert.url ? `<a href="${concert.url}" target="_blank" class="concert-link">View Details</a>` : ''}
+                    <div class="concert-actions">
+                        <a href="${getGoogleCalendarUrl(concert)}" target="_blank" class="add-to-calendar-btn" title="Add to Google Calendar">
+                            📅 Add to Calendar
+                        </a>
+                        ${concert.url ? `<a href="${concert.url}" target="_blank" class="concert-link">View Details</a>` : ''}
+                    </div>
                     ${price ? `<div class="concert-price-inline">${price}</div>` : ''}
                     ${genres ? `<div class="concert-genres">${genres}</div>` : ''}
                 </div>
@@ -901,6 +1031,11 @@ function updateBasketUI() {
             </div>
         `;
     }).join('');
+    
+    // Update map popup checkboxes if map view is active
+    if (typeof updateMapPopupCheckboxes === 'function') {
+        updateMapPopupCheckboxes();
+    }
 }
 
 function removeFromBasket(concertId) {
@@ -910,6 +1045,11 @@ function removeFromBasket(concertId) {
     if (checkbox) {
         checkbox.checked = false;
     }
+    // Update map popup checkboxes
+    const mapCheckbox = document.querySelector(`.map-popup-checkbox[data-concert-id="${concertId}"]`);
+    if (mapCheckbox) {
+        mapCheckbox.checked = false;
+    }
     updateBasketUI();
     serializeBasketToURL();
 }
@@ -918,6 +1058,7 @@ function clearBasket() {
     basket.clear();
     // Update all checkboxes
     document.querySelectorAll('.concert-checkbox').forEach(cb => cb.checked = false);
+    document.querySelectorAll('.map-popup-checkbox').forEach(cb => cb.checked = false);
     updateBasketUI();
     serializeBasketToURL();
 }

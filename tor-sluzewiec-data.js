@@ -1,4 +1,4 @@
-﻿window.TOR_SLUZEWIEC_DATA = {
+window.TOR_SLUZEWIEC_DATA = {
   "venue": {
     "name": "Tor Wyścigów Konnych Służewiec",
     "location": "Warsaw, Poland",
@@ -93,6 +93,76 @@
       "url": "https://orangewarsawfestival.pl",
       "organizer": "Alter Art",
       "organizerWebsite": "https://alterart.pl"
+    },
+    {
+      "id": 6,
+      "name": "Służewiec Auto Classic & Custom Festival 2026",
+      "tour": "Classic Cars Warsaw 2026",
+      "date": "2026-08-22",
+      "time": "10:00",
+      "venue": "Tor Służewiec – Tereny Zielone & Hipodrom",
+      "genre": ["Automotive", "Exhibition", "Retro Festival"],
+      "status": "on_sale",
+      "tags": ["automotive", "classic-cars", "vintage", "sluzewiec", "outdoor"],
+      "url": "https://torsluzewiec.pl/wydarzenia/auto-classic-2026",
+      "organizer": "Tor Wyścigów Konnych Służewiec & Classic Club",
+      "organizerWebsite": "https://torsluzewiec.pl"
+    },
+    {
+      "id": 7,
+      "name": "Wielka Warszawska Giełda Staroci i Antyków na Służewcu",
+      "tour": "Edycja Wrześniowa 2026",
+      "date": "2026-09-13",
+      "time": "08:00",
+      "venue": "Tor Służewiec – Trybuna II (Gospodarcza)",
+      "genre": ["Fair", "Antiques", "Vintage"],
+      "status": "on_sale",
+      "tags": ["antiques", "vintage", "fair", "flea-market"],
+      "url": "https://torsluzewiec.pl/wydarzenia/gielda-staroci-2026",
+      "organizer": "Warsaw Antique Association",
+      "organizerWebsite": "https://torsluzewiec.pl"
+    },
+    {
+      "id": 8,
+      "name": "Warsaw Craft Beer & Street Food Festival na Służewcu",
+      "tour": "Autumn Edition 2026",
+      "date": "2026-10-10",
+      "time": "11:00",
+      "venue": "Tor Służewiec – Parki & Tereny Zielone",
+      "genre": ["Gastronomy", "Festival", "Live Music"],
+      "status": "on_sale",
+      "tags": ["craft-beer", "street-food", "festival", "outdoor"],
+      "url": "https://torsluzewiec.pl/wydarzenia/craft-beer-fest-2026",
+      "organizer": "Craft Events Poland",
+      "organizerWebsite": "https://torsluzewiec.pl"
+    },
+    {
+      "id": 9,
+      "name": "Służewiec Cross Country Run & Obstacle Challenge",
+      "tour": "Warsaw Run Series 2026",
+      "date": "2026-10-25",
+      "time": "09:00",
+      "venue": "Tor Służewiec – Parki & Tereny Zielone",
+      "genre": ["Sports Event", "Running", "Family"],
+      "status": "on_sale",
+      "tags": ["sports", "running", "obstacle-run", "family"],
+      "url": "https://torsluzewiec.pl/wydarzenia/cross-country-run-2026",
+      "organizer": "Warsaw Running Club",
+      "organizerWebsite": "https://torsluzewiec.pl"
+    },
+    {
+      "id": 10,
+      "name": "Warszawskie Targi Roślin i Sztuki Ogrodowej – Jesień",
+      "tour": "Plant Fest Służewiec 2026",
+      "date": "2026-11-07",
+      "time": "10:00",
+      "venue": "Tor Służewiec – Trybuna I (Główna)",
+      "genre": ["Fair", "Nature", "Exhibition"],
+      "status": "on_sale",
+      "tags": ["plants", "nature", "fair", "expo", "gardening"],
+      "url": "https://torsluzewiec.pl/wydarzenia/targi-roslin-2026",
+      "organizer": "Plant Events Poland",
+      "organizerWebsite": "https://torsluzewiec.pl"
     }
   ]
 };
