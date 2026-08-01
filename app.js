@@ -60,9 +60,68 @@ const CODE_TO_VENUE = Object.fromEntries(
 );
 
 // Generate compact concert ID: venueCode-concertId (e.g., "01-3")
+// Multi-day occurrences append @YYYY-MM-DD so each day is basketable separately
 function getConcertId(concert) {
     const venueCode = getVenueCode(concert.venueName);
-    return `${venueCode}-${concert.id}`;
+    const base = `${venueCode}-${concert.id}`;
+    if (concert.multiDay) {
+        return `${base}@${concert.date}`;
+    }
+    return base;
+}
+
+function formatLocalDate(date) {
+    return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
+}
+
+function parseLocalDate(dateStr) {
+    const [y, m, d] = dateStr.split('-').map(Number);
+    return new Date(y, m - 1, d);
+}
+
+/** Expand concerts with endDate into one occurrence per day (multi-day / ongoing). */
+function expandMultiDayConcerts(concerts) {
+    const expanded = [];
+    for (const concert of concerts) {
+        const startStr = concert.date;
+        const endStr = concert.endDate;
+        if (!endStr || endStr <= startStr) {
+            expanded.push({ ...concert, multiDay: false });
+            continue;
+        }
+
+        const start = parseLocalDate(startStr);
+        const end = parseLocalDate(endStr);
+        if (Number.isNaN(start.getTime()) || Number.isNaN(end.getTime()) || end < start) {
+            expanded.push({ ...concert, multiDay: false });
+            continue;
+        }
+
+        const totalDays = Math.round((end - start) / 86400000) + 1;
+        // Hard cap to avoid runaway ranges in bad data
+        const maxDays = Math.min(totalDays, 366);
+        for (let i = 0; i < maxDays; i++) {
+            const day = new Date(start);
+            day.setDate(start.getDate() + i);
+            expanded.push({
+                ...concert,
+                date: formatLocalDate(day),
+                startDate: startStr,
+                endDate: endStr,
+                multiDay: true,
+                multiDayIndex: i + 1,
+                multiDayTotal: maxDays
+            });
+        }
+    }
+    return expanded;
+}
+
+function formatMultiDayRange(concert) {
+    const start = parseLocalDate(concert.startDate || concert.date);
+    const end = parseLocalDate(concert.endDate);
+    const opts = { month: 'short', day: 'numeric' };
+    return `${start.toLocaleDateString('en-US', opts)} – ${end.toLocaleDateString('en-US', opts)}`;
 }
 
 // Get venue code from venue name
@@ -81,11 +140,18 @@ function getVenueCode(venueName) {
     return venueName.toLowerCase().replace(/[^a-z]/g, '').substring(0, 2);
 }
 
-// Find concert by venue code and concert ID
+// Find concert by venue code and concert ID (optional @YYYY-MM-DD for multi-day)
 function findConcertById(venueCode, concertId) {
     const venueName = CODE_TO_VENUE[venueCode];
-    return allConcerts.find(c => 
-        c.id == concertId && (c.venueName === venueName || getVenueCode(c.venueName) === venueCode)
+    let occurrenceDate = null;
+    let idPart = concertId;
+    if (typeof concertId === 'string' && concertId.includes('@')) {
+        [idPart, occurrenceDate] = concertId.split('@');
+    }
+    return allConcerts.find(c =>
+        c.id == idPart &&
+        (c.venueName === venueName || getVenueCode(c.venueName) === venueCode) &&
+        (!occurrenceDate || c.date === occurrenceDate)
     );
 }
 
@@ -173,7 +239,7 @@ async function loadAllConcerts() {
                         venueAddress: data.venue.address,
                         venueWebsite: data.venue.website
                     }));
-                    allConcerts.push(...concerts);
+                    allConcerts.push(...expandMultiDayConcerts(concerts));
                 } else {
                     console.log(`No concerts loaded from ${data.venue.name}`);
                 }
@@ -267,9 +333,10 @@ function serializeFiltersToURL() {
     const dateFilter = document.getElementById('dateFilter').value;
     const dateFrom = document.getElementById('dateFrom').value;
     const dateTo = document.getElementById('dateTo').value;
+    const durationFilter = document.getElementById('durationFilter').value;
     
     // Clear filter params but preserve basket
-    ['search', 'venue', 'genre', 'status', 'date', 'from', 'to', 'view'].forEach(key => params.delete(key));
+    ['search', 'venue', 'genre', 'status', 'date', 'from', 'to', 'view', 'duration'].forEach(key => params.delete(key));
     
     if (searchInput) params.set('search', searchInput);
     if (venueFilter) params.set('venue', venueFilter);
@@ -278,6 +345,7 @@ function serializeFiltersToURL() {
     if (dateFilter) params.set('date', dateFilter);
     if (dateFrom) params.set('from', dateFrom);
     if (dateTo) params.set('to', dateTo);
+    if (durationFilter) params.set('duration', durationFilter);
     if (currentView !== 'list') params.set('view', currentView);
     
     const newURL = params.toString() ? `${window.location.pathname}?${params.toString()}` : window.location.pathname;
@@ -295,6 +363,7 @@ function deserializeFiltersFromURL() {
     const dateFilter = params.get('date');
     const dateFrom = params.get('from');
     const dateTo = params.get('to');
+    const durationFilter = params.get('duration');
     const view = params.get('view');
     
     if (searchInput) document.getElementById('searchInput').value = searchInput;
@@ -305,6 +374,7 @@ function deserializeFiltersFromURL() {
         updateGenreDropdown();
     }
     if (statusFilter) document.getElementById('statusFilter').value = statusFilter;
+    if (durationFilter) document.getElementById('durationFilter').value = durationFilter;
     if (dateFilter) {
         document.getElementById('dateFilter').value = dateFilter;
         if (dateFilter === 'custom') {
@@ -326,6 +396,7 @@ function viewAllEventsOnDate(dateStr) {
     document.getElementById('venueFilter').value = '';
     document.getElementById('genreFilter').value = '';
     document.getElementById('statusFilter').value = '';
+    document.getElementById('durationFilter').value = '';
     
     // Set date filter to custom
     document.getElementById('dateFilter').value = 'custom';
@@ -408,6 +479,7 @@ function filterByVenue(venueName) {
         renderGenrePills();
         updateGenreDropdown();
         document.getElementById('statusFilter').value = '';
+        document.getElementById('durationFilter').value = '';
         document.getElementById('dateFilter').value = '';
         document.getElementById('dateFrom').value = '';
         document.getElementById('dateTo').value = '';
@@ -554,6 +626,7 @@ function filterByDate(dateStr) {
         renderGenrePills();
         updateGenreDropdown();
         document.getElementById('statusFilter').value = '';
+        document.getElementById('durationFilter').value = '';
         
         // Set date filter to custom
         document.getElementById('dateFilter').value = 'custom';
@@ -612,6 +685,10 @@ function setupEventListeners() {
         }
     });
     document.getElementById('statusFilter').addEventListener('change', () => {
+        applyFilters();
+        updateClearButton();
+    });
+    document.getElementById('durationFilter').addEventListener('change', () => {
         applyFilters();
         updateClearButton();
     });
@@ -679,8 +756,9 @@ function updateClearButton() {
     const dateFilter = document.getElementById('dateFilter').value;
     const dateFrom = document.getElementById('dateFrom').value;
     const dateTo = document.getElementById('dateTo').value;
+    const durationFilter = document.getElementById('durationFilter').value;
     
-    const hasActiveFilters = searchInput || venueFilter || hasGenreFilter || statusFilter || dateFilter || dateFrom || dateTo;
+    const hasActiveFilters = searchInput || venueFilter || hasGenreFilter || statusFilter || dateFilter || dateFrom || dateTo || durationFilter;
     
     const clearBtn = document.getElementById('clearFiltersBtn');
     clearBtn.style.display = hasActiveFilters ? 'block' : 'none';
@@ -694,6 +772,7 @@ function clearAllFilters() {
     renderGenrePills();
     updateGenreDropdown();
     document.getElementById('statusFilter').value = '';
+    document.getElementById('durationFilter').value = '';
     document.getElementById('dateFilter').value = '';
     document.getElementById('dateFrom').value = '';
     document.getElementById('dateTo').value = '';
@@ -709,6 +788,7 @@ function applyFilters() {
     const venueFilter = document.getElementById('venueFilter').value;
     const statusFilter = document.getElementById('statusFilter').value;
     const dateFilter = document.getElementById('dateFilter').value;
+    const durationFilter = document.getElementById('durationFilter').value;
 
     filteredConcerts = allConcerts.filter(concert => {
         // Filter out past events (before today)
@@ -746,10 +826,15 @@ function applyFilters() {
         // Status filter
         const statusMatch = !statusFilter || concert.status === statusFilter;
 
+        // Duration filter (singular vs multi-day)
+        const durationMatch = !durationFilter ||
+            (durationFilter === 'singular' && !concert.multiDay) ||
+            (durationFilter === 'multi' && concert.multiDay);
+
         // Date filter
         const dateMatch = checkDateFilter(concert.date, dateFilter);
 
-        return searchMatch && venueMatch && genreMatch && statusMatch && dateMatch;
+        return searchMatch && venueMatch && genreMatch && statusMatch && durationMatch && dateMatch;
     });
 
     updateResultsCount();
@@ -822,8 +907,11 @@ function checkDateFilter(concertDate, filter) {
 function updateResultsCount() {
     const count = filteredConcerts.length;
     const total = allConcerts.length;
-    document.getElementById('resultsCount').textContent = 
-        `Showing ${count} of ${total} concerts`;
+    const multiDayOccurrences = allConcerts.filter(c => c.multiDay).length;
+    const baseLabel = `Showing ${count} of ${total} events`;
+    document.getElementById('resultsCount').textContent = multiDayOccurrences
+        ? `${baseLabel} (${multiDayOccurrences} multi-day days)`
+        : baseLabel;
 }
 
 // Switch between list and calendar view
@@ -934,8 +1022,11 @@ function createConcertCard(concert, isToday = false) {
     const price = concert.priceFrom ? 
         `<div class="concert-price">from ${concert.priceFrom}</div>` : '';
 
-    const cardClass = concert.status === 'cancelled' ? 'concert-card cancelled' : 
-                     concert.status === 'sold_out' ? 'concert-card sold-out' : 'concert-card';
+    const cardClass = [
+        concert.status === 'cancelled' ? 'concert-card cancelled' :
+        concert.status === 'sold_out' ? 'concert-card sold-out' : 'concert-card',
+        concert.multiDay ? 'multi-day' : ''
+    ].filter(Boolean).join(' ');
 
     const venueDisplay = concert.venue || concert.venueName;
     const venueFilter = concert.venueName; // Use venueName for filtering to match dropdown
@@ -944,6 +1035,10 @@ function createConcertCard(concert, isToday = false) {
     // Get concert ID and check if it's in basket
     const concertId = getConcertId(concert);
     const isInBasket = basket.has(concertId);
+
+    const multiDayBadge = concert.multiDay
+        ? `<span class="multi-day-badge" title="Ongoing ${formatMultiDayRange(concert)} · day ${concert.multiDayIndex}/${concert.multiDayTotal}">Multi-day · ${concert.multiDayIndex}/${concert.multiDayTotal}</span>`
+        : '';
 
     return `
         <div class="${cardClass}">
@@ -960,7 +1055,7 @@ function createConcertCard(concert, isToday = false) {
                         <span class="year">${year}</span>
                     </div>
                     <div class="concert-title">
-                        <h3>${concert.name}</h3>
+                        <h3>${concert.name}${multiDayBadge}</h3>
                         ${tour}
                         ${supportActs}
                         <div class="concert-info-line">
@@ -1070,14 +1165,16 @@ function serializeBasketToURL() {
         // Group concerts by venue code
         const byVenue = {};
         Array.from(basket).forEach(id => {
-            const [venueCode, concertId] = id.split('-');
+            const dashIdx = id.indexOf('-');
+            const venueCode = id.slice(0, dashIdx);
+            const concertId = id.slice(dashIdx + 1);
             if (!byVenue[venueCode]) {
                 byVenue[venueCode] = [];
             }
             byVenue[venueCode].push(concertId);
         });
         
-        // Create compact format: 01-3,5,9|02-7,8
+        // Create compact format: 01-3,5,9|02-7,8 (multi-day: 33-1@2026-08-26)
         const compactBasket = Object.entries(byVenue)
             .map(([code, ids]) => `${code}-${ids.join(',')}`)
             .join('|');
@@ -1098,7 +1195,10 @@ function deserializeBasketFromURL() {
     if (basketParam) {
         // Parse compact format: 01-3,5,9|02-7,8
         basketParam.split('|').forEach(venueGroup => {
-            const [venueCode, idsStr] = venueGroup.split('-');
+            const dashIdx = venueGroup.indexOf('-');
+            if (dashIdx === -1) return;
+            const venueCode = venueGroup.slice(0, dashIdx);
+            const idsStr = venueGroup.slice(dashIdx + 1);
             if (idsStr) {
                 idsStr.split(',').forEach(concertId => {
                     basket.add(`${venueCode}-${concertId}`);

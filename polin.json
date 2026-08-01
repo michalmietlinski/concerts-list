@@ -36,12 +36,22 @@
       "date": "2026-08-01",
       "time": "10:00",
       "venue": "Muzeum POLIN – Galeria Dziedzictwo",
-      "genre": ["Exhibition", "History", "Art"],
+      "genre": [
+        "Exhibition",
+        "History",
+        "Art"
+      ],
       "status": "on_sale",
-      "tags": ["exhibition", "helena-rubinstein", "free", "polin"],
+      "tags": [
+        "exhibition",
+        "helena-rubinstein",
+        "free",
+        "polin"
+      ],
       "url": "https://kultura.um.warszawa.pl/-/polin-helena-rubinstein-wystawa-czasowa",
       "organizer": "Muzeum POLIN",
-      "organizerWebsite": "https://bilety.polin.pl/"
+      "organizerWebsite": "https://bilety.polin.pl/",
+      "endDate": "2026-09-07"
     },
     {
       "id": 2,
@@ -50,12 +60,22 @@
       "date": "2026-08-01",
       "time": "11:00",
       "venue": "Muzeum POLIN – Łąka (plener)",
-      "genre": ["Festival", "Family", "Culture"],
+      "genre": [
+        "Festival",
+        "Family",
+        "Culture"
+      ],
       "status": "on_sale",
-      "tags": ["polin-na-lace", "outdoor", "summer", "free"],
+      "tags": [
+        "polin-na-lace",
+        "outdoor",
+        "summer",
+        "free"
+      ],
       "url": "https://krajownik.pl/warszawa/wydarzenia/polin-na-lace-218446",
       "organizer": "Muzeum POLIN",
-      "organizerWebsite": "https://bilety.polin.pl/"
+      "organizerWebsite": "https://bilety.polin.pl/",
+      "endDate": "2026-08-30"
     },
     {
       "id": 3,
@@ -64,9 +84,17 @@
       "date": "2026-08-05",
       "time": "21:00",
       "venue": "Muzeum POLIN – Łąka (plener)",
-      "genre": ["Cinema", "Outdoor", "Comedy"],
+      "genre": [
+        "Cinema",
+        "Outdoor",
+        "Comedy"
+      ],
       "status": "on_sale",
-      "tags": ["outdoor-cinema", "free", "polin"],
+      "tags": [
+        "outdoor-cinema",
+        "free",
+        "polin"
+      ],
       "url": "https://pik.warszawa.pl/kino/kino-plenerowe-na-lace-lesmiana/",
       "organizer": "Muzeum POLIN",
       "organizerWebsite": "https://waw4free.pl/wydarzenie-154565-kino-plenerowe-na-lace-polin"
@@ -78,9 +106,18 @@
       "date": "2026-08-12",
       "time": "21:00",
       "venue": "Muzeum POLIN – Łąka (plener)",
-      "genre": ["Cinema", "Outdoor", "Yiddish"],
+      "genre": [
+        "Cinema",
+        "Outdoor",
+        "Yiddish"
+      ],
       "status": "on_sale",
-      "tags": ["outdoor-cinema", "free", "polin", "yiddish"],
+      "tags": [
+        "outdoor-cinema",
+        "free",
+        "polin",
+        "yiddish"
+      ],
       "url": "https://pik.warszawa.pl/kino/kino-plenerowe-na-lace-lesmiana/",
       "organizer": "Muzeum POLIN",
       "organizerWebsite": "https://waw4free.pl/wydarzenie-154565-kino-plenerowe-na-lace-polin"
@@ -92,9 +129,17 @@
       "date": "2026-08-19",
       "time": "21:00",
       "venue": "Muzeum POLIN – Łąka (plener)",
-      "genre": ["Cinema", "Outdoor", "Musical"],
+      "genre": [
+        "Cinema",
+        "Outdoor",
+        "Musical"
+      ],
       "status": "on_sale",
-      "tags": ["outdoor-cinema", "free", "polin"],
+      "tags": [
+        "outdoor-cinema",
+        "free",
+        "polin"
+      ],
       "url": "https://pik.warszawa.pl/kino/kino-plenerowe-na-lace-lesmiana/",
       "organizer": "Muzeum POLIN",
       "organizerWebsite": "https://waw4free.pl/wydarzenie-154565-kino-plenerowe-na-lace-polin"
@@ -106,9 +151,17 @@
       "date": "2026-08-26",
       "time": "21:00",
       "venue": "Muzeum POLIN – Łąka (plener)",
-      "genre": ["Cinema", "Outdoor", "Documentary"],
+      "genre": [
+        "Cinema",
+        "Outdoor",
+        "Documentary"
+      ],
       "status": "on_sale",
-      "tags": ["outdoor-cinema", "free", "polin"],
+      "tags": [
+        "outdoor-cinema",
+        "free",
+        "polin"
+      ],
       "url": "https://pik.warszawa.pl/kino/kino-plenerowe-na-lace-lesmiana/",
       "organizer": "Muzeum POLIN",
       "organizerWebsite": "https://waw4free.pl/wydarzenie-154565-kino-plenerowe-na-lace-polin"
@@ -120,9 +173,17 @@
       "date": "2026-08-30",
       "time": "18:00",
       "venue": "Muzeum POLIN – Hol Główny",
-      "genre": ["Chamber Music", "Classical"],
+      "genre": [
+        "Chamber Music",
+        "Classical"
+      ],
       "status": "on_sale",
-      "tags": ["warszemuzik", "tansman-trio", "classical", "polin"],
+      "tags": [
+        "warszemuzik",
+        "tansman-trio",
+        "classical",
+        "polin"
+      ],
       "url": "https://krajownik.pl/warszawa/wydarzenia/warszemuzik-koncert-finalowy-214146",
       "organizer": "oto fundacja / WarszeMuzik",
       "organizerWebsite": "https://warszemuzik.org/"

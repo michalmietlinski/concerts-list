@@ -31,12 +31,22 @@
       "date": "2026-08-01",
       "time": "10:00",
       "venue": "Soho Art Center",
-      "genre": ["Exhibition", "Science", "Immersive"],
+      "genre": [
+        "Exhibition",
+        "Science",
+        "Immersive"
+      ],
       "status": "on_sale",
-      "tags": ["exhibition", "body-worlds", "immersive", "soho-art-center"],
+      "tags": [
+        "exhibition",
+        "body-worlds",
+        "immersive",
+        "soho-art-center"
+      ],
       "url": "https://warszawa.bodyworlds.pl/",
       "organizer": "High Note Events / MAKROCONCERT",
-      "organizerWebsite": "https://www.ebilet.pl/biznes/wystawa/body-worlds-pulse"
+      "organizerWebsite": "https://www.ebilet.pl/biznes/wystawa/body-worlds-pulse",
+      "endDate": "2026-08-30"
     }
   ]
 }

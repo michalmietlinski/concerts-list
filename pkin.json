@@ -36,12 +36,23 @@
       "date": "2026-08-01",
       "time": "12:00",
       "venue": "Plac Centralny / Plac Defilad (plener przy PKiN)",
-      "genre": ["Food Festival", "Outdoor", "Music"],
+      "genre": [
+        "Food Festival",
+        "Outdoor",
+        "Music"
+      ],
       "status": "on_sale",
-      "tags": ["gastro-miasto", "food", "outdoor", "free", "pkin"],
+      "tags": [
+        "gastro-miasto",
+        "food",
+        "outdoor",
+        "free",
+        "pkin"
+      ],
       "url": "https://gastromiasto.pl/warszawa/",
       "organizer": "Gastro Miasto",
-      "organizerWebsite": "https://pkin.pl/aktualnosci-i-wydarzenia/gastro-miasto-przy-palacu-kultury-i-nauki/"
+      "organizerWebsite": "https://pkin.pl/aktualnosci-i-wydarzenia/gastro-miasto-przy-palacu-kultury-i-nauki/",
+      "endDate": "2026-08-02"
     },
     {
       "id": 2,
@@ -50,12 +61,22 @@
       "date": "2026-08-01",
       "time": "12:00",
       "venue": "Plac Centralny / Plac Defilad (plener przy PKiN)",
-      "genre": ["Pop-up", "Family", "Outdoor"],
+      "genre": [
+        "Pop-up",
+        "Family",
+        "Outdoor"
+      ],
       "status": "on_sale",
-      "tags": ["mercedes", "plac-defilad", "summer", "pkin"],
+      "tags": [
+        "mercedes",
+        "plac-defilad",
+        "summer",
+        "pkin"
+      ],
       "url": "https://pkin.pl/aktualnosci-i-wydarzenia/mercedes-benz-studio-na-placu-defilad/",
       "organizer": "Mercedes-Benz / PKiN",
-      "organizerWebsite": "https://pkin.pl/"
+      "organizerWebsite": "https://pkin.pl/",
+      "endDate": "2026-09-05"
     },
     {
       "id": 3,
@@ -64,12 +85,20 @@
       "date": "2026-08-01",
       "time": "10:00",
       "venue": "PKiN – sale widowiskowe / hol",
-      "genre": ["Exhibition", "History"],
+      "genre": [
+        "Exhibition",
+        "History"
+      ],
       "status": "on_sale",
-      "tags": ["exhibition", "history", "pkin"],
+      "tags": [
+        "exhibition",
+        "history",
+        "pkin"
+      ],
       "url": "https://pkin.pl/wystawa-pamiatek/",
       "organizer": "Pałac Kultury i Nauki",
-      "organizerWebsite": "https://pkin.pl/"
+      "organizerWebsite": "https://pkin.pl/",
+      "endDate": "2026-12-31"
     },
     {
       "id": 4,
@@ -78,12 +107,21 @@
       "date": "2026-08-01",
       "time": "10:00",
       "venue": "PKiN – Taras Widokowy (XXX piętro)",
-      "genre": ["Attraction", "Viewpoint"],
+      "genre": [
+        "Attraction",
+        "Viewpoint"
+      ],
       "status": "on_sale",
-      "tags": ["viewpoint", "taras", "tourist", "pkin"],
+      "tags": [
+        "viewpoint",
+        "taras",
+        "tourist",
+        "pkin"
+      ],
       "url": "https://www.bilety.pkin.pl/",
       "organizer": "Pałac Kultury i Nauki",
-      "organizerWebsite": "https://pkin.pl/o-tarasie-widokowym/"
+      "organizerWebsite": "https://pkin.pl/o-tarasie-widokowym/",
+      "endDate": "2026-09-30"
     },
     {
       "id": 5,
@@ -92,9 +130,17 @@
       "date": "2026-08-01",
       "time": "11:00",
       "venue": "PKiN – sale widowiskowe / hol",
-      "genre": ["Tour", "Family", "History"],
+      "genre": [
+        "Tour",
+        "Family",
+        "History"
+      ],
       "status": "on_sale",
-      "tags": ["guided-tour", "family", "pkin"],
+      "tags": [
+        "guided-tour",
+        "family",
+        "pkin"
+      ],
       "url": "https://www.ebilet.pl/rodzina/pozostale/palac-kultury-i-nauki-wycieczki-z-przewodnikiem",
       "organizer": "Pałac Kultury i Nauki",
       "organizerWebsite": "https://pkin.pl/zwiedzanie/"
@@ -106,9 +152,17 @@
       "date": "2026-08-04",
       "time": "18:00",
       "venue": "PKiN – sale widowiskowe / hol",
-      "genre": ["Tour", "Family"],
+      "genre": [
+        "Tour",
+        "Family"
+      ],
       "status": "on_sale",
-      "tags": ["tour", "family", "ogorek", "pkin"],
+      "tags": [
+        "tour",
+        "family",
+        "ogorek",
+        "pkin"
+      ],
       "url": "https://www.ebilet.pl/rodzina/pozostale/wakacje-z-ogorkiem",
       "organizer": "Wakacje z Ogórkiem",
       "organizerWebsite": "https://www.ebilet.pl/miejsce/palac-kultury-i-nauki"
@@ -120,9 +174,18 @@
       "date": "2026-08-08",
       "time": "17:00",
       "venue": "PKiN – sale widowiskowe / hol",
-      "genre": ["Musical", "Classical", "Candlelight"],
+      "genre": [
+        "Musical",
+        "Classical",
+        "Candlelight"
+      ],
       "status": "on_sale",
-      "tags": ["candlelight", "broadway", "concert", "pkin"],
+      "tags": [
+        "candlelight",
+        "broadway",
+        "concert",
+        "pkin"
+      ],
       "url": "https://www.ebilet.pl/klasyka/opera-operetka/broadway-musicals",
       "organizer": "Fever / eBilet",
       "organizerWebsite": "https://www.ebilet.pl/miejsce/palac-kultury-i-nauki"
@@ -134,9 +197,18 @@
       "date": "2026-08-08",
       "time": "18:30",
       "venue": "PKiN – sale widowiskowe / hol",
-      "genre": ["Ballet", "Classical", "Candlelight"],
+      "genre": [
+        "Ballet",
+        "Classical",
+        "Candlelight"
+      ],
       "status": "on_sale",
-      "tags": ["candlelight", "ballet", "concert", "pkin"],
+      "tags": [
+        "candlelight",
+        "ballet",
+        "concert",
+        "pkin"
+      ],
       "url": "https://www.ebilet.pl/klasyka/balet-taniec/jezioro-labedzie-przy-swiecach",
       "organizer": "Fever / eBilet",
       "organizerWebsite": "https://www.ebilet.pl/miejsce/palac-kultury-i-nauki"
@@ -148,9 +220,18 @@
       "date": "2026-08-08",
       "time": "20:00",
       "venue": "PKiN – sale widowiskowe / hol",
-      "genre": ["Opera", "Classical", "Candlelight"],
+      "genre": [
+        "Opera",
+        "Classical",
+        "Candlelight"
+      ],
       "status": "on_sale",
-      "tags": ["candlelight", "opera", "concert", "pkin"],
+      "tags": [
+        "candlelight",
+        "opera",
+        "concert",
+        "pkin"
+      ],
       "url": "https://www.ebilet.pl/klasyka/opera-operetka/opera-tosca",
       "organizer": "Fever / eBilet",
       "organizerWebsite": "https://www.ebilet.pl/miejsce/palac-kultury-i-nauki"
@@ -162,9 +243,18 @@
       "date": "2026-08-30",
       "time": "18:00",
       "venue": "PKiN – sale widowiskowe / hol",
-      "genre": ["Film Music", "Classical", "Candlelight"],
+      "genre": [
+        "Film Music",
+        "Classical",
+        "Candlelight"
+      ],
       "status": "on_sale",
-      "tags": ["candlelight", "film-music", "concert", "pkin"],
+      "tags": [
+        "candlelight",
+        "film-music",
+        "concert",
+        "pkin"
+      ],
       "url": "https://www.ebilet.pl/klasyka/muzyka-filmowa/koncert-przy-swiecach-muzyka-filmowa",
       "organizer": "Fever / eBilet",
       "organizerWebsite": "https://www.ebilet.pl/miejsce/palac-kultury-i-nauki"
@@ -176,9 +266,18 @@
       "date": "2026-08-30",
       "time": "20:00",
       "venue": "PKiN – sale widowiskowe / hol",
-      "genre": ["Hip-Hop", "Classical", "Candlelight"],
+      "genre": [
+        "Hip-Hop",
+        "Classical",
+        "Candlelight"
+      ],
       "status": "on_sale",
-      "tags": ["candlelight", "hip-hop", "concert", "pkin"],
+      "tags": [
+        "candlelight",
+        "hip-hop",
+        "concert",
+        "pkin"
+      ],
       "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/hip-hop-na-smyczkach",
       "organizer": "Fever / eBilet",
       "organizerWebsite": "https://www.ebilet.pl/miejsce/palac-kultury-i-nauki"
@@ -190,9 +289,19 @@
       "date": "2026-09-04",
       "time": "16:00",
       "venue": "Plac Centralny / Plac Defilad (plener przy PKiN)",
-      "genre": ["Food Festival", "Outdoor", "Music"],
+      "genre": [
+        "Food Festival",
+        "Outdoor",
+        "Music"
+      ],
       "status": "on_sale",
-      "tags": ["gastro-miasto", "food", "outdoor", "free", "pkin"],
+      "tags": [
+        "gastro-miasto",
+        "food",
+        "outdoor",
+        "free",
+        "pkin"
+      ],
       "url": "https://gastromiasto.pl/warszawa/",
       "organizer": "Gastro Miasto",
       "organizerWebsite": "https://pkin.pl/aktualnosci-i-wydarzenia/gastro-miasto-przy-palacu-kultury-i-nauki/"

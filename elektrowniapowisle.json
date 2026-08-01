@@ -36,9 +36,17 @@
       "date": "2026-08-02",
       "time": "12:00",
       "venue": "Elektrownia Powiśle – Food Hall & Live Stage",
-      "genre": ["Family", "Kids"],
+      "genre": [
+        "Family",
+        "Kids"
+      ],
       "status": "on_sale",
-      "tags": ["kids", "family", "food-hall", "recurring"],
+      "tags": [
+        "kids",
+        "family",
+        "food-hall",
+        "recurring"
+      ],
       "url": "https://elektrowniapowisle.com/events/animacje-dla-dzieci-niedziele-w-food-hall/",
       "organizer": "Elektrownia Powiśle",
       "organizerWebsite": "https://elektrowniapowisle.com"
@@ -50,12 +58,22 @@
       "date": "2026-08-01",
       "time": "20:00",
       "venue": "Elektrownia Powiśle – Plac Główny & Ogród (Plener)",
-      "genre": ["Cinema", "Documentary", "Outdoor"],
+      "genre": [
+        "Cinema",
+        "Documentary",
+        "Outdoor"
+      ],
       "status": "on_sale",
-      "tags": ["cinema", "documentary", "outdoor", "summer"],
+      "tags": [
+        "cinema",
+        "documentary",
+        "outdoor",
+        "summer"
+      ],
       "url": "https://elektrowniapowisle.com/events/dokumentalne-kino-letnie-2/",
       "organizer": "Elektrownia Powiśle",
-      "organizerWebsite": "https://elektrowniapowisle.com"
+      "organizerWebsite": "https://elektrowniapowisle.com",
+      "endDate": "2026-09-01"
     },
     {
       "id": 3,
@@ -64,9 +82,17 @@
       "date": "2026-08-01",
       "time": "18:00",
       "venue": "Elektrownia Powiśle – Plac Główny & Ogród (Plener)",
-      "genre": ["Live Music", "Outdoor"],
+      "genre": [
+        "Live Music",
+        "Outdoor"
+      ],
       "status": "on_sale",
-      "tags": ["live-music", "outdoor", "summer", "street-music"],
+      "tags": [
+        "live-music",
+        "outdoor",
+        "summer",
+        "street-music"
+      ],
       "url": "https://elektrowniapowisle.com/events/summer-street-music-3/",
       "organizer": "Elektrownia Powiśle",
       "organizerWebsite": "https://elektrowniapowisle.com"
@@ -78,9 +104,17 @@
       "date": "2026-08-01",
       "time": "09:00",
       "venue": "Elektrownia Powiśle – Plac Główny & Ogród (Plener)",
-      "genre": ["Wellness", "Yoga", "Outdoor"],
+      "genre": [
+        "Wellness",
+        "Yoga",
+        "Outdoor"
+      ],
       "status": "on_sale",
-      "tags": ["yoga", "wellness", "outdoor"],
+      "tags": [
+        "yoga",
+        "wellness",
+        "outdoor"
+      ],
       "url": "https://elektrowniapowisle.com/events/joga-na-trawie-z-change-studio/",
       "organizer": "Change Studio",
       "organizerWebsite": "https://elektrowniapowisle.com"
@@ -92,9 +126,16 @@
       "date": "2026-08-02",
       "time": "12:00",
       "venue": "Elektrownia Powiśle – Food Hall & Live Stage",
-      "genre": ["Family", "Kids"],
+      "genre": [
+        "Family",
+        "Kids"
+      ],
       "status": "on_sale",
-      "tags": ["family", "kids", "sunday"],
+      "tags": [
+        "family",
+        "kids",
+        "sunday"
+      ],
       "url": "https://elektrowniapowisle.com/events/rodzinne-niedziele-3/",
       "organizer": "Elektrownia Powiśle",
       "organizerWebsite": "https://elektrowniapowisle.com"
@@ -106,9 +147,16 @@
       "date": "2026-07-19",
       "time": "11:00",
       "venue": "Elektrownia Powiśle – Food Hall & Live Stage",
-      "genre": ["Food", "Brunch"],
+      "genre": [
+        "Food",
+        "Brunch"
+      ],
       "status": "on_sale",
-      "tags": ["brunch", "food", "harvest"],
+      "tags": [
+        "brunch",
+        "food",
+        "harvest"
+      ],
       "url": "https://elektrowniapowisle.com/events/brunch-w-harvest/",
       "organizer": "Harvest",
       "organizerWebsite": "https://elektrowniapowisle.com"

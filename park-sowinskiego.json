@@ -26,12 +26,21 @@
       "date": "2026-08-05",
       "time": "20:30",
       "venue": "Amfiteatr Parku Sowińskiego – Scena Główna",
-      "genre": ["Musical", "Theatre"],
+      "genre": [
+        "Musical",
+        "Theatre"
+      ],
       "status": "on_sale",
-      "tags": ["musical", "free-entry", "wck", "outdoor"],
+      "tags": [
+        "musical",
+        "free-entry",
+        "wck",
+        "outdoor"
+      ],
       "url": "https://wck-wola.pl/repertuar/wolskie-lato-z-musicalem/",
       "organizer": "Wolskie Centrum Kultury",
-      "organizerWebsite": "https://wck-wola.pl/"
+      "organizerWebsite": "https://wck-wola.pl/",
+      "endDate": "2026-08-19"
     },
     {
       "id": 2,
@@ -40,9 +49,16 @@
       "date": "2026-08-09",
       "time": "20:00",
       "venue": "Amfiteatr Parku Sowińskiego – Scena Główna",
-      "genre": ["Jazz", "Big Band"],
+      "genre": [
+        "Jazz",
+        "Big Band"
+      ],
       "status": "on_sale",
-      "tags": ["jazz", "sonopoli", "outdoor"],
+      "tags": [
+        "jazz",
+        "sonopoli",
+        "outdoor"
+      ],
       "url": "https://biletomat.pl/wydarzenia/jazz-and-flow-31126",
       "organizer": "SONOPOLI / Wolskie Centrum Kultury",
       "organizerWebsite": "https://wck-wola.pl/repertuar/jazz-flow/"
@@ -54,9 +70,16 @@
       "date": "2026-08-22",
       "time": "20:00",
       "venue": "Amfiteatr Parku Sowińskiego – Scena Główna",
-      "genre": ["Rock", "Alternative Rock"],
+      "genre": [
+        "Rock",
+        "Alternative Rock"
+      ],
       "status": "on_sale",
-      "tags": ["rock", "polish", "outdoor"],
+      "tags": [
+        "rock",
+        "polish",
+        "outdoor"
+      ],
       "url": "https://www.ebilet.pl/muzyka/rock/happysad",
       "organizer": "eBilet",
       "organizerWebsite": "https://www.ebilet.pl/muzyka/rock/happysad"
@@ -68,9 +91,16 @@
       "date": "2026-08-28",
       "time": "20:00",
       "venue": "Amfiteatr Parku Sowińskiego – Scena Główna",
-      "genre": ["Alternative", "Pop"],
+      "genre": [
+        "Alternative",
+        "Pop"
+      ],
       "status": "on_sale",
-      "tags": ["polish", "outdoor", "kortez"],
+      "tags": [
+        "polish",
+        "outdoor",
+        "kortez"
+      ],
       "url": "https://biletyna.pl/koncert/Kortez/Lato/Warszawa",
       "organizer": "biletyna.pl",
       "organizerWebsite": "https://biletyna.pl/koncert/Kortez/Lato/Warszawa"
@@ -82,9 +112,16 @@
       "date": "2027-06-11",
       "time": "19:00",
       "venue": "Amfiteatr Parku Sowińskiego – Scena Główna",
-      "genre": ["Comedy", "Kabaret"],
+      "genre": [
+        "Comedy",
+        "Kabaret"
+      ],
       "status": "on_sale",
-      "tags": ["kabaret", "comedy", "outdoor"],
+      "tags": [
+        "kabaret",
+        "comedy",
+        "outdoor"
+      ],
       "url": "https://www.ebilet.pl/widowiska/kabarety/polska-noc-kabaretowa-2027",
       "organizer": "Escada Art",
       "organizerWebsite": "https://www.ebilet.pl/widowiska/kabarety/polska-noc-kabaretowa-2027"

@@ -31,9 +31,17 @@
       "date": "2026-08-01",
       "time": "13:00",
       "venue": "Kino Iluzjon – Sala Stolica",
-      "genre": ["Cinema", "Archive", "Repertory"],
+      "genre": [
+        "Cinema",
+        "Archive",
+        "Repertory"
+      ],
       "status": "on_sale",
-      "tags": ["cinema", "repertuar", "iluzjon"],
+      "tags": [
+        "cinema",
+        "repertuar",
+        "iluzjon"
+      ],
       "url": "https://www.iluzjon.fn.org.pl/repertuar.html",
       "organizer": "Filmoteka Narodowa – Instytut Audiowizualny",
       "organizerWebsite": "https://www.fina.gov.pl/wydarzenia/"
@@ -45,12 +53,20 @@
       "date": "2026-08-01",
       "time": "20:00",
       "venue": "Kino Iluzjon – Sala Stolica",
-      "genre": ["Cinema", "Retrospective"],
+      "genre": [
+        "Cinema",
+        "Retrospective"
+      ],
       "status": "on_sale",
-      "tags": ["fellini", "retrospective", "iluzjon"],
+      "tags": [
+        "fellini",
+        "retrospective",
+        "iluzjon"
+      ],
       "url": "https://www.fina.gov.pl/wydarzenia/",
       "organizer": "FINA / Kino Iluzjon",
-      "organizerWebsite": "https://www.iluzjon.fn.org.pl/repertuar.html"
+      "organizerWebsite": "https://www.iluzjon.fn.org.pl/repertuar.html",
+      "endDate": "2026-08-15"
     },
     {
       "id": 3,
@@ -59,9 +75,16 @@
       "date": "2026-08-05",
       "time": "18:00",
       "venue": "Kino Iluzjon – Sala Stolica",
-      "genre": ["Cinema", "Retrospective"],
+      "genre": [
+        "Cinema",
+        "Retrospective"
+      ],
       "status": "on_sale",
-      "tags": ["wenders", "retrospective", "iluzjon"],
+      "tags": [
+        "wenders",
+        "retrospective",
+        "iluzjon"
+      ],
       "url": "https://www.fina.gov.pl/wydarzenia/",
       "organizer": "FINA / Kino Iluzjon",
       "organizerWebsite": "https://www.iluzjon.fn.org.pl/repertuar.html"
@@ -73,9 +96,17 @@
       "date": "2026-08-06",
       "time": "11:00",
       "venue": "Kino Iluzjon – Sala Stolica",
-      "genre": ["Cinema", "Silent Cinema", "Lecture"],
+      "genre": [
+        "Cinema",
+        "Silent Cinema",
+        "Lecture"
+      ],
       "status": "on_sale",
-      "tags": ["klub-seniora", "keaton", "iluzjon"],
+      "tags": [
+        "klub-seniora",
+        "keaton",
+        "iluzjon"
+      ],
       "url": "https://www.iluzjon.fn.org.pl/repertuar.html",
       "organizer": "FINA / Kino Iluzjon",
       "organizerWebsite": "https://www.fina.gov.pl/wydarzenia/"
@@ -87,9 +118,16 @@
       "date": "2026-08-06",
       "time": "20:00",
       "venue": "Kino Iluzjon – Sala Stolica",
-      "genre": ["Cinema", "Lecture"],
+      "genre": [
+        "Cinema",
+        "Lecture"
+      ],
       "status": "on_sale",
-      "tags": ["cycle", "lecture", "iluzjon"],
+      "tags": [
+        "cycle",
+        "lecture",
+        "iluzjon"
+      ],
       "url": "https://www.fina.gov.pl/wydarzenia/",
       "organizer": "FINA / Kino Iluzjon",
       "organizerWebsite": "https://www.iluzjon.fn.org.pl/repertuar.html"
@@ -101,9 +139,17 @@
       "date": "2026-08-13",
       "time": "11:00",
       "venue": "Kino Iluzjon – Sala Stolica",
-      "genre": ["Cinema", "Classic", "Lecture"],
+      "genre": [
+        "Cinema",
+        "Classic",
+        "Lecture"
+      ],
       "status": "on_sale",
-      "tags": ["klub-seniora", "casablanca", "iluzjon"],
+      "tags": [
+        "klub-seniora",
+        "casablanca",
+        "iluzjon"
+      ],
       "url": "https://www.iluzjon.fn.org.pl/repertuar.html",
       "organizer": "FINA / Kino Iluzjon",
       "organizerWebsite": "https://www.fina.gov.pl/wydarzenia/"
@@ -115,9 +161,16 @@
       "date": "2026-08-19",
       "time": "20:00",
       "venue": "Kino Iluzjon – Sala Stolica",
-      "genre": ["Cinema", "Special Screening"],
+      "genre": [
+        "Cinema",
+        "Special Screening"
+      ],
       "status": "on_sale",
-      "tags": ["filmweb", "special", "iluzjon"],
+      "tags": [
+        "filmweb",
+        "special",
+        "iluzjon"
+      ],
       "url": "https://www.filmweb.pl/news/Kino+drogi.+Wybierz+film+na+pokaz+w+Iluzjonie+19+sierpnia+o+godz.+20%3A00-167843",
       "organizer": "Filmweb / FINA",
       "organizerWebsite": "https://www.fina.gov.pl/wydarzenia/"
@@ -129,12 +182,21 @@
       "date": "2026-08-01",
       "time": "20:00",
       "venue": "Kino Iluzjon – Sala Stolica",
-      "genre": ["Cinema", "Archive"],
+      "genre": [
+        "Cinema",
+        "Archive"
+      ],
       "status": "on_sale",
-      "tags": ["cycle", "night", "archive", "iluzjon"],
+      "tags": [
+        "cycle",
+        "night",
+        "archive",
+        "iluzjon"
+      ],
       "url": "https://www.fina.gov.pl/wydarzenia/",
       "organizer": "FINA / Kino Iluzjon",
-      "organizerWebsite": "https://www.iluzjon.fn.org.pl/repertuar.html"
+      "organizerWebsite": "https://www.iluzjon.fn.org.pl/repertuar.html",
+      "endDate": "2026-08-28"
     }
   ]
 }
