@@ -1,117 +1,428 @@
-﻿window.PLAC_DEFILAD_DATA ={
+window.PLAC_DEFILAD_DATA = {
   "venue": {
-    "name": "Bar Studio / Plac Defilad (Teatr Studio)",
+    "name": "Teatr Studio / Plac Defilad",
     "location": "Warsaw, Poland",
     "address": "Plac Defilad 1, 00-901 Warszawa",
     "coordinates": {
       "latitude": 52.231889,
       "longitude": 21.006003
     },
-    "website": "https://teatrstudio.pl/pl/bar-studio",
+    "website": "https://teatrstudio.pl/pl/repertuar/",
     "phone": "+48 22 656 60 44",
     "stages": [
-      {
-        "name": "Plac Defilad – Scena Plenerowa",
-        "fullAddress": "Plac Defilad 1, 00-901 Warszawa",
-        "type": "outdoor"
-      },
-      {
-        "name": "Bar Studio – Sala Klubowa / Duży Bar",
-        "fullAddress": "Plac Defilad 1 (Pałac Kultury i Nauki), 00-901 Warszawa",
-        "type": "indoor"
-      },
       {
         "name": "Teatr Studio – Scena Główna",
         "fullAddress": "Plac Defilad 1 (Pałac Kultury i Nauki), 00-901 Warszawa",
         "type": "indoor"
+      },
+      {
+        "name": "Bar Studio",
+        "fullAddress": "Plac Defilad 1 (Pałac Kultury i Nauki), 00-901 Warszawa",
+        "type": "indoor"
       }
     ],
-    "note": "Flagowy punkt kulturalno-klubowy w ścisłym centrum Warszawy, zlokalizowany w Pałacu Kultury i Nauki. Słynie z bezpłatnego letniego cyklu Lado w Mieście, potańcówek plenerowych, jam sessions, autorskich wydarzeń dyskusyjnych, performansów oraz nocnych imprez DJ-skich."
+    "note": "STUDIO teatrgaleria w PKiN (Plac Defilad 1). Kalendarz z eBilet Places (teatr-studio) + teatrstudio.pl/repertuar. Bar Studio (barstudio.pl) nie publikuje osobnego kalendarza koncertów. Usunięto zmyślone Lado w Mieście / potańcówki."
   },
   "concerts": [
     {
       "id": 1,
-      "name": "Lado w Mieście: Mitch & Mitch con maestria",
-      "tour": "Letni Cykl Koncertowy Lado 2026",
-      "date": "2026-08-06",
-      "time": "20:00",
-      "venue": "Plac Defilad – Scena Plenerowa",
-      "genre": ["Alternative", "Bossa Nova", "Avant-Garde"],
+      "name": "Mała Empiria",
+      "tour": "Mała Empiria",
+      "date": "2026-09-05",
+      "time": "17:00",
+      "venue": "Teatr Studio – Scena Główna",
+      "genre": [
+        "Theatre"
+      ],
       "status": "on_sale",
-      "tags": ["outdoor", "free-entry", "lado-w-miescie", "polish"],
-      "url": "https://teatrstudio.pl/pl/bar-studio",
-      "organizer": "Bar Studio / Lado ABC",
-      "organizerWebsite": "https://teatrstudio.pl"
+      "tags": [
+        "teatr-studio",
+        "plac-defilad",
+        "theatre"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/mala-empiria",
+      "organizer": "STUDIO TEATRGALERIA",
+      "organizerWebsite": "https://teatrstudio.pl/pl/repertuar/"
     },
     {
       "id": 2,
-      "name": "Wielka Warszawska Potańcówka na Placu Defilad",
-      "tour": "Plac Defilad Summer 2026",
-      "date": "2026-08-22",
+      "name": "Requiem dla snu",
+      "tour": "Requiem dla snu",
+      "date": "2026-09-05",
       "time": "19:00",
-      "venue": "Plac Defilad – Scena Plenerowa",
-      "genre": ["World Music", "Swing", "Disco"],
+      "venue": "Teatr Studio – Scena Główna",
+      "genre": [
+        "Theatre"
+      ],
       "status": "on_sale",
-      "tags": ["dance", "party", "outdoor", "free-entry"],
-      "url": "https://teatrstudio.pl/pl/bar-studio",
-      "organizer": "Bar Studio / Teatr Studio",
-      "organizerWebsite": "https://teatrstudio.pl"
+      "tags": [
+        "teatr-studio",
+        "plac-defilad",
+        "theatre"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/requiem-dla-snu",
+      "organizer": "STUDIO TEATRGALERIA",
+      "organizerWebsite": "https://teatrstudio.pl/pl/repertuar/"
     },
     {
       "id": 3,
-      "name": "RYSY Live",
-      "tour": "Lato w Studio 2026",
-      "date": "2026-09-04",
-      "time": "21:00",
-      "venue": "Plac Defilad – Scena Plenerowa",
-      "genre": ["Electropop", "Melodic Techno"],
+      "name": "Mała Empiria",
+      "tour": "Mała Empiria",
+      "date": "2026-09-06",
+      "time": "17:00",
+      "venue": "Teatr Studio – Scena Główna",
+      "genre": [
+        "Theatre"
+      ],
       "status": "on_sale",
-      "tags": ["electronic", "live", "outdoor", "polish"],
-      "url": "https://goingapp.pl/miejsce/bar-studio",
-      "organizer": "Bar Studio Collective",
-      "organizerWebsite": "https://teatrstudio.pl"
+      "tags": [
+        "teatr-studio",
+        "plac-defilad",
+        "theatre"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/mala-empiria",
+      "organizer": "STUDIO TEATRGALERIA",
+      "organizerWebsite": "https://teatrstudio.pl/pl/repertuar/"
     },
     {
       "id": 4,
-      "name": "Otwarcie Jesiennego Sezonu Klubowego",
-      "tour": "Bar Studio Indoor Nights",
-      "date": "2026-10-02",
-      "time": "22:00",
-      "venue": "Bar Studio – Sala Klubowa / Duży Bar",
-      "genre": ["House", "Indie Dance", "Disco"],
+      "name": "Requiem dla snu",
+      "tour": "Requiem dla snu",
+      "date": "2026-09-06",
+      "time": "19:00",
+      "venue": "Teatr Studio – Scena Główna",
+      "genre": [
+        "Theatre"
+      ],
       "status": "on_sale",
-      "tags": ["party", "electronic", "clubbing"],
-      "url": "https://teatrstudio.pl/pl/bar-studio",
-      "organizer": "Bar Studio Collective",
-      "organizerWebsite": "https://teatrstudio.pl"
+      "tags": [
+        "teatr-studio",
+        "plac-defilad",
+        "theatre"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/requiem-dla-snu",
+      "organizer": "STUDIO TEATRGALERIA",
+      "organizerWebsite": "https://teatrstudio.pl/pl/repertuar/"
     },
     {
       "id": 5,
-      "name": "Jazz na Nedzielę: Hania Rani Solo",
-      "tour": "Studio Performative Sessions",
-      "date": "2026-10-18",
-      "time": "19:30",
+      "name": "Nieśmiała dżokejka",
+      "tour": "Nieśmiała dżokejka",
+      "date": "2026-09-13",
+      "time": "17:00",
       "venue": "Teatr Studio – Scena Główna",
-      "genre": ["Neoclassical", "Ambient", "Contemporary Jazz"],
+      "genre": [
+        "Theatre"
+      ],
       "status": "on_sale",
-      "tags": ["piano", "ambient", "jazz", "polish"],
-      "url": "https://teatrstudio.pl/pl/kalendarium",
-      "organizer": "Teatr Studio",
-      "organizerWebsite": "https://teatrstudio.pl"
+      "tags": [
+        "teatr-studio",
+        "plac-defilad",
+        "theatre"
+      ],
+      "url": "https://www.ebilet.pl/teatr/pozostale/niesmiala-dzokejka",
+      "organizer": "STUDIO TEATRGALERIA",
+      "organizerWebsite": "https://teatrstudio.pl/pl/repertuar/"
     },
     {
       "id": 6,
-      "name": "Szczepienia z Muzyki: Zamilska Live",
-      "tour": "Industrial Electronic Series",
-      "date": "2026-11-20",
-      "time": "21:00",
-      "venue": "Bar Studio – Sala Klubowa / Duży Bar",
-      "genre": ["Industrial Techno", "Experimental"],
+      "name": "Magiczna rana",
+      "tour": "Magiczna rana",
+      "date": "2026-09-18",
+      "time": "19:00",
+      "venue": "Teatr Studio – Scena Główna",
+      "genre": [
+        "Theatre"
+      ],
       "status": "on_sale",
-      "tags": ["techno", "industrial", "electronic"],
-      "url": "https://goingapp.pl/miejsce/bar-studio",
-      "organizer": "Bar Studio",
-      "organizerWebsite": "https://teatrstudio.pl"
+      "tags": [
+        "teatr-studio",
+        "plac-defilad",
+        "theatre"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/magiczna-rana",
+      "organizer": "STUDIO TEATRGALERIA",
+      "organizerWebsite": "https://teatrstudio.pl/pl/repertuar/"
+    },
+    {
+      "id": 7,
+      "name": "ORIANA FALLACI",
+      "tour": "ORIANA FALLACI",
+      "date": "2026-09-19",
+      "time": "17:00",
+      "venue": "Teatr Studio – Scena Główna",
+      "genre": [
+        "Theatre"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "plac-defilad",
+        "theatre"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/oriana-falacci",
+      "organizer": "STUDIO TEATRGALERIA",
+      "organizerWebsite": "https://teatrstudio.pl/pl/repertuar/"
+    },
+    {
+      "id": 8,
+      "name": "Magiczna rana",
+      "tour": "Magiczna rana",
+      "date": "2026-09-19",
+      "time": "19:00",
+      "venue": "Teatr Studio – Scena Główna",
+      "genre": [
+        "Theatre"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "plac-defilad",
+        "theatre"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/magiczna-rana",
+      "organizer": "STUDIO TEATRGALERIA",
+      "organizerWebsite": "https://teatrstudio.pl/pl/repertuar/"
+    },
+    {
+      "id": 9,
+      "name": "ORIANA FALLACI",
+      "tour": "ORIANA FALLACI",
+      "date": "2026-09-20",
+      "time": "17:00",
+      "venue": "Teatr Studio – Scena Główna",
+      "genre": [
+        "Theatre"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "plac-defilad",
+        "theatre"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/oriana-falacci",
+      "organizer": "STUDIO TEATRGALERIA",
+      "organizerWebsite": "https://teatrstudio.pl/pl/repertuar/"
+    },
+    {
+      "id": 10,
+      "name": "Magiczna rana",
+      "tour": "Magiczna rana",
+      "date": "2026-09-20",
+      "time": "19:00",
+      "venue": "Teatr Studio – Scena Główna",
+      "genre": [
+        "Theatre"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "plac-defilad",
+        "theatre"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/magiczna-rana",
+      "organizer": "STUDIO TEATRGALERIA",
+      "organizerWebsite": "https://teatrstudio.pl/pl/repertuar/"
+    },
+    {
+      "id": 11,
+      "name": "The Employees",
+      "tour": "The Employees",
+      "date": "2026-09-25",
+      "time": "19:00",
+      "venue": "Teatr Studio – Scena Główna",
+      "genre": [
+        "Theatre"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "plac-defilad",
+        "theatre"
+      ],
+      "url": "https://www.ebilet.pl/teatr/pozostale/the-employees",
+      "organizer": "STUDIO TEATRGALERIA",
+      "organizerWebsite": "https://teatrstudio.pl/pl/repertuar/"
+    },
+    {
+      "id": 12,
+      "name": "The Employees",
+      "tour": "The Employees",
+      "date": "2026-09-26",
+      "time": "19:00",
+      "venue": "Teatr Studio – Scena Główna",
+      "genre": [
+        "Theatre"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "plac-defilad",
+        "theatre"
+      ],
+      "url": "https://www.ebilet.pl/teatr/pozostale/the-employees",
+      "organizer": "STUDIO TEATRGALERIA",
+      "organizerWebsite": "https://teatrstudio.pl/pl/repertuar/"
+    },
+    {
+      "id": 13,
+      "name": "U mnie wszystko w porządku",
+      "tour": "U mnie wszystko w porządku",
+      "date": "2026-09-27",
+      "time": "17:00",
+      "venue": "Teatr Studio – Scena Główna",
+      "genre": [
+        "Theatre"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "plac-defilad",
+        "theatre"
+      ],
+      "url": "https://www.ebilet.pl/teatr/pozostale/u-mnie-wszystko-w-porzadku",
+      "organizer": "STUDIO TEATRGALERIA",
+      "organizerWebsite": "https://teatrstudio.pl/pl/repertuar/"
+    },
+    {
+      "id": 14,
+      "name": "METAFIZYKA DWUGŁOWEGO CIELĘCIA",
+      "tour": "METAFIZYKA DWUGŁOWEGO CIELĘCIA",
+      "date": "2026-10-02",
+      "time": "17:00",
+      "venue": "Teatr Studio – Scena Główna",
+      "genre": [
+        "Theatre"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "plac-defilad",
+        "theatre"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/metafizyka-dwuglowego-cielecia",
+      "organizer": "STUDIO TEATRGALERIA",
+      "organizerWebsite": "https://teatrstudio.pl/pl/repertuar/"
+    },
+    {
+      "id": 15,
+      "name": "METAFIZYKA DWUGŁOWEGO CIELĘCIA",
+      "tour": "METAFIZYKA DWUGŁOWEGO CIELĘCIA",
+      "date": "2026-10-04",
+      "time": "17:00",
+      "venue": "Teatr Studio – Scena Główna",
+      "genre": [
+        "Theatre"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "plac-defilad",
+        "theatre"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/metafizyka-dwuglowego-cielecia",
+      "organizer": "STUDIO TEATRGALERIA",
+      "organizerWebsite": "https://teatrstudio.pl/pl/repertuar/"
+    },
+    {
+      "id": 16,
+      "name": "BYK",
+      "tour": "BYK",
+      "date": "2026-10-15",
+      "time": "19:00",
+      "venue": "Teatr Studio – Scena Główna",
+      "genre": [
+        "Theatre"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "plac-defilad",
+        "theatre"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/byk",
+      "organizer": "STUDIO TEATRGALERIA",
+      "organizerWebsite": "https://teatrstudio.pl/pl/repertuar/"
+    },
+    {
+      "id": 17,
+      "name": "EMPUZJON",
+      "tour": "EMPUZJON",
+      "date": "2026-10-16",
+      "time": "19:00",
+      "venue": "Teatr Studio – Scena Główna",
+      "genre": [
+        "Theatre"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "plac-defilad",
+        "theatre"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/empuzjon",
+      "organizer": "STUDIO TEATRGALERIA",
+      "organizerWebsite": "https://teatrstudio.pl/pl/repertuar/"
+    },
+    {
+      "id": 18,
+      "name": "EMPUZJON",
+      "tour": "EMPUZJON",
+      "date": "2026-10-18",
+      "time": "16:00",
+      "venue": "Teatr Studio – Scena Główna",
+      "genre": [
+        "Theatre"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "plac-defilad",
+        "theatre"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/empuzjon",
+      "organizer": "STUDIO TEATRGALERIA",
+      "organizerWebsite": "https://teatrstudio.pl/pl/repertuar/"
+    },
+    {
+      "id": 19,
+      "name": "EMPUZJON",
+      "tour": "EMPUZJON",
+      "date": "2026-10-18",
+      "time": "19:00",
+      "venue": "Teatr Studio – Scena Główna",
+      "genre": [
+        "Theatre"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "plac-defilad",
+        "theatre"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/empuzjon",
+      "organizer": "STUDIO TEATRGALERIA",
+      "organizerWebsite": "https://teatrstudio.pl/pl/repertuar/"
+    },
+    {
+      "id": 20,
+      "name": "AlphaGo_Lee. Teoria poświęcenia",
+      "tour": "AlphaGo_Lee. Teoria poświęcenia",
+      "date": "2026-10-22",
+      "time": "19:00",
+      "venue": "Teatr Studio – Scena Główna",
+      "genre": [
+        "Theatre"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "plac-defilad",
+        "theatre"
+      ],
+      "url": "https://www.ebilet.pl/teatr/pozostale/alphago-lee",
+      "organizer": "STUDIO TEATRGALERIA",
+      "organizerWebsite": "https://teatrstudio.pl/pl/repertuar/"
     }
   ]
-}
+};

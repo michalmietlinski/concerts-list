@@ -140,11 +140,6 @@ async function loadConcertData() {
         datasets.push(window.STUDIO_LUTOSLAWSKIEGO_DATA);
     }
     
-    if (window.COS_TORWAR_2_DATA) {
-        console.log('Loaded COŚ Torwar 2 data');
-        datasets.push(window.COS_TORWAR_2_DATA);
-    }
-    
     if (window.PARK_SZCZESLIWICKI_DATA) {
         console.log('Loaded Park Szczęśliwicki data');
         datasets.push(window.PARK_SZCZESLIWICKI_DATA);
@@ -250,7 +245,6 @@ async function loadConcertData() {
         'park-sowinskiego.json',
         'roma.json',
         'studio-lutoslawskiego.json',
-        'cos-torwar-2.json',
         'park-szczesliwicki.json',
         'praga-centrum.json',
         'prom-kultury.json',

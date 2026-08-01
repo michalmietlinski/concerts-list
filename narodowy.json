@@ -7,7 +7,7 @@
       "latitude": 52.239444,
       "longitude": 21.045833
     },
-    "website": "https://www.pgenarodowy.pl",
+    "website": "https://www.pgenarodowy.pl/wydarzenia/kalendarium-wydarzen",
     "phone": "+48 22 295 90 00",
     "stages": [
       {
@@ -16,134 +16,105 @@
         "type": "outdoor"
       }
     ],
-    "note": "Największy obiekt widowiskowo-sportowy w Polsce, mieszczący do 58 000 kibiców podczas meczów piłkarskich oraz ponad 80 000 widzów podczas koncertów na płycie stadionu."
+    "note": "Stadion PGE Narodowy. Kalendarz: pgenarodowy.pl + eBilet Places (pge-narodowy). Usunięto zmyślone The Weeknd i martwy URL /nasze-wydarzenia/kalendarium."
   },
   "concerts": [
     {
       "id": 1,
-      "name": "The Weeknd + Playboi Carti",
-      "tour": "After Hours Til Dawn Tour 2026 - Dzień 1",
-      "date": "2026-08-04",
-      "time": "17:00",
+      "name": "2026 BOLL FIM Speedway World Cup - Warsaw",
+      "tour": "2026 BOLL FIM Speedway World Cup - Warsaw",
+      "date": "2026-08-29",
+      "time": "18:45",
       "venue": "PGE Narodowy – Arena Główna",
-      "genre": ["R&B", "Pop", "Hip-Hop"],
+      "genre": [
+        "Sport"
+      ],
       "status": "on_sale",
-      "tags": ["pop", "rnb", "stadium"],
-      "url": "https://www.pgenarodowy.pl/nasze-wydarzenia/kalendarium",
-      "organizer": "Live Nation Poland",
-      "organizerWebsite": "https://www.livenation.pl"
+      "tags": [
+        "narodowy",
+        "sporty-motorowe"
+      ],
+      "url": "https://www.ebilet.pl/sport/sporty-motorowe/speedway",
+      "organizer": "Polski Związek Motorowy",
+      "organizerWebsite": "https://www.pgenarodowy.pl/wydarzenia/kalendarium-wydarzen"
     },
     {
       "id": 2,
-      "name": "The Weeknd + Playboi Carti",
-      "tour": "After Hours Til Dawn Tour 2026 - Dzień 2",
-      "date": "2026-08-05",
-      "time": "17:00",
+      "name": "Red Bull Drift Masters Grand Finale 2026",
+      "tour": "Grand Finale – Poland",
+      "date": "2026-09-11",
+      "time": "15:15",
       "venue": "PGE Narodowy – Arena Główna",
-      "genre": ["R&B", "Pop", "Hip-Hop"],
+      "genre": [
+        "Sport"
+      ],
       "status": "on_sale",
-      "tags": ["pop", "rnb", "stadium"],
-      "url": "https://www.pgenarodowy.pl/nasze-wydarzenia/kalendarium",
-      "organizer": "Live Nation Poland",
-      "organizerWebsite": "https://www.livenation.pl"
+      "tags": [
+        "narodowy",
+        "sporty-motorowe"
+      ],
+      "url": "https://www.ebilet.pl/sport/sporty-motorowe/drift-masters",
+      "organizer": "Drift Masters Grand Prix Sp. z o.o.",
+      "organizerWebsite": "https://www.pgenarodowy.pl/wydarzenia/kalendarium-wydarzen"
     },
     {
       "id": 3,
-      "name": "Andrea Bocelli",
-      "tour": "Romanza 30th Anniversary World Tour",
-      "date": "2026-08-16",
-      "time": "20:00",
+      "name": "Red Bull Drift Masters Grand Finale 2026",
+      "tour": "Grand Finale – Poland",
+      "date": "2026-09-12",
+      "time": "13:15",
       "venue": "PGE Narodowy – Arena Główna",
-      "genre": ["Operatic Pop", "Classical Crossover"],
+      "genre": [
+        "Sport"
+      ],
       "status": "on_sale",
-      "tags": ["classical", "opera", "stadium"],
-      "url": "https://www.pgenarodowy.pl/nasze-wydarzenia/kalendarium",
-      "organizer": "Prestige MJM",
-      "organizerWebsite": "https://prestigemjm.com"
+      "tags": [
+        "narodowy",
+        "sporty-motorowe"
+      ],
+      "url": "https://www.ebilet.pl/sport/sporty-motorowe/drift-masters",
+      "organizer": "Drift Masters Grand Prix Sp. z o.o.",
+      "organizerWebsite": "https://www.pgenarodowy.pl/wydarzenia/kalendarium-wydarzen"
     },
     {
       "id": 4,
-      "name": "2026 BOLL FIM Speedway World Cup",
-      "tour": "World Cup Warsaw",
-      "date": "2026-08-29",
-      "time": "19:00",
+      "name": "Roztańczony PGE Narodowy 2026",
+      "tour": "Roztańczony PGE Narodowy 2026",
+      "date": "2026-10-10",
+      "time": "17:30",
       "venue": "PGE Narodowy – Arena Główna",
-      "genre": ["Motorsport", "Speedway"],
+      "genre": [
+        "Concert",
+        "Live"
+      ],
       "status": "on_sale",
-      "tags": ["sport", "speedway"],
-      "url": "https://www.pgenarodowy.pl/nasze-wydarzenia/kalendarium",
-      "organizer": "Polski Związek Motorowy / BSI",
-      "organizerWebsite": "https://pzm.pl"
+      "tags": [
+        "narodowy",
+        "festiwale"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/festiwale/roztanczony-narodowy",
+      "organizer": "KRYSIAK POLSKA CORPORATION Sp. z o.o.",
+      "organizerWebsite": "https://www.pgenarodowy.pl/wydarzenia/kalendarium-wydarzen"
     },
     {
       "id": 5,
-      "name": "sanah",
-      "tour": "sanah NA STADIONACH - Koncert Finałowy",
-      "date": "2026-09-04",
-      "time": "20:00",
-      "venue": "PGE Narodowy – Arena Główna",
-      "genre": ["Pop", "Indie Pop"],
-      "status": "on_sale",
-      "tags": ["pop", "polish", "stadium"],
-      "url": "https://www.pgenarodowy.pl/nasze-wydarzenia/kalendarium",
-      "organizer": "DM Agency / Magic Records",
-      "organizerWebsite": "https://dmagency.pl"
-    },
-    {
-      "id": 6,
-      "name": "Red Bull Drift Masters Grand Finale 2026",
-      "tour": "Drift Masters European Championship",
-      "date": "2026-09-11",
-      "time": "16:00",
-      "venue": "PGE Narodowy – Arena Główna",
-      "genre": ["Motorsport", "Drifting"],
-      "status": "on_sale",
-      "tags": ["sport", "motorsport", "cars"],
-      "url": "https://www.pgenarodowy.pl/nasze-wydarzenia/kalendarium",
-      "organizer": "Red Bull / Drift Masters Grand Prix",
-      "organizerWebsite": "https://driftmasters.gp"
-    },
-    {
-      "id": 7,
-      "name": "Roztańczony PGE Narodowy 2026",
-      "tour": "10-lecie Festiwalu (Scena 360°)",
-      "date": "2026-10-10",
-      "time": "18:30",
-      "venue": "PGE Narodowy – Arena Główna",
-      "genre": ["Disco Polo", "Pop", "Rap"],
-      "status": "on_sale",
-      "tags": ["festival", "party", "dance", "polish"],
-      "url": "https://www.pgenarodowy.pl/nasze-wydarzenia/kalendarium",
-      "organizer": "Krysiak Enterprises / Polsat",
-      "organizerWebsite": "https://www.ebilet.pl"
-    },
-    {
-      "id": 8,
-      "name": "KAROL G",
-      "tour": "VIAJANDO POR EL MUNDO TROPITOUR",
+      "name": "Karol G",
+      "tour": "Karol G",
       "date": "2027-07-14",
       "time": "16:30",
       "venue": "PGE Narodowy – Arena Główna",
-      "genre": ["Reggaeton", "Latin Pop"],
+      "genre": [
+        "Concert",
+        "Live"
+      ],
       "status": "on_sale",
-      "tags": ["latin", "pop", "stadium"],
-      "url": "https://www.pgenarodowy.pl/nasze-wydarzenia/kalendarium",
-      "organizer": "Live Nation Poland",
-      "organizerWebsite": "https://www.livenation.pl"
-    },
-    {
-      "id": 9,
-      "name": "Doda",
-      "tour": "DODA AT THE STADIUM",
-      "date": "2027-08-07",
-      "time": "20:00",
-      "venue": "PGE Narodowy – Arena Główna",
-      "genre": ["Pop", "Dance Pop"],
-      "status": "on_sale",
-      "tags": ["pop", "polish", "stadium"],
-      "url": "https://www.pgenarodowy.pl/nasze-wydarzenia/kalendarium",
-      "organizer": "Prestige MJM / Queen Records",
-      "organizerWebsite": "https://prestigemjm.com"
+      "tags": [
+        "narodowy",
+        "pop"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/karol-g",
+      "organizer": "Live Nation",
+      "organizerWebsite": "https://www.pgenarodowy.pl/wydarzenia/kalendarium-wydarzen"
     }
   ]
 }

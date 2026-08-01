@@ -7,162 +7,576 @@ window.TOR_SLUZEWIEC_DATA = {
       "latitude": 52.162489,
       "longitude": 21.008064
     },
-    "website": "https://torsluzewiec.pl",
+    "website": "https://torsluzewiec.pl/",
     "phone": "+48 22 543 14 00",
     "stages": [
       {
-        "name": "Służewiec – Teren Otwarty / Błonia",
+        "name": "Służewiec – Trybuny / tor wyścigowy",
         "fullAddress": "ul. Puławska 266, 02-684 Warszawa",
         "type": "outdoor"
       },
       {
-        "name": "Służewiec – Trybuna 2",
+        "name": "Służewiec – Teren Otwarty / Błonia",
         "fullAddress": "ul. Puławska 266, 02-684 Warszawa",
-        "type": "indoor"
+        "type": "outdoor"
       }
     ],
-    "note": "Zabytkowy, wielohektarowy kompleks wyścigowy i eventowy, miejsce największych festiwali muzycznych (np. Orange Warsaw Festival), koncertów plenerowych, targów oraz sezonowych wyścigów konnych"
+    "note": "Kalendarz z oficjalnego PDF „Dni wyścigowe 2026” (torsluzewiec.pl/dni-wyscigowe) + OWF 2027 (13–14.08). Usunięto zmyślone festiwale/targi pod /wydarzenia/*. Źródło planu: https://torsluzewiec.pl/wyscigowy-plan-na-2026/"
   },
   "concerts": [
     {
       "id": 1,
-      "name": "Wielka Warszawska 2026",
-      "tour": "Sezon Wyścigowy 2026",
-      "date": "2026-09-27",
-      "time": "12:00",
-      "venue": "Służewiec – Teren Otwarty / Błonia",
-      "genre": ["Sports Event", "Horse Racing", "Gala"],
+      "name": "Dzień wyścigowy – Nagroda Kozienic",
+      "tour": "Sezon wyścigowy 2026 · dzień 21",
+      "date": "2026-08-01",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
       "status": "on_sale",
-      "tags": ["sport", "family", "tradition"],
-      "url": "https://torsluzewiec.pl/wielka-warszawska/",
-      "organizer": "Totalizator Sportowy",
-      "organizerWebsite": "https://torsluzewiec.pl"
+      "tags": [
+        "sport",
+        "horse-racing",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
     },
     {
       "id": 2,
-      "name": "Służewiec Fest – Hip-Hop & Bass Open Air",
-      "tour": "Autumn Closing Festival",
-      "date": "2026-10-02",
-      "time": "17:00",
-      "venue": "Służewiec – Teren Otwarty / Błonia",
-      "genre": ["Hip-Hop", "Drum and Bass", "Trap"],
+      "name": "Dzień wyścigowy – Liry (Oaks), Europejczyka",
+      "tour": "Sezon wyścigowy 2026 · dzień 22",
+      "date": "2026-08-02",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
       "status": "on_sale",
-      "tags": ["rap", "festival", "outdoor"],
-      "url": "https://www.ebilet.pl/miejsce/tor-sluzewiec",
-      "organizer": "Good Music Productions",
-      "organizerWebsite": "https://goodmusic.pl"
+      "tags": [
+        "sport",
+        "horse-racing",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
     },
     {
       "id": 3,
-      "name": "Biegać na Służewcu – Wielki Bieg Jesienny",
-      "tour": "Warsaw Run Series",
-      "date": "2026-10-18",
-      "time": "09:00",
-      "venue": "Służewiec – Teren Otwarty / Błonia",
-      "genre": ["Sports Event", "Running"],
+      "name": "Dzień wyścigowy – Pink Pearl",
+      "tour": "Sezon wyścigowy 2026 · dzień 23",
+      "date": "2026-08-15",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
       "status": "on_sale",
-      "tags": ["sport", "running", "family"],
-      "url": "https://torsluzewiec.pl/wydarzenia/",
-      "organizer": "Totalizator Sportowy",
-      "organizerWebsite": "https://torsluzewiec.pl"
+      "tags": [
+        "sport",
+        "horse-racing",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
     },
     {
       "id": 4,
-      "name": "Electronic Beats Festival: Hall Edition",
-      "tour": "Electronic Beats Autumn Tour",
-      "date": "2026-11-14",
-      "time": "21:00",
-      "venue": "Służewiec – Trybuna 2",
-      "genre": ["Techno", "House", "Melodic Techno"],
+      "name": "Dzień wyścigowy – Deer Leap, Skarb",
+      "tour": "Sezon wyścigowy 2026 · dzień 24",
+      "date": "2026-08-16",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
       "status": "on_sale",
-      "tags": ["electronic", "party", "techno"],
-      "url": "https://goingapp.pl/miejsce/tor-sluzewiec",
-      "organizer": "Going / T-Mobile Electronic Beats",
-      "organizerWebsite": "https://goingapp.pl"
+      "tags": [
+        "sport",
+        "horse-racing",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
     },
     {
       "id": 5,
-      "name": "Orange Warsaw Festival 2027",
-      "tour": "OWF 2027 Edition",
-      "date": "2027-06-04",
-      "time": "15:00",
-      "venue": "Służewiec – Teren Otwarty / Błonia",
-      "genre": ["Pop", "Indie Rock", "Hip-Hop", "Electronic"],
+      "name": "Dzień wyścigowy",
+      "tour": "Sezon wyścigowy 2026 · dzień 25",
+      "date": "2026-08-22",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
       "status": "on_sale",
-      "tags": ["festival", "pop", "rock", "outdoor"],
-      "url": "https://orangewarsawfestival.pl",
-      "organizer": "Alter Art",
-      "organizerWebsite": "https://alterart.pl"
+      "tags": [
+        "sport",
+        "horse-racing",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
     },
     {
       "id": 6,
-      "name": "Służewiec Auto Classic & Custom Festival 2026",
-      "tour": "Classic Cars Warsaw 2026",
-      "date": "2026-08-22",
-      "time": "10:00",
-      "venue": "Tor Służewiec – Tereny Zielone & Hipodrom",
-      "genre": ["Automotive", "Exhibition", "Retro Festival"],
+      "name": "Dzień Arabski – Nagroda Europy, Warsaw Mile, Białki, Sabelliny",
+      "tour": "Sezon wyścigowy 2026 · dzień 26",
+      "date": "2026-08-23",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
       "status": "on_sale",
-      "tags": ["automotive", "classic-cars", "vintage", "sluzewiec", "outdoor"],
-      "url": "https://torsluzewiec.pl/wydarzenia/auto-classic-2026",
-      "organizer": "Tor Wyścigów Konnych Służewiec & Classic Club",
-      "organizerWebsite": "https://torsluzewiec.pl"
+      "tags": [
+        "sport",
+        "horse-racing",
+        "highlight",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
     },
     {
       "id": 7,
-      "name": "Wielka Warszawska Giełda Staroci i Antyków na Służewcu",
-      "tour": "Edycja Wrześniowa 2026",
-      "date": "2026-09-13",
-      "time": "08:00",
-      "venue": "Tor Służewiec – Trybuna II (Gospodarcza)",
-      "genre": ["Fair", "Antiques", "Vintage"],
+      "name": "Dzień wyścigowy – SK Krasne",
+      "tour": "Sezon wyścigowy 2026 · dzień 27",
+      "date": "2026-08-29",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
       "status": "on_sale",
-      "tags": ["antiques", "vintage", "fair", "flea-market"],
-      "url": "https://torsluzewiec.pl/wydarzenia/gielda-staroci-2026",
-      "organizer": "Warsaw Antique Association",
-      "organizerWebsite": "https://torsluzewiec.pl"
+      "tags": [
+        "sport",
+        "horse-racing",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
     },
     {
       "id": 8,
-      "name": "Warsaw Craft Beer & Street Food Festival na Służewcu",
-      "tour": "Autumn Edition 2026",
-      "date": "2026-10-10",
-      "time": "11:00",
-      "venue": "Tor Służewiec – Parki & Tereny Zielone",
-      "genre": ["Gastronomy", "Festival", "Live Music"],
+      "name": "Dzień wyścigowy – Nagroda St. Leger",
+      "tour": "Sezon wyścigowy 2026 · dzień 28",
+      "date": "2026-08-30",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
       "status": "on_sale",
-      "tags": ["craft-beer", "street-food", "festival", "outdoor"],
-      "url": "https://torsluzewiec.pl/wydarzenia/craft-beer-fest-2026",
-      "organizer": "Craft Events Poland",
-      "organizerWebsite": "https://torsluzewiec.pl"
+      "tags": [
+        "sport",
+        "horse-racing",
+        "highlight",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
     },
     {
       "id": 9,
-      "name": "Służewiec Cross Country Run & Obstacle Challenge",
-      "tour": "Warsaw Run Series 2026",
-      "date": "2026-10-25",
-      "time": "09:00",
-      "venue": "Tor Służewiec – Parki & Tereny Zielone",
-      "genre": ["Sports Event", "Running", "Family"],
+      "name": "Dzień wyścigowy – Przyjaźni, Dakoty",
+      "tour": "Sezon wyścigowy 2026 · dzień 29",
+      "date": "2026-09-05",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
       "status": "on_sale",
-      "tags": ["sports", "running", "obstacle-run", "family"],
-      "url": "https://torsluzewiec.pl/wydarzenia/cross-country-run-2026",
-      "organizer": "Warsaw Running Club",
-      "organizerWebsite": "https://torsluzewiec.pl"
+      "tags": [
+        "sport",
+        "horse-racing",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
     },
     {
       "id": 10,
-      "name": "Warszawskie Targi Roślin i Sztuki Ogrodowej – Jesień",
-      "tour": "Plant Fest Służewiec 2026",
-      "date": "2026-11-07",
-      "time": "10:00",
-      "venue": "Tor Służewiec – Trybuna I (Główna)",
-      "genre": ["Fair", "Nature", "Exhibition"],
+      "name": "Dzień wyścigowy – Przedświta, Kurozwęki",
+      "tour": "Sezon wyścigowy 2026 · dzień 30",
+      "date": "2026-09-06",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
       "status": "on_sale",
-      "tags": ["plants", "nature", "fair", "expo", "gardening"],
-      "url": "https://torsluzewiec.pl/wydarzenia/targi-roslin-2026",
-      "organizer": "Plant Events Poland",
-      "organizerWebsite": "https://torsluzewiec.pl"
+      "tags": [
+        "sport",
+        "horse-racing",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
+    },
+    {
+      "id": 11,
+      "name": "Dzień wyścigowy – Rzeki Wisły, Michałowa, Amuratha",
+      "tour": "Sezon wyścigowy 2026 · dzień 31",
+      "date": "2026-09-19",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "sport",
+        "horse-racing",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
+    },
+    {
+      "id": 12,
+      "name": "Dzień wyścigowy – Gazelli / Mlechy i Sahary (Oaks), PZHK",
+      "tour": "Sezon wyścigowy 2026 · dzień 32",
+      "date": "2026-09-20",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "sport",
+        "horse-racing",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
+    },
+    {
+      "id": 13,
+      "name": "Dzień wyścigowy – Warsaw Sprint",
+      "tour": "Sezon wyścigowy 2026 · dzień 33",
+      "date": "2026-09-26",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "sport",
+        "horse-racing",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
+    },
+    {
+      "id": 14,
+      "name": "Wielka Warszawska",
+      "tour": "Sezon wyścigowy 2026 · dzień 34 · Listed",
+      "date": "2026-09-27",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "sport",
+        "horse-racing",
+        "highlight",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/wielka-warszawska/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
+    },
+    {
+      "id": 15,
+      "name": "Dzień wyścigowy – Sambora, Intensa",
+      "tour": "Sezon wyścigowy 2026 · dzień 35",
+      "date": "2026-10-03",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "sport",
+        "horse-racing",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
+    },
+    {
+      "id": 16,
+      "name": "Dzień wyścigowy – Wielkiego Szlema",
+      "tour": "Sezon wyścigowy 2026 · dzień 36",
+      "date": "2026-10-10",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "sport",
+        "horse-racing",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
+    },
+    {
+      "id": 17,
+      "name": "Dzień wyścigowy",
+      "tour": "Sezon wyścigowy 2026 · dzień 37",
+      "date": "2026-10-11",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "sport",
+        "horse-racing",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
+    },
+    {
+      "id": 18,
+      "name": "Dzień wyścigowy – Korabia",
+      "tour": "Sezon wyścigowy 2026 · dzień 38",
+      "date": "2026-10-17",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "sport",
+        "horse-racing",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
+    },
+    {
+      "id": 19,
+      "name": "Dzień wyścigowy – Criterium",
+      "tour": "Sezon wyścigowy 2026 · dzień 39",
+      "date": "2026-10-24",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "sport",
+        "horse-racing",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
+    },
+    {
+      "id": 20,
+      "name": "Dzień wyścigowy – Nagroda Mokotowska, Efforty, Porównawcza",
+      "tour": "Sezon wyścigowy 2026 · dzień 40",
+      "date": "2026-10-25",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "sport",
+        "horse-racing",
+        "highlight",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
+    },
+    {
+      "id": 21,
+      "name": "Dzień wyścigowy – Sac-à-Papier",
+      "tour": "Sezon wyścigowy 2026 · dzień 41",
+      "date": "2026-10-31",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "sport",
+        "horse-racing",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
+    },
+    {
+      "id": 22,
+      "name": "Dzień wyścigowy – Baska",
+      "tour": "Sezon wyścigowy 2026 · dzień 42",
+      "date": "2026-11-07",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "sport",
+        "horse-racing",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
+    },
+    {
+      "id": 23,
+      "name": "Dzień wyścigowy – Nemana",
+      "tour": "Sezon wyścigowy 2026 · dzień 43",
+      "date": "2026-11-08",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "sport",
+        "horse-racing",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
+    },
+    {
+      "id": 24,
+      "name": "Dzień wyścigowy",
+      "tour": "Sezon wyścigowy 2026 · dzień 44",
+      "date": "2026-11-14",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "sport",
+        "horse-racing",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
+    },
+    {
+      "id": 25,
+      "name": "Zamknięcie sezonu wyścigowego 2026",
+      "tour": "Sezon wyścigowy 2026 · dzień 45",
+      "date": "2026-11-15",
+      "time": "14:00",
+      "venue": "Służewiec – Trybuny / tor wyścigowy",
+      "genre": [
+        "Sports Event",
+        "Horse Racing"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "sport",
+        "horse-racing",
+        "highlight",
+        "sluzewiec"
+      ],
+      "url": "https://torsluzewiec.pl/dni-wyscigowe/",
+      "organizer": "Totalizator Sportowy / Tor Służewiec",
+      "organizerWebsite": "https://biletyna.pl/sport/Wyscigi-konne-Tor-Sluzewiec"
+    },
+    {
+      "id": 26,
+      "name": "Orange Warsaw Festival 2027",
+      "tour": "13–14.08.2027 · Tor Służewiec",
+      "date": "2027-08-13",
+      "time": "15:00",
+      "venue": "Służewiec – Teren Otwarty / Błonia",
+      "genre": [
+        "Pop",
+        "Indie Rock",
+        "Hip-Hop",
+        "Electronic"
+      ],
+      "status": "announced",
+      "tags": [
+        "festival",
+        "owf",
+        "outdoor",
+        "sluzewiec"
+      ],
+      "url": "https://orangewarsawfestival.pl/",
+      "organizer": "Alter Art",
+      "organizerWebsite": "https://alterart.pl"
     }
   ]
 };

@@ -1,0 +1,7 @@
+# Local-only tooling (not published to GitHub)
+scrapers/
+
+# Ad-hoc one-off scrape/research scripts & caches at repo root
+_*.mjs
+_*.html
+_*.json

@@ -1,4 +1,4 @@
-﻿window.STUDIO_LUTOSLAWSKIEGO_DATA = {
+window.STUDIO_LUTOSLAWSKIEGO_DATA = {
   "venue": {
     "name": "Studio Koncertowe Polskiego Radia im. Witolda Lutosławskiego",
     "location": "Warsaw, Poland",
@@ -7,7 +7,7 @@
       "latitude": 52.189512,
       "longitude": 21.002882
     },
-    "website": "https://studios2.polskieradio.pl",
+    "website": "https://www.ebilet.pl/miejsce/studio-koncertowe-polskiego-radia-im-witolda-lutoslawskiego",
     "phone": "+48 22 645 50 00",
     "stages": [
       {
@@ -16,50 +16,164 @@
         "type": "indoor"
       }
     ],
-    "note": "Jedna z najlepszych pod względem akustycznym sal koncertowo-nagraniowych w Europie Środkowej. Miejsce koncertów symfonicznych, kameralnych, jazzowych oraz retransmisji na antenach Polskiego Radia."
+    "note": "Studio S1 Polskiego Radia. Kalendarz z eBilet Places API. Usunięto zmyślone wpisy; martwe URL studios2.polskieradio.pl/bilety i polskieradio.pl/dwojka."
   },
   "concerts": [
     {
       "id": 1,
-      "name": "Polska Orkiestra Radiowa – Symfonie Klasyków",
-      "tour": "Sezon Koncertowy 2026/2027",
-      "date": "2026-09-20",
-      "time": "19:00",
+      "name": "Chris Rea Tribute: The Last Open Road",
+      "tour": "Chris Rea Tribute: The Last Open Road",
+      "date": "2026-10-21",
+      "time": "18:00",
       "venue": "Studio S1 im. W. Lutosławskiego",
-      "genre": ["Classical", "Symphonic"],
+      "genre": [
+        "Blues",
+        "Rock"
+      ],
       "status": "on_sale",
-      "tags": ["classical", "orchestra", "radio"],
-      "url": "https://studios2.polskieradio.pl/bilety",
-      "organizer": "Polskie Radio S.A.",
-      "organizerWebsite": "https://polskieradio.pl"
+      "tags": [
+        "lutoslawskiego",
+        "rock"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/chris-rea-tribute",
+      "organizer": "PANKONCERT sp. z o.o.",
+      "organizerWebsite": "https://www.ebilet.pl/muzyka/rock/chris-rea-tribute"
     },
     {
       "id": 2,
-      "name": "Warsaw Autumn 2026: Modern Chamber Ensemble",
-      "tour": "69. Warszawska Jesień",
-      "date": "2026-09-25",
-      "time": "19:30",
+      "name": "The Blues Brothers \"Soul Mission\" (Tribute Show)",
+      "tour": "The Blues Brothers \"Soul Mission\" (Tribute Show)",
+      "date": "2026-10-21",
+      "time": "20:00",
       "venue": "Studio S1 im. W. Lutosławskiego",
-      "genre": ["Contemporary Classical", "Avant-Garde"],
+      "genre": [
+        "Blues",
+        "Rock"
+      ],
       "status": "on_sale",
-      "tags": ["classical", "contemporary", "festival"],
-      "url": "https://warszawska-jesien.art.pl",
-      "organizer": "Związek Kompozytorów Polskich",
-      "organizerWebsite": "https://zkp.org.pl"
+      "tags": [
+        "lutoslawskiego",
+        "jazz-blues"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/jazz-blues/the-blues-brothers",
+      "organizer": "PANKONCERT sp. z o.o.",
+      "organizerWebsite": "https://www.ebilet.pl/muzyka/jazz-blues/the-blues-brothers"
     },
     {
       "id": 3,
-      "name": "Acoustic Jazz Masters: Leszek Możdżer Trio",
-      "tour": "Polskie Radio Jazz Nights",
-      "date": "2026-10-16",
+      "name": "Wim Mertens",
+      "tour": "Wim Mertens",
+      "date": "2026-10-23",
       "time": "20:00",
       "venue": "Studio S1 im. W. Lutosławskiego",
-      "genre": ["Jazz", "Acoustic Jazz"],
+      "genre": [
+        "Contemporary",
+        "Classical"
+      ],
       "status": "on_sale",
-      "tags": ["jazz", "piano", "live-recording"],
-      "url": "https://studios2.polskieradio.pl/bilety",
-      "organizer": "Polskie Radio Program 2",
-      "organizerWebsite": "https://polskieradio.pl/dwojka"
+      "tags": [
+        "lutoslawskiego",
+        "muzyka-filmowa"
+      ],
+      "url": "https://www.ebilet.pl/klasyka/muzyka-filmowa/wim-mertens",
+      "organizer": "Your Events Art",
+      "organizerWebsite": "https://www.ebilet.pl/klasyka/muzyka-filmowa/wim-mertens"
+    },
+    {
+      "id": 4,
+      "name": "Koncert Wiedeński W Krainie Czardasza - Część 2",
+      "tour": "Koncert Wiedeński W Krainie Czardasza - Część 2",
+      "date": "2026-11-07",
+      "time": "18:00",
+      "venue": "Studio S1 im. W. Lutosławskiego",
+      "genre": [
+        "Classical"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "lutoslawskiego",
+        "koncert"
+      ],
+      "url": "https://www.ebilet.pl/klasyka/koncert/koncert-wiedenski-w-krainie-czardasza",
+      "organizer": "AVIP TERESA MROZEK",
+      "organizerWebsite": "https://www.ebilet.pl/klasyka/koncert/koncert-wiedenski-w-krainie-czardasza"
+    },
+    {
+      "id": 5,
+      "name": "Koncert Wiedeński z Gwiazdami 2027",
+      "tour": "Koncert Wiedeński z Gwiazdami 2027",
+      "date": "2026-12-30",
+      "time": "19:00",
+      "venue": "Studio S1 im. W. Lutosławskiego",
+      "genre": [
+        "Classical"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "lutoslawskiego",
+        "koncert"
+      ],
+      "url": "https://www.ebilet.pl/klasyka/koncert/koncert-wiedenski-z-gwiazdami",
+      "organizer": "AVIP TERESA MROZEK",
+      "organizerWebsite": "https://www.ebilet.pl/klasyka/koncert/koncert-wiedenski-z-gwiazdami"
+    },
+    {
+      "id": 6,
+      "name": "Koncert Wiedeński – Johann Strauss Gala",
+      "tour": "Koncert Wiedeński – Johann Strauss Gala",
+      "date": "2027-01-09",
+      "time": "16:00",
+      "venue": "Studio S1 im. W. Lutosławskiego",
+      "genre": [
+        "Classical"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "lutoslawskiego",
+        "koncert"
+      ],
+      "url": "https://www.ebilet.pl/klasyka/koncert/strauss-gala",
+      "organizer": "AVIP TERESA MROZEK",
+      "organizerWebsite": "https://www.ebilet.pl/klasyka/koncert/strauss-gala"
+    },
+    {
+      "id": 7,
+      "name": "Koncert Wiedeński – Johann Strauss Gala",
+      "tour": "Koncert Wiedeński – Johann Strauss Gala",
+      "date": "2027-01-09",
+      "time": "19:00",
+      "venue": "Studio S1 im. W. Lutosławskiego",
+      "genre": [
+        "Classical"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "lutoslawskiego",
+        "koncert"
+      ],
+      "url": "https://www.ebilet.pl/klasyka/koncert/strauss-gala",
+      "organizer": "AVIP TERESA MROZEK",
+      "organizerWebsite": "https://www.ebilet.pl/klasyka/koncert/strauss-gala"
+    },
+    {
+      "id": 8,
+      "name": "The Gentlemen Show",
+      "tour": "The Gentlemen Show",
+      "date": "2027-02-14",
+      "time": "16:00",
+      "venue": "Studio S1 im. W. Lutosławskiego",
+      "genre": [
+        "Show",
+        "Cabaret"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "lutoslawskiego",
+        "pop"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/the-gentlemen-show",
+      "organizer": "AVIP TERESA MROZEK",
+      "organizerWebsite": "https://www.ebilet.pl/muzyka/pop/the-gentlemen-show"
     }
   ]
 };

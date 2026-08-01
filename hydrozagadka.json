@@ -7,7 +7,7 @@
       "latitude": 52.260651,
       "longitude": 21.034509
     },
-    "website": "http://hydrozagadka.com",
+    "website": "https://www.klubhydrozagadka.com/",
     "phone": "+48 22 619 89 22",
     "stages": [
       {
@@ -16,316 +16,804 @@
         "type": "indoor"
       }
     ],
-    "note": "Klub mieści się na podwórzu fabrycznym przy ul. 11 Listopada 22 na warszawskiej Pradze-Północ."
+    "note": "Klub na podwórku 11 Listopada 22. Kalendarz: klubhydrozagadka.com + biletomat.pl/hydrozagadka + eBilet Places (klub-hydrozagadka). Grudzień: Mentor / Miguel And The Living Dead / Wolfpack (13.12)."
   },
   "concerts": [
     {
       "id": 1,
-      "name": "Voivod + Salo",
-      "tour": "European Tour 2026",
-      "date": "2026-07-28",
-      "time": "16:30",
+      "name": "CASTLE RAT",
+      "tour": "CASTLE RAT",
+      "date": "2026-08-04",
+      "time": "20:00",
       "venue": "Hydrozagadka – Main Stage",
-      "genre": ["Thrash Metal", "Progressive Metal"],
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
       "status": "on_sale",
-      "tags": ["metal", "today"],
-      "url": "https://goingapp.pl/wydarzenie/voivod-warszawa",
-      "organizer": "Knock Out Productions",
-      "organizerWebsite": "https://knockoutprod.net"
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/castle-rat/",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
       "id": 2,
-      "name": "Culture Wars",
-      "tour": "Summer Tour 2026",
-      "date": "2026-07-29",
-      "time": "19:00",
+      "name": "Horror Vacui+Natures Mortes",
+      "tour": "Horror Vacui+Natures Mortes",
+      "date": "2026-08-09",
+      "time": "18:00",
       "venue": "Hydrozagadka – Main Stage",
-      "genre": ["Pop Rock", "Alternative"],
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
       "status": "on_sale",
-      "tags": ["rock"],
-      "url": "https://goingapp.pl/wydarzenie/culture-wars-warszawa",
-      "organizer": "Live Nation Poland",
-      "organizerWebsite": "https://livenation.pl"
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://biletomat.pl/wydarzenia/horror-vacuitba-32475",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
       "id": 3,
-      "name": "NOTHING",
-      "tour": "Tired of Tomorrow Tour",
-      "date": "2026-09-01",
-      "time": "19:00",
+      "name": "RED LEATHER",
+      "tour": "RED LEATHER",
+      "date": "2026-08-18",
+      "time": "20:00",
       "venue": "Hydrozagadka – Main Stage",
-      "genre": ["Shoegaze", "Alternative Rock"],
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
       "status": "on_sale",
-      "tags": ["shoegaze", "rock"],
-      "url": "https://goingapp.pl/wydarzenie/nothing-warszawa",
-      "organizer": "Winiary Bookings",
-      "organizerWebsite": "https://winiarybookings.pl"
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/red-leather/",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
       "id": 4,
-      "name": "kidzlori",
-      "tour": "ENEMY TOUR",
-      "date": "2026-09-04",
-      "time": "19:00",
+      "name": "WINE LIPS + THE BOOJUMS",
+      "tour": "WINE LIPS + THE BOOJUMS",
+      "date": "2026-08-31",
+      "time": "19:30",
       "venue": "Hydrozagadka – Main Stage",
-      "genre": ["Hip-Hop", "Alternative Rap"],
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
       "status": "on_sale",
-      "tags": ["rap", "polish"],
-      "url": "https://goingapp.pl/wydarzenie/kidzlori-enemy-tour",
-      "organizer": "Sold Out Agencies",
-      "organizerWebsite": "https://soldoutagencies.com"
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://biletomat.pl/wydarzenia/wine-lips-the-boojums-31874",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
       "id": 5,
-      "name": "Przebiśniegi",
-      "tour": "Sen Multiplayer tour",
-      "date": "2026-09-12",
-      "time": "20:00",
+      "name": "Nothing",
+      "tour": "Nothing",
+      "date": "2026-09-01",
+      "time": "19:30",
       "venue": "Hydrozagadka – Main Stage",
-      "genre": ["Indie Pop", "Alternative"],
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
       "status": "on_sale",
-      "tags": ["indie", "polish"],
-      "url": "https://goingapp.pl/wydarzenie/przebisniegi-sen-multiplayer-trasa",
-      "organizer": "Fource Entertainment",
-      "organizerWebsite": "https://fource.pl"
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/nothing-koncert",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
       "id": 6,
-      "name": "Havok + Blood Red Throne + Xonor + Eradikated",
-      "tour": "Thrash & Death Over Europe",
-      "date": "2026-10-02",
-      "time": "18:00",
+      "name": "Gustafsson + Ambarchi + Jackson // 07.09.2026 // Hydrozagadka",
+      "tour": "Gustafsson + Ambarchi + Jackson // 07.09.2026 // Hydrozagadka",
+      "date": "2026-09-07",
+      "time": "19:00",
       "venue": "Hydrozagadka – Main Stage",
-      "genre": ["Thrash Metal", "Death Metal"],
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
       "status": "on_sale",
-      "tags": ["metal"],
-      "url": "https://www.rockmetal.pl/koncerty.html?club=3931_Hydrozagadka",
-      "organizer": "Knock Out Productions",
-      "organizerWebsite": "https://knockoutprod.net"
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://biletomat.pl/wydarzenia/gustafsson--ambarchi--jackson--07092026--hydrozagadka-32263",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
       "id": 7,
-      "name": "King Woman",
-      "tour": "European Tour 2026",
-      "date": "2026-10-05",
-      "time": "19:00",
+      "name": "New Constellations",
+      "tour": "New Constellations",
+      "date": "2026-09-08",
+      "time": "20:00",
       "venue": "Hydrozagadka – Main Stage",
-      "genre": ["Doom Metal", "Shoegaze"],
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
       "status": "on_sale",
-      "tags": ["metal", "doom"],
-      "url": "https://koncertyw.pl/hydrozagadka-koncerty/",
-      "organizer": "Winiary Bookings",
-      "organizerWebsite": "https://winiarybookings.pl"
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/new-constellations",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
       "id": 8,
-      "name": "Tender",
-      "tour": "Flux Tour",
-      "date": "2026-10-07",
-      "time": "20:00",
+      "name": "Brokenchord",
+      "tour": "Brokenchord",
+      "date": "2026-09-10",
+      "time": "18:00",
       "venue": "Hydrozagadka – Main Stage",
-      "genre": ["Indie Electronic", "Synthpop"],
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
       "status": "on_sale",
-      "tags": ["electronic", "indie"],
-      "url": "https://koncertyw.pl/hydrozagadka-koncerty/",
-      "organizer": "Fource Entertainment",
-      "organizerWebsite": "https://fource.pl"
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/elektro-techno/brokenchord",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
       "id": 9,
-      "name": "Xandria + Seven Spires + Secret Rule",
-      "tour": "The Wonders Still Waiting Tour",
-      "date": "2026-10-13",
-      "time": "18:30",
+      "name": "Komety – koncert premierowy płyty „Noc z Kleopatrą”",
+      "tour": "Komety – koncert premierowy płyty „Noc z Kleopatrą”",
+      "date": "2026-09-11",
+      "time": "20:00",
       "venue": "Hydrozagadka – Main Stage",
-      "genre": ["Symphonic Metal"],
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
       "status": "on_sale",
-      "tags": ["metal"],
-      "url": "https://www.rockmetal.pl/koncerty.html?club=3931_Hydrozagadka",
-      "organizer": "Knock Out Productions",
-      "organizerWebsite": "https://knockoutprod.net"
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/komety-koncert-premierowy-plyty-noc-z-kleopatra/",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
       "id": 10,
-      "name": "Declan Welsh and The Decadent West",
-      "tour": "European Tour 2026",
-      "date": "2026-10-14",
-      "time": "19:30",
+      "name": "Clarion",
+      "tour": "Clarion",
+      "date": "2026-09-15",
+      "time": "20:00",
       "venue": "Hydrozagadka – Main Stage",
-      "genre": ["Indie Rock", "Post-Punk"],
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
       "status": "on_sale",
-      "tags": ["indie", "rock"],
-      "url": "https://koncertyw.pl/hydrozagadka-koncerty/",
-      "organizer": "Fource Entertainment",
-      "organizerWebsite": "https://fource.pl"
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/clarion",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
       "id": 11,
-      "name": "Weedpecker + Ampacity + Snakes Snakes Snakes",
-      "tour": "Psychedelic Night 2026",
-      "date": "2026-10-15",
-      "time": "19:00",
+      "name": "Ryosuke Kiyasu (JP) / GORZ (CH) / Senyawa (ID) / Everything is Psychedelic (UK) Avant Art Festival",
+      "tour": "Ryosuke Kiyasu (JP) / GORZ (CH) / Senyawa (ID) / Everything is Psychedelic (UK) Avant Art Festival",
+      "date": "2026-09-18",
+      "time": "20:00",
       "venue": "Hydrozagadka – Main Stage",
-      "genre": ["Stoner Rock", "Psychedelic Rock"],
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
       "status": "on_sale",
-      "tags": ["stoner", "rock"],
-      "url": "https://www.rockmetal.pl/koncerty.html?club=3931_Hydrozagadka",
-      "organizer": "Left Hand Sounds",
-      "organizerWebsite": "https://lefthandsounds.org"
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://biletomat.pl/wydarzenia/ryosuke-kiyasu-jp--gorz-ch--senyawa-id--everything-is-psychedelic-uk-33008",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
       "id": 12,
-      "name": "Ella Eyre",
-      "tour": "UK & European Tour 2026",
-      "date": "2026-10-20",
-      "time": "20:00",
+      "name": "Tenside + Aurorawave + Sugar Spine",
+      "tour": "Tenside + Aurorawave + Sugar Spine",
+      "date": "2026-09-24",
+      "time": "19:00",
       "venue": "Hydrozagadka – Main Stage",
-      "genre": ["R&B", "Pop"],
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
       "status": "on_sale",
-      "tags": ["pop", "rnb"],
-      "url": "https://koncertyw.pl/hydrozagadka-koncerty/",
-      "organizer": "Live Nation Poland",
-      "organizerWebsite": "https://livenation.pl"
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/tenside",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
       "id": 13,
-      "name": "Triggerfinger",
-      "tour": "Album Tour 2026",
-      "date": "2026-10-25",
-      "time": "20:00",
+      "name": "Blockhead / ProleteR / Arms and Sleepers",
+      "tour": "Blockhead / ProleteR / Arms and Sleepers",
+      "date": "2026-09-26",
+      "time": "19:30",
       "venue": "Hydrozagadka – Main Stage",
-      "genre": ["Hard Rock", "Blues Rock"],
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
       "status": "on_sale",
-      "tags": ["rock"],
-      "url": "https://pik.warszawa.pl/miejsca/klub-hydrozagadka/",
-      "organizer": "Fource Entertainment",
-      "organizerWebsite": "https://fource.pl"
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://biletomat.pl/wydarzenia/blockhead-proleter-arms-and-sleepers-31026",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
       "id": 14,
-      "name": "Eleine",
-      "tour": "We Shall Remain Tour",
-      "date": "2026-11-03",
-      "time": "19:00",
+      "name": "CHCE WASZE ZARAZKI TOUR",
+      "tour": "CHCE WASZE ZARAZKI TOUR",
+      "date": "2026-09-27",
+      "time": "20:00",
       "venue": "Hydrozagadka – Main Stage",
-      "genre": ["Symphonic Metal", "Dark Metal"],
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
       "status": "on_sale",
-      "tags": ["metal"],
-      "url": "https://www.rockmetal.pl/koncerty.html?club=3931_Hydrozagadka",
-      "organizer": "Knock Out Productions",
-      "organizerWebsite": "https://knockoutprod.net"
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://biletomat.pl/wydarzenia/chce-wasze-zarazki-tour-32115",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
       "id": 15,
-      "name": "Sports",
-      "tour": "Get Good Tour",
-      "date": "2026-11-04",
-      "time": "19:30",
+      "name": "Jude York",
+      "tour": "Jude York",
+      "date": "2026-09-28",
+      "time": "20:00",
       "venue": "Hydrozagadka – Main Stage",
-      "genre": ["Indie Pop", "Funk"],
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
       "status": "on_sale",
-      "tags": ["indie"],
-      "url": "https://koncertyw.pl/hydrozagadka-koncerty/",
-      "organizer": "Fource Entertainment",
-      "organizerWebsite": "https://fource.pl"
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/jude-york",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
       "id": 16,
-      "name": "Monolord + Mars Red Sky",
-      "tour": "Co-Headline Tour 2026",
-      "date": "2026-11-07",
-      "time": "19:00",
+      "name": "FUTURE PALACE + As Everything Unfolds",
+      "tour": "FUTURE PALACE + As Everything Unfolds",
+      "date": "2026-09-29",
+      "time": "20:00",
       "venue": "Hydrozagadka – Main Stage",
-      "genre": ["Doom Metal", "Stoner Rock"],
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
       "status": "on_sale",
-      "tags": ["metal", "stoner"],
-      "url": "https://www.rockmetal.pl/koncerty.html?club=3931_Hydrozagadka",
-      "organizer": "Winiary Bookings",
-      "organizerWebsite": "https://winiarybookings.pl"
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/future-palace-as-everything-unfolds/",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
       "id": 17,
-      "name": "The Ruins Of Beverast + Esoteric + Imha Tarikat",
-      "tour": "European Tour",
-      "date": "2026-11-23",
-      "time": "18:30",
+      "name": "Naxatras",
+      "tour": "Naxatras",
+      "date": "2026-09-30",
+      "time": "19:00",
       "venue": "Hydrozagadka – Main Stage",
-      "genre": ["Black Metal", "Funeral Doom"],
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
       "status": "on_sale",
-      "tags": ["metal", "black-metal"],
-      "url": "https://www.rockmetal.pl/koncerty.html?club=3931_Hydrozagadka",
-      "organizer": "Left Hand Sounds",
-      "organizerWebsite": "https://lefthandsounds.org"
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/naxatras",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
       "id": 18,
-      "name": "Sace6",
-      "tour": "World Tour 2026",
-      "date": "2026-12-02",
-      "time": "20:00",
+      "name": "Havok + Blood Red Throne + Xonor + Eradikated",
+      "tour": "Havok + Blood Red Throne + Xonor + Eradikated",
+      "date": "2026-10-02",
+      "time": "18:30",
       "venue": "Hydrozagadka – Main Stage",
-      "genre": ["Alternative Hip-Hop", "Emo Rap"],
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
       "status": "on_sale",
-      "tags": ["hiphop"],
-      "url": "https://koncertyw.pl/hydrozagadka-koncerty/",
-      "organizer": "Fource Entertainment",
-      "organizerWebsite": "https://fource.pl"
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/havok",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
       "id": 19,
-      "name": "Mentor + Miguel and The Living Dead + Wolfpack Heading Nowhere",
-      "tour": "Winter Metal Assault",
-      "date": "2026-12-13",
-      "time": "18:30",
+      "name": "Holy Fuck",
+      "tour": "Holy Fuck",
+      "date": "2026-10-04",
+      "time": "20:00",
       "venue": "Hydrozagadka – Main Stage",
-      "genre": ["Thrash Metal", "Gothic Rock", "Punk"],
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
       "status": "on_sale",
-      "tags": ["metal", "punk"],
-      "url": "https://www.rockmetal.pl/koncerty.html?club=3931_Hydrozagadka",
-      "organizer": "Knock Out Productions",
-      "organizerWebsite": "https://knockoutprod.net"
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/holy-fuck/",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
       "id": 20,
-      "name": "Panzerfaust",
-      "tour": "The Suns of Perdition Tour",
-      "date": "2026-12-20",
-      "time": "19:00",
+      "name": "King Woman",
+      "tour": "King Woman",
+      "date": "2026-10-05",
+      "time": "20:00",
       "venue": "Hydrozagadka – Main Stage",
-      "genre": ["Black Metal"],
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
       "status": "on_sale",
-      "tags": ["metal", "black-metal"],
-      "url": "https://koncertyw.pl/hydrozagadka-koncerty/",
-      "organizer": "Left Hand Sounds",
-      "organizerWebsite": "https://lefthandsounds.org"
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/king-woman",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
       "id": 21,
-      "name": "J. Bernardt",
-      "tour": "Solo Tour 2027",
-      "date": "2027-01-14",
-      "time": "19:30",
+      "name": "TENDER",
+      "tour": "TENDER",
+      "date": "2026-10-07",
+      "time": "20:00",
       "venue": "Hydrozagadka – Main Stage",
-      "genre": ["Indie Pop", "Electronic"],
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
       "status": "on_sale",
-      "tags": ["indie"],
-      "url": "https://pik.warszawa.pl/miejsca/klub-hydrozagadka/",
-      "organizer": "Fource Entertainment",
-      "organizerWebsite": "https://fource.pl"
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/tender/",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
       "id": 22,
-      "name": "Draconian + Saturnus + Ann My Guard",
-      "tour": "Doom Over Europe 2027",
-      "date": "2027-02-23",
-      "time": "18:30",
+      "name": "DUB PISTOLS",
+      "tour": "DUB PISTOLS",
+      "date": "2026-10-09",
+      "time": "20:00",
       "venue": "Hydrozagadka – Main Stage",
-      "genre": ["Gothic Metal", "Doom Metal"],
+      "genre": [
+        "Electronic"
+      ],
       "status": "on_sale",
-      "tags": ["metal", "doom"],
-      "url": "https://www.rockmetal.pl/koncerty.html?club=3931_Hydrozagadka",
-      "organizer": "Knock Out Productions",
-      "organizerWebsite": "https://knockoutprod.net"
+      "tags": [
+        "hydrozagadka",
+        "electronic"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/dub-pistols/",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 23,
+      "name": "Krallice (US) Avant Art Festival 2026 WARSZAWA",
+      "tour": "Krallice (US) Avant Art Festival 2026 WARSZAWA",
+      "date": "2026-10-11",
+      "time": "19:00",
+      "venue": "Hydrozagadka – Main Stage",
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://biletomat.pl/wydarzenia/krallice-us-33053",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 24,
+      "name": "girli",
+      "tour": "girli",
+      "date": "2026-10-12",
+      "time": "18:00",
+      "venue": "Hydrozagadka – Main Stage",
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/girli",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 25,
+      "name": "Xandria + Seven Spires, Secret Rule",
+      "tour": "Xandria + Seven Spires, Secret Rule",
+      "date": "2026-10-13",
+      "time": "20:00",
+      "venue": "Hydrozagadka – Main Stage",
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/xandria",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 26,
+      "name": "Declan Welsh and The Decadent West",
+      "tour": "Declan Welsh and The Decadent West",
+      "date": "2026-10-14",
+      "time": "18:00",
+      "venue": "Hydrozagadka – Main Stage",
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/declan-welsh-and-the-decadent-west",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 27,
+      "name": "Weedpecker, Ampacity, Snakes Snakes Snakes | WARSZAWA",
+      "tour": "Weedpecker, Ampacity, Snakes Snakes Snakes | WARSZAWA",
+      "date": "2026-10-15",
+      "time": "19:00",
+      "venue": "Hydrozagadka – Main Stage",
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://biletomat.pl/wydarzenia/weedpecker-ampacity-31401",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 28,
+      "name": "Metro - Trasa 365 widoków na przyszłość",
+      "tour": "Metro - Trasa 365 widoków na przyszłość",
+      "date": "2026-10-23",
+      "time": "20:00",
+      "venue": "Hydrozagadka – Main Stage",
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/metro",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 29,
+      "name": "Triggerfinger",
+      "tour": "Triggerfinger",
+      "date": "2026-10-25",
+      "time": "20:00",
+      "venue": "Hydrozagadka – Main Stage",
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/triggerfinger",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 30,
+      "name": "THE CLOCKWORKS",
+      "tour": "THE CLOCKWORKS",
+      "date": "2026-10-27",
+      "time": "20:00",
+      "venue": "Hydrozagadka – Main Stage",
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/the-clockworks/",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 31,
+      "name": "ELEINE",
+      "tour": "ELEINE",
+      "date": "2026-11-03",
+      "time": "20:00",
+      "venue": "Hydrozagadka – Main Stage",
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/eleine/",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 32,
+      "name": "SPORTS",
+      "tour": "SPORTS",
+      "date": "2026-11-04",
+      "time": "20:00",
+      "venue": "Hydrozagadka – Main Stage",
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/sports/",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 33,
+      "name": "Wij, Fertile Hump I Warszawa",
+      "tour": "Wij, Fertile Hump I Warszawa",
+      "date": "2026-11-13",
+      "time": "19:00",
+      "venue": "Hydrozagadka – Main Stage",
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://biletomat.pl/wydarzenia/wij-fertile-hump-32984",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 34,
+      "name": "Żywiołak koncert / Warszawa / 20.11 / Hydrozagadka",
+      "tour": "Żywiołak koncert / Warszawa / 20.11 / Hydrozagadka",
+      "date": "2026-11-20",
+      "time": "19:30",
+      "venue": "Hydrozagadka – Main Stage",
+      "genre": [
+        "Folk",
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "folk",
+        "rock"
+      ],
+      "url": "https://biletomat.pl/wydarzenia/zywiolak-24350",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 35,
+      "name": "SPY • COMBUST • SIDESTEP | 27.11 WARSZAWA • HYDROZAGADKA",
+      "tour": "SPY • COMBUST • SIDESTEP | 27.11 WARSZAWA • HYDROZAGADKA",
+      "date": "2026-11-27",
+      "time": "19:00",
+      "venue": "Hydrozagadka – Main Stage",
+      "genre": [
+        "Metal",
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "metal",
+        "rock"
+      ],
+      "url": "https://biletomat.pl/wydarzenia/spy-combust-sidestep-31827",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 36,
+      "name": "Zebrahead + Teenage Bottlerocket",
+      "tour": "Zebrahead + Teenage Bottlerocket",
+      "date": "2026-11-28",
+      "time": "20:00",
+      "venue": "Hydrozagadka – Main Stage",
+      "genre": [
+        "Rock",
+        "Alternative"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "rock",
+        "alternative"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/zebrahead-teenage-bottlerocket/",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 37,
+      "name": "Mentor, Miguel And The Living Dead, Wolfpack Heading Nowhere | Warszawa",
+      "tour": "Mentor, Miguel And The Living Dead, Wolfpack Heading Nowhere | Warszawa",
+      "date": "2026-12-13",
+      "time": "19:00",
+      "venue": "Hydrozagadka – Main Stage",
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://biletomat.pl/wydarzenia/mentor-miguel-and-the-living-dead-wolfpack-heading-nowhere-32344",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 38,
+      "name": "WIŚNIOSZ 05.06.2027 || Hydrozagadka || Warszawa",
+      "tour": "WIŚNIOSZ 05.06.2027 || Hydrozagadka || Warszawa",
+      "date": "2027-06-05",
+      "time": "17:00",
+      "venue": "Hydrozagadka – Main Stage",
+      "genre": [
+        "Live",
+        "Alternative"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "live",
+        "alternative"
+      ],
+      "url": "https://biletomat.pl/wydarzenia/wisniosz-05062027-hydrozagadka-warszawa-32082",
+      "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
     }
   ]
 }

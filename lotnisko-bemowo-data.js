@@ -1,64 +1,79 @@
-﻿window.LOTNISKO_BEMOWO_DATA = {
+window.LOTNISKO_BEMOWO_DATA = {
   "venue": {
-    "name": "Lotnisko Bemowo (Babice)",
+    "name": "Lotnisko Bemowo (Warszawa-Babice)",
     "location": "Warsaw, Poland",
-    "address": "ul. Księżycowa 1 / ul. Piastów Śląskich, 01-495 Warszawa",
+    "address": "ul. gen. Sylwestra Kaliskiego 57, 01-476 Warszawa",
     "coordinates": {
       "latitude": 52.268333,
       "longitude": 20.913889
     },
-    "website": "https://www.bemowo.waw.pl",
+    "website": "https://bemowo.um.warszawa.pl/",
+    "phone": "",
     "stages": [
       {
         "name": "Lotnisko Bemowo – Płyta Główna / Scena Plenerowa",
-        "fullAddress": "ul. Księżycowa 1, 01-495 Warszawa",
+        "fullAddress": "ul. gen. Sylwestra Kaliskiego 57, 01-476 Warszawa",
         "type": "outdoor"
       }
     ],
-    "note": "Jedna z największych przestrzeni plenerowych w Polsce, zdolna pomieścić od kilkudziesięciu do ponad 100 tysięcy widzów. Miejsce kultowych koncertów megagwiazd (np. Metallica, AC/DC, Michael Jackson) oraz festiwali hip-hopowych i wyścigów motorowych."
+    "note": "Duża przestrzeń plenerowa (dawne lotnisko Babice). Oficjalna dzielnica: bemowo.um.warszawa.pl (www.bemowo.waw.pl nie działa). Kalendarz z eBilet Places API. Usunięto SBM FFestival (domena na sprzedaż / nie na Bemowie), Warsaw Motor Show (Ptak Nadarzyn) i On-Air."
   },
   "concerts": [
     {
       "id": 1,
-      "name": "SBM FFestival 2026",
-      "tour": "Edycja 2026",
-      "date": "2026-08-27",
+      "name": "Męskie Granie 2026 Warszawa – PIĄTEK",
+      "tour": "Finał trasy · Lotnisko Bemowo",
+      "date": "2026-08-21",
       "time": "15:00",
       "venue": "Lotnisko Bemowo – Płyta Główna / Scena Plenerowa",
-      "genre": ["Hip-Hop", "Trap"],
+      "genre": ["Festival", "Pop", "Hip-Hop", "Rock"],
       "status": "on_sale",
-      "tags": ["hip-hop", "rap", "festival", "outdoor"],
-      "url": "https://sbmffestival.pl",
-      "organizer": "SBM Label / Sold Out Agencies",
-      "organizerWebsite": "https://soldoutagencies.com"
+      "tags": ["meskie-granie", "festival", "outdoor", "bemowo"],
+      "url": "https://www.ebilet.pl/muzyka/festiwale/meskie-granie",
+      "organizer": "LIVE Sp. z o.o.",
+      "organizerWebsite": "https://pik.warszawa.pl/muzyka/koncert/meskie-granie-warszawa/"
     },
     {
       "id": 2,
-      "name": "Warsaw Motor Show & Drift Open",
-      "tour": "Automotive Summer Edition",
-      "date": "2026-09-05",
-      "time": "10:00",
+      "name": "Męskie Granie 2026 Warszawa – SOBOTA",
+      "tour": "Finał trasy · Lotnisko Bemowo",
+      "date": "2026-08-22",
+      "time": "15:00",
       "venue": "Lotnisko Bemowo – Płyta Główna / Scena Plenerowa",
-      "genre": ["Automotive", "Motorsport"],
+      "genre": ["Festival", "Pop", "Hip-Hop", "Rock"],
       "status": "on_sale",
-      "tags": ["motorsport", "cars", "outdoor"],
-      "url": "https://ebilet.pl/biznes/targi/warsaw-motor-show",
-      "organizer": "Ptak Warsaw Expo / Auto Klub",
-      "organizerWebsite": "https://warsawmotorshow.com"
+      "tags": ["meskie-granie", "festival", "outdoor", "bemowo"],
+      "url": "https://www.ebilet.pl/muzyka/festiwale/meskie-granie",
+      "organizer": "LIVE Sp. z o.o.",
+      "organizerWebsite": "https://pik.warszawa.pl/muzyka/koncert/meskie-granie-warszawa/"
     },
     {
       "id": 3,
-      "name": "On-Air Festival 2027",
-      "tour": "Summer Open Air",
-      "date": "2027-09-03",
+      "name": "JIMEK | Orkiestra | Goście – Historia Polskiego Hip-Hopu. Rozdział III Ostatni",
+      "tour": "Finał projektu · 12.09.2026",
+      "date": "2026-09-12",
+      "time": "19:30",
+      "venue": "Lotnisko Bemowo – Płyta Główna / Scena Plenerowa",
+      "genre": ["Hip-Hop", "Orchestral", "Live"],
+      "status": "on_sale",
+      "tags": ["jimek", "hip-hop", "orchestra", "bemowo"],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/jimek",
+      "organizer": "NOTE THE NOTE",
+      "organizerWebsite": "https://hphh.pl/"
+    },
+    {
+      "id": 4,
+      "name": "ZORZA 2027",
+      "tour": "30–31.07.2027 · Lotnisko Bemowo",
+      "date": "2027-07-30",
       "time": "16:00",
       "venue": "Lotnisko Bemowo – Płyta Główna / Scena Plenerowa",
-      "genre": ["Indie Rock", "Electronic", "Pop"],
+      "genre": ["Festival", "Music"],
       "status": "on_sale",
-      "tags": ["festival", "indie", "electronic", "outdoor"],
-      "url": "https://onairfestival.pl",
-      "organizer": "Follow The Step",
-      "organizerWebsite": "https://followthestep.com"
+      "tags": ["zorza", "festival", "outdoor", "bemowo"],
+      "url": "https://www.ebilet.pl/muzyka/festiwale/zorza",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/lotnisko-bemowo-warszawa-babice"
     }
   ]
 };

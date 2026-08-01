@@ -1,4 +1,4 @@
-﻿window.TORWAR_DATA = {
+window.TORWAR_DATA = {
   "venue": {
     "name": "Hala COS Torwar",
     "location": "Warsaw, Poland",
@@ -7,7 +7,7 @@
       "latitude": 52.222384,
       "longitude": 21.042738
     },
-    "website": "https://torwar.cos.pl",
+    "website": "https://torwar.cos.pl/",
     "phone": "+48 22 529 89 00",
     "stages": [
       {
@@ -16,204 +16,445 @@
         "type": "indoor"
       }
     ],
-    "note": "Główna hala widowiskowo-sportowa Centralnego Ośrodka Sportu w Warszawie, mieszcząca od 5000 do 8000 widzów podczas koncertów halowych"
+    "note": "Hala widowiskowo-sportowa COS Torwar. Kalendarz: torwar.cos.pl + eBilet Places (torwar). Usunięto zmyślone wpisy; Torwar II (lodowisko) osobno wyłączone z filtra."
   },
   "concerts": [
     {
       "id": 1,
-      "name": "Judas Priest + The Bastard Sons",
-      "tour": "Faithkeepers Tour 2026",
-      "date": "2026-07-28",
-      "time": "18:00",
-      "venue": "COS Torwar – Arena Główna",
-      "genre": ["Heavy Metal"],
-      "status": "on_sale",
-      "tags": ["metal", "heavy-metal", "legend"],
-      "url": "https://www.ticketmaster.pl/venue/cos-torwar-warszawa-bilety/tor/105",
-      "organizer": "Live Nation Poland",
-      "organizerWebsite": "https://www.livenation.pl"
-    },
-    {
-      "id": 2,
-      "name": "Joji + Tommy Richman",
-      "tour": "SOLARIS Tour",
+      "name": "Joji: Solaris",
+      "tour": "Solaris Tour 2026",
       "date": "2026-08-23",
       "time": "18:00",
       "venue": "COS Torwar – Arena Główna",
-      "genre": ["Alternative R&B", "Lo-Fi", "Indie Pop"],
+      "genre": [
+        "Pop",
+        "R&B"
+      ],
       "status": "on_sale",
-      "tags": ["rnb", "pop", "indie"],
-      "url": "https://www.ticketmaster.pl/venue/cos-torwar-warszawa-bilety/tor/105",
-      "organizer": "Live Nation / Ticketmaster",
-      "organizerWebsite": "https://www.ticketmaster.pl"
+      "tags": [
+        "torwar",
+        "pop"
+      ],
+      "url": "https://torwar.cos.pl/",
+      "organizer": "COS Torwar",
+      "organizerWebsite": "https://torwar.cos.pl/"
+    },
+    {
+      "id": 2,
+      "name": "Comedy x Music Festival - Dzień 1 Stand-up",
+      "tour": "Comedy x Music Festival - Dzień 1 Stand-up",
+      "date": "2026-09-04",
+      "time": "19:00",
+      "venue": "COS Torwar – Arena Główna",
+      "genre": [
+        "Concert",
+        "Live"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar"
+      ],
+      "url": "https://torwar.cos.pl/",
+      "organizer": "COS Torwar",
+      "organizerWebsite": "https://torwar.cos.pl/"
     },
     {
       "id": 3,
-      "name": "The Pussycat Dolls + Lil Kim",
-      "tour": "PCD FOREVER TOUR",
-      "date": "2026-09-16",
-      "time": "17:30",
+      "name": "Comedy x Music Festival - Dzień 2 Hip-hop",
+      "tour": "Comedy x Music Festival - Dzień 2 Hip-hop",
+      "date": "2026-09-05",
+      "time": "19:00",
       "venue": "COS Torwar – Arena Główna",
-      "genre": ["Pop", "R&B", "Dance-Pop"],
+      "genre": [
+        "Concert",
+        "Live"
+      ],
       "status": "on_sale",
-      "tags": ["pop", "dance"],
-      "url": "https://www.ticketmaster.pl/venue/cos-torwar-warszawa-bilety/tor/105",
-      "organizer": "Live Nation Poland",
-      "organizerWebsite": "https://www.livenation.pl"
+      "tags": [
+        "torwar"
+      ],
+      "url": "https://torwar.cos.pl/",
+      "organizer": "COS Torwar",
+      "organizerWebsite": "https://torwar.cos.pl/"
     },
     {
       "id": 4,
-      "name": "Joost Klein",
-      "tour": "Joost Klein World Tour 2026",
-      "date": "2026-10-03",
-      "time": "20:00",
+      "name": "The Pussycat Dolls",
+      "tour": "The Pussycat Dolls",
+      "date": "2026-09-16",
+      "time": "19:00",
       "venue": "COS Torwar – Arena Główna",
-      "genre": ["Eurodance", "Hardstyle", "Hip-Hop"],
+      "genre": [
+        "Concert",
+        "Live"
+      ],
       "status": "on_sale",
-      "tags": ["electronic", "dance", "hip-hop"],
-      "url": "https://www.ticketmaster.pl/venue/cos-torwar-warszawa-bilety/tor/105",
-      "organizer": "Fource Entertainment",
-      "organizerWebsite": "https://fource.pl"
+      "tags": [
+        "torwar"
+      ],
+      "url": "https://torwar.cos.pl/",
+      "organizer": "COS Torwar",
+      "organizerWebsite": "https://torwar.cos.pl/"
     },
     {
       "id": 5,
-      "name": "Mrozu",
-      "tour": "Odpowiedni Moment Tour - Dzień 1",
-      "date": "2026-10-07",
-      "time": "18:00",
+      "name": "Beksiński.Live",
+      "tour": "Beksiński.Live",
+      "date": "2026-09-20",
+      "time": "20:00",
       "venue": "COS Torwar – Arena Główna",
-      "genre": ["Pop", "Soul", "Funk"],
+      "genre": [
+        "Concert",
+        "Live"
+      ],
       "status": "on_sale",
-      "tags": ["pop", "polish", "soul"],
-      "url": "https://www.ticketmaster.pl/venue/cos-torwar-warszawa-bilety/tor/105",
-      "organizer": "Good Music Productions",
-      "organizerWebsite": "https://goodmusic.pl"
+      "tags": [
+        "torwar",
+        "inne"
+      ],
+      "url": "https://www.ebilet.pl/widowiska/inne/beksinski-live",
+      "organizer": "L2L Sp z o.o.",
+      "organizerWebsite": "https://torwar.cos.pl/"
     },
     {
       "id": 6,
-      "name": "Mrozu",
-      "tour": "Odpowiedni Moment Tour - Dzień 2",
-      "date": "2026-10-08",
-      "time": "18:00",
+      "name": "Otsochodzi - RIOTT",
+      "tour": "Otsochodzi - RIOTT",
+      "date": "2026-10-01",
+      "time": "20:00",
       "venue": "COS Torwar – Arena Główna",
-      "genre": ["Pop", "Soul", "Funk"],
+      "genre": [
+        "Concert",
+        "Live"
+      ],
       "status": "on_sale",
-      "tags": ["pop", "polish", "soul"],
-      "url": "https://www.ticketmaster.pl/venue/cos-torwar-warszawa-bilety/tor/105",
-      "organizer": "Good Music Productions",
-      "organizerWebsite": "https://goodmusic.pl"
+      "tags": [
+        "torwar",
+        "hip-hop-rap"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/otsochodzi",
+      "organizer": "Revolume Sp. z o.o.",
+      "organizerWebsite": "https://torwar.cos.pl/"
     },
     {
       "id": 7,
-      "name": "Anastacia",
-      "tour": "#NTKTOUR 2026",
-      "date": "2026-10-13",
-      "time": "18:00",
+      "name": "Otsochodzi - RIOTT",
+      "tour": "Otsochodzi - RIOTT",
+      "date": "2026-10-02",
+      "time": "20:00",
       "venue": "COS Torwar – Arena Główna",
-      "genre": ["Pop", "Pop Rock", "Soul"],
+      "genre": [
+        "Concert",
+        "Live"
+      ],
       "status": "on_sale",
-      "tags": ["pop", "rock"],
-      "url": "https://www.ebilet.pl/muzyka/pop/anastacia",
-      "organizer": "Live Nation Poland",
-      "organizerWebsite": "https://www.livenation.pl"
+      "tags": [
+        "torwar",
+        "hip-hop-rap"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/otsochodzi",
+      "organizer": "Revolume Sp. z o.o.",
+      "organizerWebsite": "https://torwar.cos.pl/"
     },
     {
       "id": 8,
-      "name": "Europe + The Damn Truth",
-      "tour": "The Final Countdown 40th Anniversary Tour",
-      "date": "2026-10-20",
-      "time": "18:00",
+      "name": "Joost Klein: World Tour",
+      "tour": "Joost Klein: World Tour",
+      "date": "2026-10-03",
+      "time": "20:00",
       "venue": "COS Torwar – Arena Główna",
-      "genre": ["Hard Rock", "Glam Metal"],
+      "genre": [
+        "Concert",
+        "Live"
+      ],
       "status": "on_sale",
-      "tags": ["rock", "hard-rock"],
-      "url": "https://torwar.cos.pl/pl/8350/europe",
-      "organizer": "Live Nation Poland",
-      "organizerWebsite": "https://www.livenation.pl"
+      "tags": [
+        "torwar",
+        "elektro-techno"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/elektro-techno/joost-klein",
+      "organizer": "Fource Entertainment sp. z o o",
+      "organizerWebsite": "https://torwar.cos.pl/"
     },
     {
       "id": 9,
-      "name": "Ich Troje",
-      "tour": "30 Lat Ich Troje - Koncert Jubileuszowy",
-      "date": "2026-12-05",
+      "name": "Kabaret Neo-Nówka: Pokolenie DNA - Nowy Program 2026",
+      "tour": "Kabaret Neo-Nówka: Pokolenie DNA - Nowy Program 2026",
+      "date": "2026-10-11",
       "time": "19:00",
       "venue": "COS Torwar – Arena Główna",
-      "genre": ["Pop Rock"],
+      "genre": [
+        "Concert",
+        "Live"
+      ],
       "status": "on_sale",
-      "tags": ["pop", "polish"],
-      "url": "https://www.ticketmaster.pl/venue/cos-torwar-warszawa-bilety/tor/105",
-      "organizer": "Red Smoke Events",
-      "organizerWebsite": "https://www.ticketmaster.pl"
+      "tags": [
+        "torwar",
+        "kabarety"
+      ],
+      "url": "https://www.ebilet.pl/widowiska/kabarety/kabaret-neo-nowka-nowy-program",
+      "organizer": "QUALITIM Sp. z o.o.",
+      "organizerWebsite": "https://torwar.cos.pl/"
     },
     {
       "id": 10,
-      "name": "Kuba Badach",
-      "tour": "Jazzy Christmas 2026/2027",
-      "date": "2027-01-08",
-      "time": "19:00",
+      "name": "Anastacia",
+      "tour": "Anastacia",
+      "date": "2026-10-13",
+      "time": "18:00",
       "venue": "COS Torwar – Arena Główna",
-      "genre": ["Jazz", "Pop", "Christmas"],
+      "genre": [
+        "Concert",
+        "Live"
+      ],
       "status": "on_sale",
-      "tags": ["jazz", "christmas", "polish"],
-      "url": "https://torwar.cos.pl/pl/8433/kuba-badach-jazzy-christmas",
-      "organizer": "Kuba Badach / E-Bilet",
-      "organizerWebsite": "https://www.ebilet.pl"
+      "tags": [
+        "torwar",
+        "pop"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/anastacia",
+      "organizer": "Live Nation",
+      "organizerWebsite": "https://torwar.cos.pl/"
     },
     {
       "id": 11,
-      "name": "Zadzwońcie po milicję!",
-      "tour": "Koncert Rockowy w klimacie PRL",
-      "date": "2027-01-09",
-      "time": "18:00",
+      "name": "Khalid: It’s Always Summer Somewhere Tour",
+      "tour": "Khalid: It’s Always Summer Somewhere Tour",
+      "date": "2026-10-14",
+      "time": "20:00",
       "venue": "COS Torwar – Arena Główna",
-      "genre": ["Rock", "Polish Rock"],
+      "genre": [
+        "Concert",
+        "Live"
+      ],
       "status": "on_sale",
-      "tags": ["rock", "polish", "festival"],
-      "url": "https://visualproduction.pl/koncert-zadzwoncie-po-milicje-warszawa/",
-      "organizer": "Visual Production",
-      "organizerWebsite": "https://visualproduction.pl"
+      "tags": [
+        "torwar",
+        "pop"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/khalid",
+      "organizer": "Alter Art",
+      "organizerWebsite": "https://torwar.cos.pl/"
     },
     {
       "id": 12,
-      "name": "Beata Kozidrak x KAMP!",
-      "tour": "House of Beata Live 2027",
-      "date": "2027-02-19",
-      "time": "19:00",
+      "name": "Gibbs - zrobiłem to dla NURTU",
+      "tour": "Gibbs - zrobiłem to dla NURTU",
+      "date": "2026-10-17",
+      "time": "20:00",
       "venue": "COS Torwar – Arena Główna",
-      "genre": ["Pop", "Synthpop", "Electronic"],
+      "genre": [
+        "Concert",
+        "Live"
+      ],
       "status": "on_sale",
-      "tags": ["pop", "electronic", "polish"],
-      "url": "https://torwar.cos.pl/pl/8733/beata-x-kamp",
-      "organizer": "eBilet / Live Nation",
-      "organizerWebsite": "https://www.ebilet.pl"
+      "tags": [
+        "torwar",
+        "hip-hop-rap"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/gibbs",
+      "organizer": "QUEQUALITY SP. Z O.O.",
+      "organizerWebsite": "https://torwar.cos.pl/"
     },
     {
       "id": 13,
-      "name": "Jimmy Carr",
-      "tour": "Laughs Funny World Tour",
-      "date": "2027-03-18",
+      "name": "THE HARLEM GLOBETROTTERS",
+      "tour": "THE HARLEM GLOBETROTTERS",
+      "date": "2026-10-19",
       "time": "19:00",
       "venue": "COS Torwar – Arena Główna",
-      "genre": ["Stand-up Comedy"],
+      "genre": [
+        "Concert",
+        "Live"
+      ],
       "status": "on_sale",
-      "tags": ["comedy", "stand-up"],
-      "url": "https://www.ticketmaster.pl/venue/cos-torwar-warszawa-bilety/tor/105",
-      "organizer": "Fource Entertainment",
-      "organizerWebsite": "https://fource.pl"
+      "tags": [
+        "torwar",
+        "pozostale"
+      ],
+      "url": "https://www.ebilet.pl/sport/pozostale/harlem-globetrotters",
+      "organizer": "MOTIONMUSIC",
+      "organizerWebsite": "https://torwar.cos.pl/"
     },
     {
       "id": 14,
-      "name": "Ewa Farna",
-      "tour": "TOREWAR – 20 lat na scenie",
-      "date": "2027-04-28",
+      "name": "Europe",
+      "tour": "Europe",
+      "date": "2026-10-20",
+      "time": "18:00",
+      "venue": "COS Torwar – Arena Główna",
+      "genre": [
+        "Concert",
+        "Live"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "rock"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/europe",
+      "organizer": "Live Nation",
+      "organizerWebsite": "https://torwar.cos.pl/"
+    },
+    {
+      "id": 15,
+      "name": "Malik Montana - 10-lecie",
+      "tour": "Malik Montana - 10-lecie",
+      "date": "2026-10-21",
       "time": "20:00",
       "venue": "COS Torwar – Arena Główna",
-      "genre": ["Pop", "Pop Rock"],
+      "genre": [
+        "Concert",
+        "Live"
+      ],
       "status": "on_sale",
-      "tags": ["pop", "polish"],
-      "url": "https://www.ebilet.pl/muzyka/pop/ewa-farna-torewar",
-      "organizer": "Visual Production",
-      "organizerWebsite": "https://visualproduction.pl"
+      "tags": [
+        "torwar",
+        "hip-hop-rap"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/malik-montana-koncert",
+      "organizer": "Polor Studio Sp. z o.o.",
+      "organizerWebsite": "https://torwar.cos.pl/"
+    },
+    {
+      "id": 16,
+      "name": "Polska Noc Kabaretowa 2026",
+      "tour": "Polska Noc Kabaretowa 2026",
+      "date": "2026-10-23",
+      "time": "20:00",
+      "venue": "COS Torwar – Arena Główna",
+      "genre": [
+        "Concert",
+        "Live"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "kabarety"
+      ],
+      "url": "https://www.ebilet.pl/widowiska/kabarety/polska-noc-kabaretowa-2026",
+      "organizer": "Lux Jerzy Grazda Spółka Komandytowa",
+      "organizerWebsite": "https://torwar.cos.pl/"
+    },
+    {
+      "id": 17,
+      "name": "B-DAY Festival by bambi",
+      "tour": "B-DAY Festival by bambi",
+      "date": "2026-10-25",
+      "time": "17:00",
+      "venue": "COS Torwar – Arena Główna",
+      "genre": [
+        "Concert",
+        "Live"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "hip-hop-rap"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/bambi",
+      "organizer": "BDF Sp. z.o.o.",
+      "organizerWebsite": "https://torwar.cos.pl/"
+    },
+    {
+      "id": 18,
+      "name": "EPIC ROCK: Symphonic Concert",
+      "tour": "EPIC ROCK: Symphonic Concert",
+      "date": "2026-10-30",
+      "time": "19:00",
+      "venue": "COS Torwar – Arena Główna",
+      "genre": [
+        "Concert",
+        "Live"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "rock"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/epic-rock-symphonic-concert",
+      "organizer": "VISUAL PRODUCTION Sp. z o.o. ",
+      "organizerWebsite": "https://torwar.cos.pl/"
+    },
+    {
+      "id": 19,
+      "name": "LP - ALL IS NOT LOST 2026",
+      "tour": "LP - ALL IS NOT LOST 2026",
+      "date": "2026-11-17",
+      "time": "20:00",
+      "venue": "COS Torwar – Arena Główna",
+      "genre": [
+        "Concert",
+        "Live"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "rock"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/laura-pergolizzi",
+      "organizer": "Alter Art",
+      "organizerWebsite": "https://torwar.cos.pl/"
+    },
+    {
+      "id": 20,
+      "name": "WWOFF",
+      "tour": "WWOFF",
+      "date": "2026-11-26",
+      "time": "20:00",
+      "venue": "COS Torwar – Arena Główna",
+      "genre": [
+        "Concert",
+        "Live"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "hip-hop-rap"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/wwo",
+      "organizer": "Muzk Festival Sp. z o.o.",
+      "organizerWebsite": "https://torwar.cos.pl/"
+    },
+    {
+      "id": 21,
+      "name": "WWOFF",
+      "tour": "WWOFF",
+      "date": "2026-11-27",
+      "time": "20:00",
+      "venue": "COS Torwar – Arena Główna",
+      "genre": [
+        "Concert",
+        "Live"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "hip-hop-rap"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/wwo",
+      "organizer": "Muzk Festival Sp. z o.o.",
+      "organizerWebsite": "https://torwar.cos.pl/"
+    },
+    {
+      "id": 22,
+      "name": "WWOFF",
+      "tour": "WWOFF",
+      "date": "2026-11-28",
+      "time": "20:00",
+      "venue": "COS Torwar – Arena Główna",
+      "genre": [
+        "Concert",
+        "Live"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "hip-hop-rap"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/wwo",
+      "organizer": "Muzk Festival Sp. z o.o.",
+      "organizerWebsite": "https://torwar.cos.pl/"
     }
   ]
 };

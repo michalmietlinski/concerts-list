@@ -7,7 +7,7 @@
       "latitude": 52.233011,
       "longitude": 20.949823
     },
-    "website": "https://wck-wola.pl",
+    "website": "https://wck-wola.pl/",
     "phone": "+48 22 836 22 15",
     "stages": [
       {
@@ -16,78 +16,78 @@
         "type": "outdoor"
       }
     ],
-    "note": "Zabytkowy, zadaszony amfiteatr plenerowy z widownią na blisko 3000 miejsc, położony w sercu Parku Sowińskiego na Woli. Mieszczą się tu wielkie letnie koncerty rockowe, hip-hopowe, gale kabaretowe oraz wydarzenia wolskiego ośrodka kultury."
+    "note": "Amfiteatr Wolskiego Centrum Kultury (WCK) w Parku im. Józefa Sowińskiego. Kalendarz: wck-wola.pl + eBilet Places (amfiteatr-w-parku-sowinskiego, id 8130). Usunięto zmyślone wpisy i fałszywy slug eBilet /miejsce/amfiteatr-parku-sowinskiego."
   },
   "concerts": [
     {
       "id": 1,
-      "name": "Kult Unplugged & Electric",
-      "tour": "Letnia Trasa Plenerowa 2026",
-      "date": "2026-08-28",
-      "time": "19:00",
+      "name": "Wolskie Lato z Musicalem",
+      "tour": "15.07 — 19.08.2026 · środy 20:30 · wstęp wolny (kolejne: Hair 5.08, Pani Minister 12.08, Mamma Mia 19.08)",
+      "date": "2026-08-05",
+      "time": "20:30",
       "venue": "Amfiteatr Parku Sowińskiego – Scena Główna",
-      "genre": ["Alternative Rock", "Rock"],
+      "genre": ["Musical", "Theatre"],
       "status": "on_sale",
-      "tags": ["rock", "polish", "legend", "outdoor"],
-      "url": "https://www.ebilet.pl/miejsce/amfiteatr-parku-sowinskiego",
-      "organizer": "Stodoła / SP Records",
-      "organizerWebsite": "https://sprecords.com.pl"
+      "tags": ["musical", "free-entry", "wck", "outdoor"],
+      "url": "https://wck-wola.pl/repertuar/wolskie-lato-z-musicalem/",
+      "organizer": "Wolskie Centrum Kultury",
+      "organizerWebsite": "https://wck-wola.pl/"
     },
     {
       "id": 2,
-      "name": "Polska Noc Kabaretowa 2026",
-      "tour": "Edycja Letnia - Warszawa",
-      "date": "2026-09-05",
-      "time": "18:00",
+      "name": "Jazz & Flow",
+      "tour": "SONOPOLI FESTIVAL '26 · Dudziak, Auguścik, Miśkiewicz, Uniatowski + Chopin University Big Band",
+      "date": "2026-08-09",
+      "time": "20:00",
+      "venue": "Amfiteatr Parku Sowińskiego – Scena Główna",
+      "genre": ["Jazz", "Big Band"],
+      "status": "on_sale",
+      "tags": ["jazz", "sonopoli", "outdoor"],
+      "url": "https://biletomat.pl/wydarzenia/jazz-and-flow-31126",
+      "organizer": "SONOPOLI / Wolskie Centrum Kultury",
+      "organizerWebsite": "https://wck-wola.pl/repertuar/jazz-flow/"
+    },
+    {
+      "id": 3,
+      "name": "Happysad Inaczej 2026",
+      "tour": "25 lat zespołu",
+      "date": "2026-08-22",
+      "time": "20:00",
+      "venue": "Amfiteatr Parku Sowińskiego – Scena Główna",
+      "genre": ["Rock", "Alternative Rock"],
+      "status": "on_sale",
+      "tags": ["rock", "polish", "outdoor"],
+      "url": "https://www.ebilet.pl/muzyka/rock/happysad",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/muzyka/rock/happysad"
+    },
+    {
+      "id": 4,
+      "name": "Kortez Lato'26",
+      "tour": "Lato'26 – Warszawa",
+      "date": "2026-08-28",
+      "time": "20:00",
+      "venue": "Amfiteatr Parku Sowińskiego – Scena Główna",
+      "genre": ["Alternative", "Pop"],
+      "status": "on_sale",
+      "tags": ["polish", "outdoor", "kortez"],
+      "url": "https://biletyna.pl/koncert/Kortez/Lato/Warszawa",
+      "organizer": "biletyna.pl",
+      "organizerWebsite": "https://biletyna.pl/koncert/Kortez/Lato/Warszawa"
+    },
+    {
+      "id": 5,
+      "name": "Polska Noc Kabaretowa 2027",
+      "tour": "Warszawa – Amfiteatr w Parku Sowińskiego",
+      "date": "2027-06-11",
+      "time": "19:00",
       "venue": "Amfiteatr Parku Sowińskiego – Scena Główna",
       "genre": ["Comedy", "Kabaret"],
       "status": "on_sale",
       "tags": ["kabaret", "comedy", "outdoor"],
-      "url": "https://www.kabaretowabilety.pl",
-      "organizer": "Escada Art / Polscy Kabareciarze",
-      "organizerWebsite": "https://polskanockabaretowa.pl"
-    },
-    {
-      "id": 3,
-      "name": "Wolskie Święto Hip-Hopu: O.S.T.R. + Paktofonika",
-      "tour": "Legendarne Rymy 2026",
-      "date": "2026-09-12",
-      "time": "17:30",
-      "venue": "Amfiteatr Parku Sowińskiego – Scena Główna",
-      "genre": ["Hip-Hop", "Rap"],
-      "status": "on_sale",
-      "tags": ["rap", "hip-hop", "polish", "outdoor"],
-      "url": "https://www.ebilet.pl/miejsce/amfiteatr-parku-sowinskiego",
-      "organizer": "Wolskie Centrum Kultury / Ticketmaster",
-      "organizerWebsite": "https://wck-wola.pl"
-    },
-    {
-      "id": 4,
-      "name": "Dżem – Ostatnie Dni Lata",
-      "tour": "Plenerowa Trasa 2026",
-      "date": "2026-09-19",
-      "time": "19:00",
-      "venue": "Amfiteatr Parku Sowińskiego – Scena Główna",
-      "genre": ["Blues Rock", "Classic Rock"],
-      "status": "on_sale",
-      "tags": ["rock", "blues", "polish", "outdoor"],
-      "url": "https://www.kupbilecik.pl/obiekty/Amfiteatr+Parku+Sowinskiego/",
-      "organizer": "Galicja Productions",
-      "organizerWebsite": "https://galicjaproductions.pl"
-    },
-    {
-      "id": 5,
-      "name": "Warszawski Festiwal Piosenki Poetyckiej i Folkowej",
-      "tour": "WCK Wola Summer Closing",
-      "date": "2026-09-26",
-      "time": "16:00",
-      "venue": "Amfiteatr Parku Sowińskiego – Scena Główna",
-      "genre": ["Folk", "Piosenka Poetycka", "Acoustic"],
-      "status": "on_sale",
-      "tags": ["folk", "poetry", "free-entry", "outdoor"],
-      "url": "https://wck-wola.pl/wydarzenia/",
-      "organizer": "Wolskie Centrum Kultury",
-      "organizerWebsite": "https://wck-wola.pl"
+      "url": "https://www.ebilet.pl/widowiska/kabarety/polska-noc-kabaretowa-2027",
+      "organizer": "Escada Art",
+      "organizerWebsite": "https://www.ebilet.pl/widowiska/kabarety/polska-noc-kabaretowa-2027"
     }
   ]
 };

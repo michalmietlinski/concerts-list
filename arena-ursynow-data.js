@@ -1,65 +1,214 @@
-﻿window.ARENA_URSYNOW_DATA = {
+window.ARENA_URSYNOW_DATA = {
   "venue": {
     "name": "Arena Ursynów",
     "location": "Warsaw, Poland",
-    "address": "ul. Pileckiego 122, 02-781 Warszawa",
+    "address": "ul. rtm. Witolda Pileckiego 122, 02-781 Warszawa",
     "coordinates": {
       "latitude": 52.146201,
       "longitude": 21.038112
     },
-    "website": "https://arenaursynow.pl",
-    "phone": "+48 22 334 62 00",
+    "website": "https://sport.um.warszawa.pl/waw/ucsir/-/hala-sportowa-pileckiego-122",
+    "phone": "+48 22 334 62 10",
     "stages": [
       {
         "name": "Arena Ursynów – Hala Główna",
-        "fullAddress": "ul. Pileckiego 122, 02-781 Warszawa",
+        "fullAddress": "ul. rtm. Witolda Pileckiego 122, 02-781 Warszawa",
         "type": "indoor"
       }
     ],
-    "note": "Wielofunkcyjna hala widowiskowo-sportowa na Ursynowie mieści do 2000 widzów i gości gale sportowe, widowiska estradowe oraz halowe koncerty rockowe i popowe."
+    "note": "Hala widowiskowo-sportowa UCSiR (widownia ~2000). Domena arenaursynow.pl nie działa. Kalendarz z eBilet Places API (stan 2026-08-01). Usunięto zmyślone wydarzenia pod sport.ursynow.warszawa.pl/wydarzenia/*."
   },
   "concerts": [
     {
       "id": 1,
-      "name": "Tribute to Hanza & Muzyka Filmowa",
-      "tour": "Symphonic World Tour 2026",
-      "date": "2026-10-10",
-      "time": "19:00",
+      "name": "TEATR MAGII Macieja Pola - Interaktywne Familijne Widowisko Najsłynniejszego Polskiego Iluzjonisty",
+      "tour": "TEATR MAGII Macieja Pola - Interaktywne Familijne Widowisko Najsłynniejszego Polskiego Iluzjonisty",
+      "date": "2026-10-03",
+      "time": "12:00",
       "venue": "Arena Ursynów – Hala Główna",
-      "genre": ["Symphonic", "Film Music"],
+      "genre": [
+        "Family",
+        "Magic Show"
+      ],
       "status": "on_sale",
-      "tags": ["classical", "symphonic", "movie-soundtrack"],
-      "url": "https://www.ebilet.pl/miejsce/arena-ursynow",
-      "organizer": "Visual Production",
-      "organizerWebsite": "https://visualproduction.pl"
+      "tags": [
+        "arena-ursynow",
+        "rodzina",
+        "widowiska"
+      ],
+      "url": "https://www.ebilet.pl/rodzina/widowiska/magiczny-teatr-macieja-pola",
+      "organizer": "TARGREM SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+      "organizerWebsite": "https://www.ebilet.pl/rodzina/widowiska/magiczny-teatr-macieja-pola"
     },
     {
       "id": 2,
-      "name": "Polska Noc Metalowa: Vader + Kat & Roman Kostrzewski Tribute",
-      "tour": "Arena Thrash & Death 2026",
-      "date": "2026-11-13",
-      "time": "18:00",
+      "name": "PROMETEUSZ - Spektakl Akrobatyczno-Taneczny",
+      "tour": "PROMETEUSZ - Spektakl Akrobatyczno-Taneczny",
+      "date": "2026-10-03",
+      "time": "20:00",
       "venue": "Arena Ursynów – Hala Główna",
-      "genre": ["Death Metal", "Thrash Metal"],
+      "genre": [
+        "Dance",
+        "Acrobatics",
+        "Family"
+      ],
       "status": "on_sale",
-      "tags": ["metal", "death-metal", "polish"],
-      "url": "https://www.ebilet.pl/miejsce/arena-ursynow",
-      "organizer": "Massive Music",
-      "organizerWebsite": "https://massive-music.pl"
+      "tags": [
+        "arena-ursynow",
+        "teatr",
+        "teatr-tanca"
+      ],
+      "url": "https://www.ebilet.pl/teatr/teatr-tanca/prometeusz",
+      "organizer": "FUNDACJA “SUPPORT U”",
+      "organizerWebsite": "https://www.ebilet.pl/teatr/teatr-tanca/prometeusz"
     },
     {
       "id": 3,
-      "name": "Gala Disco Hits – Ursynowska Mikołajkowa",
-      "tour": "Dance Arena Tour",
-      "date": "2026-12-05",
-      "time": "19:30",
+      "name": "God Save The Queen",
+      "tour": "God Save The Queen",
+      "date": "2026-10-17",
+      "time": "20:00",
       "venue": "Arena Ursynów – Hala Główna",
-      "genre": ["Dance", "Disco Polo", "Pop"],
+      "genre": [
+        "Rock"
+      ],
       "status": "on_sale",
-      "tags": ["dance", "party", "polish"],
-      "url": "https://www.kupbilecik.pl",
-      "organizer": "Ursynów Events",
-      "organizerWebsite": "https://arenaursynow.pl"
+      "tags": [
+        "arena-ursynow",
+        "muzyka",
+        "rock"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/god-save-the-queen",
+      "organizer": "Art- Muza sp z o.o.",
+      "organizerWebsite": "https://www.ebilet.pl/muzyka/rock/god-save-the-queen"
+    },
+    {
+      "id": 4,
+      "name": "Jethro Tull „The Curiosity Tour”",
+      "tour": "Jethro Tull „The Curiosity Tour”",
+      "date": "2026-11-28",
+      "time": "20:00",
+      "venue": "Arena Ursynów – Hala Główna",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "arena-ursynow",
+        "muzyka",
+        "rock"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/jethro-tull",
+      "organizer": "Art- Muza sp z o.o.",
+      "organizerWebsite": "https://www.ebilet.pl/muzyka/rock/jethro-tull"
+    },
+    {
+      "id": 5,
+      "name": "PINOKIO - Magiczne Widowisko Akrobatyczo-Taneczne dla całej Rodziny",
+      "tour": "PINOKIO - Magiczne Widowisko Akrobatyczo-Taneczne dla całej Rodziny",
+      "date": "2026-12-12",
+      "time": "20:00",
+      "venue": "Arena Ursynów – Hala Główna",
+      "genre": [
+        "Dance",
+        "Acrobatics",
+        "Family"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "arena-ursynow",
+        "rodzina",
+        "spektakle-dla-dzieci"
+      ],
+      "url": "https://www.ebilet.pl/rodzina/spektakle-dla-dzieci/pinokio",
+      "organizer": "FUNDACJA “SUPPORT U”",
+      "organizerWebsite": "https://www.ebilet.pl/rodzina/spektakle-dla-dzieci/pinokio"
+    },
+    {
+      "id": 6,
+      "name": "ESTERIORE BROTHERS - \"Viva Italia” Tour",
+      "tour": "ESTERIORE BROTHERS - \"Viva Italia” Tour",
+      "date": "2026-12-20",
+      "time": "20:00",
+      "venue": "Arena Ursynów – Hala Główna",
+      "genre": [
+        "Pop",
+        "Vocal"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "arena-ursynow",
+        "muzyka",
+        "pop"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/esteriore-brothers",
+      "organizer": "TARGREM SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+      "organizerWebsite": "https://www.ebilet.pl/muzyka/pop/esteriore-brothers"
+    },
+    {
+      "id": 7,
+      "name": "Hollywood in Dance - Episode II",
+      "tour": "Hollywood in Dance - Episode II",
+      "date": "2027-02-20",
+      "time": "19:00",
+      "venue": "Arena Ursynów – Hala Główna",
+      "genre": [
+        "Dance",
+        "Show"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "arena-ursynow",
+        "widowiska",
+        "inne"
+      ],
+      "url": "https://www.ebilet.pl/widowiska/inne/hollywood-in-dance-episode-ii",
+      "organizer": "2s2s sp. z o.o.",
+      "organizerWebsite": "https://www.ebilet.pl/widowiska/inne/hollywood-in-dance-episode-ii"
+    },
+    {
+      "id": 8,
+      "name": "TEATR CIENI TEULIS - Spektakl Familijny \"Kopciuszek\"",
+      "tour": "TEATR CIENI TEULIS - Spektakl Familijny \"Kopciuszek\"",
+      "date": "2027-02-27",
+      "time": "12:00",
+      "venue": "Arena Ursynów – Hala Główna",
+      "genre": [
+        "Theatre",
+        "Family",
+        "Shadow Theatre"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "arena-ursynow",
+        "teatr",
+        "pozostale"
+      ],
+      "url": "https://www.ebilet.pl/teatr/pozostale/teatr-cieni-teulis",
+      "organizer": "FUNDACJA “SUPPORT U”",
+      "organizerWebsite": "https://www.ebilet.pl/teatr/pozostale/teatr-cieni-teulis"
+    },
+    {
+      "id": 9,
+      "name": "Teatr Cieni Teulis - Spektakl „Twoja Fantazja”",
+      "tour": "Teatr Cieni Teulis - Spektakl „Twoja Fantazja”",
+      "date": "2027-02-27",
+      "time": "15:00",
+      "venue": "Arena Ursynów – Hala Główna",
+      "genre": [
+        "Theatre",
+        "Family",
+        "Shadow Theatre"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "arena-ursynow",
+        "teatr",
+        "pozostale"
+      ],
+      "url": "https://www.ebilet.pl/teatr/pozostale/teatr-cieni-teulis-twoja-fantazja",
+      "organizer": "FUNDACJA “SUPPORT U”",
+      "organizerWebsite": "https://www.ebilet.pl/teatr/pozostale/teatr-cieni-teulis-twoja-fantazja"
     }
   ]
 };

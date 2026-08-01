@@ -1,4 +1,4 @@
-﻿window.PROXIMA_DATA = {
+window.PROXIMA_DATA = {
   "venue": {
     "name": "Klub Proxima",
     "location": "Warsaw, Poland",
@@ -7,7 +7,7 @@
       "latitude": 52.213233,
       "longitude": 20.985641
     },
-    "website": "http://klubproxima.pl",
+    "website": "https://hybrydy.pl/category/events/",
     "phone": "+48 22 822 30 03",
     "stages": [
       {
@@ -16,274 +16,539 @@
         "type": "indoor"
       }
     ],
-    "note": "Klub Studentów Uniwersytetu Warszawskiego"
+    "note": "Kalendarz wspólny Palladium/Hybrydy/Proxima: hybrydy.pl/category/events/ (tylko venue Proxima). Karty wydarzeń bez biletów też włączone."
   },
   "concerts": [
     {
       "id": 1,
-      "name": "Opał",
-      "tour": "Trasa 2026",
-      "date": "2026-10-09",
+      "name": "KAMIJO – sanctuary of Europe – ZMIANA LOKALIZACJI",
+      "tour": "KAMIJO – sanctuary of Europe – ZMIANA LOKALIZACJI",
+      "date": "2026-10-02",
       "time": "19:30",
       "venue": "Proxima – Main Stage",
-      "genre": ["Hip-Hop", "Rap"],
+      "genre": [
+        "Metal"
+      ],
       "status": "on_sale",
-      "tags": ["polish", "rap"],
-      "url": "https://www.kupbilecik.pl/obiekty/329/Klub+PROXIMA/",
-      "organizer": "Agencja Muzyczna",
-      "organizerWebsite": "https://www.kupbilecik.pl"
+      "tags": [
+        "proxima",
+        "metal"
+      ],
+      "url": "https://klubproxima.pl/2026/06/kamijo-sanctuary-of-europe-zmiana-lokalizacji/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
       "id": 2,
-      "name": "Oranssi Pazuzu + Support: Mur",
-      "tour": "Muukalainen Puhuu Tour 2026",
-      "date": "2026-10-16",
-      "time": "19:00",
+      "name": "Coroner + Schizophrenia + Tar Pond",
+      "tour": "Coroner + Schizophrenia + Tar Pond",
+      "date": "2026-10-07",
+      "time": "18:00",
       "venue": "Proxima – Main Stage",
-      "genre": ["Black Metal", "Psychedelic Metal"],
+      "genre": [
+        "Metal"
+      ],
       "status": "on_sale",
-      "tags": ["metal"],
-      "url": "https://www.rockmetal.pl/koncerty.html?club=406_Proxima",
-      "organizer": "Knock Out Productions",
-      "organizerWebsite": "https://knockoutprod.net"
+      "tags": [
+        "proxima",
+        "trash-metal"
+      ],
+      "url": "https://klubproxima.pl/2026/06/coroner-schizophrenia-tar-pond/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
       "id": 3,
-      "name": "Drink The Sea",
-      "tour": "Tour 2026",
-      "date": "2026-10-17",
-      "time": "18:00",
+      "name": "OPA7 Tour",
+      "tour": "OPA7 Tour",
+      "date": "2026-10-09",
+      "time": "19:30",
       "venue": "Proxima – Main Stage",
-      "genre": ["Alternative", "Rock"],
+      "genre": [
+        "Hip-Hop"
+      ],
       "status": "on_sale",
-      "tags": ["rock"],
-      "url": "https://www.ticketmaster.pl/venue/klub-proxima-warszawa-bilety/prox/105",
-      "organizer": "Ticketmaster Poland",
-      "organizerWebsite": "https://www.ticketmaster.pl"
+      "tags": [
+        "proxima",
+        "hip-hop",
+        "rap"
+      ],
+      "url": "https://klubproxima.pl/2026/03/opa7-tour/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
       "id": 4,
-      "name": "Matt Hansen",
-      "tour": "The Orchid Tour",
-      "date": "2026-10-22",
+      "name": "Oranssi Pazuzu + Múr",
+      "tour": "Oranssi Pazuzu + Múr",
+      "date": "2026-10-16",
       "time": "18:00",
       "venue": "Proxima – Main Stage",
-      "genre": ["Pop", "Singer-Songwriter"],
+      "genre": [
+        "Metal"
+      ],
       "status": "on_sale",
-      "tags": ["pop"],
-      "url": "https://www.ticketmaster.pl/venue/klub-proxima-warszawa-bilety/prox/105",
-      "organizer": "Live Nation Poland",
-      "organizerWebsite": "https://www.livenation.pl"
+      "tags": [
+        "proxima",
+        "black-metal"
+      ],
+      "url": "https://klubproxima.pl/2026/05/oranssi-pazuzu-mur/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
       "id": 5,
-      "name": "Angelo Kelly",
-      "tour": "READY TO ROCK Tour 2026",
-      "date": "2026-10-23",
-      "time": "20:00",
+      "name": "DRINK THE SEA",
+      "tour": "DRINK THE SEA",
+      "date": "2026-10-17",
+      "time": "18:00",
       "venue": "Proxima – Main Stage",
-      "genre": ["Pop Rock", "Folk Rock"],
+      "genre": [
+        "Rock"
+      ],
       "status": "on_sale",
-      "tags": ["rock"],
-      "url": "https://www.kupbilecik.pl/obiekty/329/Klub+PROXIMA/",
-      "organizer": "KupBilecik",
-      "organizerWebsite": "https://www.kupbilecik.pl"
+      "tags": [
+        "proxima",
+        "alternative",
+        "rock-alternatywny"
+      ],
+      "url": "https://klubproxima.pl/2026/06/drink-the-sea/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
       "id": 6,
-      "name": "Illusion + Hostia + Iron Head",
-      "tour": "Trasa 2026",
-      "date": "2026-11-06",
-      "time": "19:00",
+      "name": "Trendz – On My Knees – 2026 tour in Europe​",
+      "tour": "Trendz – On My Knees – 2026 tour in Europe​",
+      "date": "2026-10-20",
+      "time": "20:00",
       "venue": "Proxima – Main Stage",
-      "genre": ["Hard Rock", "Grunge", "Grindcore"],
+      "genre": [
+        "K-Pop"
+      ],
       "status": "on_sale",
-      "tags": ["rock", "metal", "polish"],
-      "url": "https://www.rockmetal.pl/koncerty.html?club=406_Proxima",
-      "organizer": "Knock Out Productions",
-      "organizerWebsite": "https://knockoutprod.net"
+      "tags": [
+        "proxima",
+        "kpop"
+      ],
+      "url": "https://klubproxima.pl/2026/07/trendz-on-my-knees-2026-tour-in-europe/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
       "id": 7,
-      "name": "Me First and the Gimme Gimmes (Spike)",
-      "tour": "European Tour 2026",
-      "date": "2026-11-08",
-      "time": "19:30",
+      "name": "Matt Hansen",
+      "tour": "Matt Hansen",
+      "date": "2026-10-22",
+      "time": "18:00",
       "venue": "Proxima – Main Stage",
-      "genre": ["Punk Rock", "Cover Band"],
+      "genre": [
+        "Pop"
+      ],
       "status": "on_sale",
-      "tags": ["punk"],
-      "url": "https://www.kupbilecik.pl/obiekty/329/Klub+PROXIMA/",
-      "organizer": "Winiary Bookings",
-      "organizerWebsite": "https://winiarybookings.pl"
+      "tags": [
+        "proxima",
+        "pop"
+      ],
+      "url": "https://klubproxima.pl/2026/05/matt-hansen/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
       "id": 8,
-      "name": "Machine Girl",
-      "tour": "European Tour 2026",
-      "date": "2026-11-09",
-      "time": "18:00",
+      "name": "Angelo Kelly",
+      "tour": "Angelo Kelly",
+      "date": "2026-10-23",
+      "time": "20:00",
       "venue": "Proxima – Main Stage",
-      "genre": ["Digital Hardcore", "Breakcore", "Electronic"],
+      "genre": [
+        "Pop",
+        "Rock"
+      ],
       "status": "on_sale",
-      "tags": ["electronic", "hardcore"],
-      "url": "https://www.ticketmaster.pl/venue/klub-proxima-warszawa-bilety/prox/105",
-      "organizer": "Fource Entertainment",
-      "organizerWebsite": "https://fource.pl"
+      "tags": [
+        "proxima",
+        "pop",
+        "rock"
+      ],
+      "url": "https://klubproxima.pl/2025/10/angelo-kelly/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
       "id": 9,
-      "name": "Carnifex + Despised Icon + Suffocation + Gates to Hell",
-      "tour": "Necromanteum European Tour",
-      "date": "2026-11-17",
-      "time": "18:00",
+      "name": "She Past Away",
+      "tour": "She Past Away",
+      "date": "2026-10-29",
+      "time": "19:00",
       "venue": "Proxima – Main Stage",
-      "genre": ["Deathcore", "Death Metal"],
+      "genre": [
+        "dark wave"
+      ],
       "status": "on_sale",
-      "tags": ["metal", "deathcore"],
-      "url": "https://www.rockmetal.pl/koncerty.html?club=406_Proxima",
-      "organizer": "Winiary Bookings",
-      "organizerWebsite": "https://winiarybookings.pl"
+      "tags": [
+        "proxima",
+        "dark-wave"
+      ],
+      "url": "https://klubproxima.pl/2025/11/she-past-away-3/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
       "id": 10,
-      "name": "Anneke van Giersbergen & Band",
-      "tour": "Heavy Strings Tour",
-      "date": "2026-11-22",
-      "time": "19:00",
+      "name": "Gloryhammer",
+      "tour": "Gloryhammer",
+      "date": "2026-11-04",
+      "time": "18:00",
       "venue": "Proxima – Main Stage",
-      "genre": ["Symphonic Rock", "Progressive Rock"],
+      "genre": [
+        "Metal"
+      ],
       "status": "on_sale",
-      "tags": ["rock"],
-      "url": "https://www.rockmetal.pl/koncerty.html?club=406_Proxima",
-      "organizer": "Knock Out Productions",
-      "organizerWebsite": "https://knockoutprod.net"
+      "tags": [
+        "proxima",
+        "metal"
+      ],
+      "url": "https://klubproxima.pl/2026/07/gloryhammer/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
       "id": 11,
-      "name": "Strangelove: The Depeche Mode Experience",
-      "tour": "Tribute Tour 2026",
-      "date": "2026-12-02",
-      "time": "18:00",
+      "name": "Trasa Illusion, Hostia, Iron Head",
+      "tour": "Trasa Illusion, Hostia, Iron Head",
+      "date": "2026-11-06",
+      "time": "19:00",
       "venue": "Proxima – Main Stage",
-      "genre": ["Synthpop", "New Wave", "Tribute"],
+      "genre": [
+        "Live"
+      ],
       "status": "on_sale",
-      "tags": ["tribute", "electronic"],
-      "url": "https://www.ticketmaster.pl/venue/klub-proxima-warszawa-bilety/prox/105",
-      "organizer": "Live Nation Poland",
-      "organizerWebsite": "https://www.livenation.pl"
+      "tags": [
+        "proxima"
+      ],
+      "url": "https://klubproxima.pl/2026/03/trasa-illusion-hostia-iron-head/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
       "id": 12,
-      "name": "The Ocean + Psychonaut + Pothamus",
-      "tour": "Holocene European Tour",
-      "date": "2026-12-09",
-      "time": "19:30",
+      "name": "SPIKE AND THE GIMMIE GIMMES",
+      "tour": "SPIKE AND THE GIMMIE GIMMES",
+      "date": "2026-11-08",
+      "time": "19:00",
       "venue": "Proxima – Main Stage",
-      "genre": ["Post-Metal", "Progressive Metal"],
+      "genre": [
+        "Live"
+      ],
       "status": "on_sale",
-      "tags": ["metal", "post-metal"],
-      "url": "https://www.rockmetal.pl/koncerty.html?club=406_Proxima",
-      "organizer": "Winiary Bookings",
-      "organizerWebsite": "https://winiarybookings.pl"
+      "tags": [
+        "proxima"
+      ],
+      "url": "https://klubproxima.pl/2026/04/spike-and-the-gimmie-gimmes/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
       "id": 13,
-      "name": "Dayseeker + Northlane + Siamese",
-      "tour": "CREATURE IN THE BLACK NIGHT TOUR",
-      "date": "2026-12-12",
+      "name": "Machine Girl",
+      "tour": "Machine Girl",
+      "date": "2026-11-09",
       "time": "18:00",
       "venue": "Proxima – Main Stage",
-      "genre": ["Post-Hardcore", "Metalcore"],
+      "genre": [
+        "Electronic",
+        "Metal",
+        "Rock",
+        "Rave"
+      ],
       "status": "on_sale",
-      "tags": ["metalcore"],
-      "url": "https://www.ticketmaster.pl/venue/klub-proxima-warszawa-bilety/prox/105",
-      "organizer": "Winiary Bookings",
-      "organizerWebsite": "https://winiarybookings.pl"
+      "tags": [
+        "proxima",
+        "electronica",
+        "metal",
+        "punk",
+        "rave"
+      ],
+      "url": "https://klubproxima.pl/2026/06/9549/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
       "id": 14,
-      "name": "Týr + Twilight Force + Dragonland + Vanaheim",
-      "tour": "Valhalla Calling Europe Tour 2026",
-      "date": "2026-12-17",
-      "time": "20:00",
+      "name": "CARNIFEX x DESPISED ICON + SUFFOCATION",
+      "tour": "CARNIFEX x DESPISED ICON + SUFFOCATION",
+      "date": "2026-11-17",
+      "time": "17:00",
       "venue": "Proxima – Main Stage",
-      "genre": ["Folk Metal", "Power Metal"],
+      "genre": [
+        "Metal"
+      ],
       "status": "on_sale",
-      "tags": ["metal", "power-metal"],
-      "url": "https://www.ticketmaster.pl/venue/proxima-warszawa-bilety/prox/101",
-      "organizer": "Winiary Bookings",
-      "organizerWebsite": "https://winiarybookings.pl"
+      "tags": [
+        "proxima",
+        "death-metal",
+        "deathcore"
+      ],
+      "url": "https://klubproxima.pl/2026/04/carnifex-x-despised-icon-suffocation/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
       "id": 15,
-      "name": "Shred Fest / Obscura + Pestilence + Cryptic Shift + Thus + Dvrk",
-      "tour": "A Valediction European Tour",
-      "date": "2027-01-25",
-      "time": "18:00",
+      "name": "Anneke Van Giersbergen",
+      "tour": "Anneke Van Giersbergen",
+      "date": "2026-11-22",
+      "time": "18:30",
       "venue": "Proxima – Main Stage",
-      "genre": ["Technical Death Metal", "Progressive Death Metal"],
+      "genre": [
+        "Folk"
+      ],
       "status": "on_sale",
-      "tags": ["metal", "death-metal"],
-      "url": "https://www.rockmetal.pl/koncerty.html?club=406_Proxima",
-      "organizer": "Winiary Bookings",
-      "organizerWebsite": "https://winiarybookings.pl"
+      "tags": [
+        "proxima",
+        "folk-rock"
+      ],
+      "url": "https://klubproxima.pl/2026/03/anneke-van-giersbergen/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
       "id": 16,
-      "name": "Nouvelle Vague 'A Date with Depeche Mode' + Hedone",
-      "tour": "European Tour 2027",
-      "date": "2027-01-30",
+      "name": "STRANGELOVE – THE DEPECHE MODE EXPERIENCE",
+      "tour": "STRANGELOVE – THE DEPECHE MODE EXPERIENCE",
+      "date": "2026-12-02",
       "time": "18:00",
       "venue": "Proxima – Main Stage",
-      "genre": ["Bossa Nova", "New Wave", "Covers"],
+      "genre": [
+        "Electronic",
+        "Rock"
+      ],
       "status": "on_sale",
-      "tags": ["indie", "pop"],
-      "url": "https://www.ticketmaster.pl/venue/proxima-warszawa-bilety/prox/101",
-      "organizer": "Fource Entertainment",
-      "organizerWebsite": "https://fource.pl"
+      "tags": [
+        "proxima",
+        "elektroniczna",
+        "rock-alternatywny",
+        "synth-pop"
+      ],
+      "url": "https://klubproxima.pl/2026/06/strangelove-the-depeche-mode-experience/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
       "id": 17,
-      "name": "Spite + Emmure + Distant + Mauled",
-      "tour": "EU/UK Tour 2027",
-      "date": "2027-02-06",
+      "name": "DAYSEEKER",
+      "tour": "DAYSEEKER",
+      "date": "2026-12-12",
       "time": "18:00",
       "venue": "Proxima – Main Stage",
-      "genre": ["Deathcore", "Metalcore"],
+      "genre": [
+        "Rock"
+      ],
       "status": "on_sale",
-      "tags": ["metal", "deathcore"],
-      "url": "https://www.ticketmaster.pl/venue/proxima-warszawa-bilety/prox/101",
-      "organizer": "Winiary Bookings",
-      "organizerWebsite": "https://winiarybookings.pl"
+      "tags": [
+        "proxima",
+        "rock"
+      ],
+      "url": "https://klubproxima.pl/2026/03/dayseeker/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
       "id": 18,
-      "name": "Dead Poet Society",
-      "tour": "European Tour 2027",
-      "date": "2027-02-19",
-      "time": "18:00",
+      "name": "TÝR + TWILIGHT FORCE",
+      "tour": "TÝR + TWILIGHT FORCE",
+      "date": "2026-12-17",
+      "time": "19:00",
       "venue": "Proxima – Main Stage",
-      "genre": ["Alternative Rock", "Indie Rock"],
+      "genre": [
+        "Metal"
+      ],
       "status": "on_sale",
-      "tags": ["rock", "alternative"],
-      "url": "https://www.ticketmaster.pl/venue/klub-proxima-warszawa-bilety/prox/105",
-      "organizer": "Live Nation Poland",
-      "organizerWebsite": "https://www.livenation.pl"
+      "tags": [
+        "proxima",
+        "folk-metal",
+        "power-metal"
+      ],
+      "url": "https://klubproxima.pl/2026/06/tyr-twilight-force/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
       "id": 19,
-      "name": "South Arcade",
-      "tour": "UK/EU Tour 2027",
-      "date": "2027-03-07",
-      "time": "20:00",
+      "name": "SHRED FEST",
+      "tour": "SHRED FEST",
+      "date": "2027-01-25",
+      "time": "18:00",
       "venue": "Proxima – Main Stage",
-      "genre": ["Pop Rock", "Alt-Pop"],
+      "genre": [
+        "Metal"
+      ],
       "status": "on_sale",
-      "tags": ["pop", "rock"],
-      "url": "https://www.ticketmaster.pl/venue/proxima-warszawa-bilety/prox/101",
-      "organizer": "Winiary Bookings",
-      "organizerWebsite": "https://winiarybookings.pl"
+      "tags": [
+        "proxima",
+        "metal"
+      ],
+      "url": "https://klubproxima.pl/2026/04/shred-fest/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
+    },
+    {
+      "id": 20,
+      "name": "Nouvelle Vague „A date with Depeche Mode”",
+      "tour": "Nouvelle Vague „A date with Depeche Mode”",
+      "date": "2027-01-30",
+      "time": "19:00",
+      "venue": "Proxima – Main Stage",
+      "genre": [
+        "new wave"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "proxima",
+        "new-wave"
+      ],
+      "url": "https://klubproxima.pl/2026/07/nouvelle-vague-a-date-with-depeche-mode/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
+    },
+    {
+      "id": 21,
+      "name": "Bernth + goście",
+      "tour": "Bernth + goście",
+      "date": "2027-02-05",
+      "time": "18:00",
+      "venue": "Proxima – Main Stage",
+      "genre": [
+        "Metal",
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "proxima",
+        "metal-progresywny",
+        "rock",
+        "rock-progresywny"
+      ],
+      "url": "https://klubproxima.pl/2026/05/bernth-goscie/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
+    },
+    {
+      "id": 22,
+      "name": "Spite & Emmure",
+      "tour": "Spite & Emmure",
+      "date": "2027-02-06",
+      "time": "19:00",
+      "venue": "Proxima – Main Stage",
+      "genre": [
+        "Metal"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "proxima",
+        "deathcore"
+      ],
+      "url": "https://klubproxima.pl/2026/05/spite-emmure/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
+    },
+    {
+      "id": 23,
+      "name": "Dead Poet Society",
+      "tour": "Dead Poet Society",
+      "date": "2027-02-19",
+      "time": "18:00",
+      "venue": "Proxima – Main Stage",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "proxima",
+        "rock-alternatywny"
+      ],
+      "url": "https://klubproxima.pl/2026/06/dead-poet-society-2/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
+    },
+    {
+      "id": 24,
+      "name": "Melrose Avenue",
+      "tour": "Melrose Avenue",
+      "date": "2027-02-21",
+      "time": "18:00",
+      "venue": "Proxima – Main Stage",
+      "genre": [
+        "Metal"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "proxima",
+        "metalcore"
+      ],
+      "url": "https://klubproxima.pl/2026/06/melrose-avenue/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
+    },
+    {
+      "id": 25,
+      "name": "Erika Vikman",
+      "tour": "Erika Vikman",
+      "date": "2027-03-05",
+      "time": "18:00",
+      "venue": "Proxima – Main Stage",
+      "genre": [
+        "Electronic"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "proxima",
+        "electropop",
+        "synth-pop"
+      ],
+      "url": "https://klubproxima.pl/2026/05/erika-vikman/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
+    },
+    {
+      "id": 26,
+      "name": "South Arcade",
+      "tour": "South Arcade",
+      "date": "2027-03-07",
+      "time": "19:00",
+      "venue": "Proxima – Main Stage",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "proxima",
+        "punk",
+        "rock-alternatywny"
+      ],
+      "url": "https://klubproxima.pl/2026/06/9457/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
+    },
+    {
+      "id": 27,
+      "name": "Helicon Metal Festival VII",
+      "tour": "Helicon Metal Festival VII",
+      "date": "2027-03-20",
+      "time": "19:00",
+      "venue": "Proxima – Main Stage",
+      "genre": [
+        "Metal"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "proxima",
+        "metal"
+      ],
+      "url": "https://klubproxima.pl/2026/04/helicon-metal-festival-vii/",
+      "organizer": "Fundacja Universitatis Varsoviensis",
+      "organizerWebsite": "https://hybrydy.pl/category/events/"
     }
   ]
 };
