@@ -56,7 +56,11 @@
                         <select id="dateFilter">
                             <option value="">All Dates</option>
                             <option value="today">Today</option>
+                            <option value="tomorrow">Tomorrow</option>
+                            <option value="this_weekend">This Weekend</option>
+                            <option value="next_weekend">Next Weekend</option>
                             <option value="this_week">This Week</option>
+                            <option value="next_week">Next Week</option>
                             <option value="this_month">This Month</option>
                             <option value="next_month">Next Month</option>
                             <option value="custom">Custom Range</option>
@@ -168,6 +172,8 @@
                         <div class="map-date-display" id="mapDateDisplay">All Dates</div>
                         <div class="map-date-options">
                             <button class="map-date-preset" data-preset="today">Today</button>
+                            <button class="map-date-preset" data-preset="tomorrow">Tomorrow</button>
+                            <button class="map-date-preset" data-preset="this_weekend">This Weekend</button>
                             <button class="map-date-preset" data-preset="this_week">This Week</button>
                             <button class="map-date-preset" data-preset="this_month">This Month</button>
                             <button class="map-date-preset" data-preset="all">All Dates</button>

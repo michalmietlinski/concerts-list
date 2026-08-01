@@ -98,6 +98,10 @@ function updateMapDateDisplay() {
         displayEl.textContent = currentMapDate.toLocaleDateString('en-US', options);
     } else if (currentMapFilter === 'today') {
         displayEl.textContent = '📅 Today';
+    } else if (currentMapFilter === 'tomorrow') {
+        displayEl.textContent = '📅 Tomorrow';
+    } else if (currentMapFilter === 'this_weekend') {
+        displayEl.textContent = '📅 This Weekend';
     } else if (currentMapFilter === 'this_week') {
         displayEl.textContent = '📅 This Week';
     } else if (currentMapFilter === 'this_month') {
@@ -128,11 +132,26 @@ function getFilteredConcertsForMap() {
             
             case 'today':
                 return concertDate.getTime() === today.getTime();
+
+            case 'tomorrow': {
+                const tomorrow = new Date(today);
+                tomorrow.setDate(tomorrow.getDate() + 1);
+                return concertDate.getTime() === tomorrow.getTime();
+            }
+
+            case 'this_weekend': {
+                if (typeof getThisWeekendRange === 'function') {
+                    const { from, to } = getThisWeekendRange(today);
+                    return concertDate >= from && concertDate <= to;
+                }
+                return true;
+            }
             
-            case 'this_week':
+            case 'this_week': {
                 const weekEnd = new Date(today);
                 weekEnd.setDate(weekEnd.getDate() + 7);
                 return concertDate >= today && concertDate <= weekEnd;
+            }
             
             case 'this_month':
                 const monthEnd = new Date(today.getFullYear(), today.getMonth() + 1, 0);

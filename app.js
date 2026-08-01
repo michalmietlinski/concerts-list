@@ -850,54 +850,126 @@ function applyFilters() {
     }
 }
 
+// Date range helpers
+function startOfLocalDay(date = new Date()) {
+    const d = new Date(date);
+    d.setHours(0, 0, 0, 0);
+    return d;
+}
+
+function addLocalDays(date, days) {
+    const d = new Date(date);
+    d.setDate(d.getDate() + days);
+    return d;
+}
+
+/** Saturday–Sunday of the current/upcoming weekend. On Sunday: today only. */
+function getThisWeekendRange(today = startOfLocalDay()) {
+    const day = today.getDay(); // 0 Sun … 6 Sat
+    if (day === 0) {
+        return { from: today, to: today };
+    }
+    if (day === 6) {
+        return { from: today, to: addLocalDays(today, 1) };
+    }
+    const saturday = addLocalDays(today, 6 - day);
+    return { from: saturday, to: addLocalDays(saturday, 1) };
+}
+
+/** Saturday–Sunday after this weekend. */
+function getNextWeekendRange(today = startOfLocalDay()) {
+    const day = today.getDay();
+    let thisSaturday;
+    if (day === 0) {
+        thisSaturday = addLocalDays(today, -1);
+    } else if (day === 6) {
+        thisSaturday = today;
+    } else {
+        thisSaturday = addLocalDays(today, 6 - day);
+    }
+    const nextSaturday = addLocalDays(thisSaturday, 7);
+    return { from: nextSaturday, to: addLocalDays(nextSaturday, 1) };
+}
+
+/** Monday–Sunday of the next calendar week. */
+function getNextWeekRange(today = startOfLocalDay()) {
+    const day = today.getDay();
+    const daysSinceMonday = day === 0 ? 6 : day - 1;
+    const thisMonday = addLocalDays(today, -daysSinceMonday);
+    const nextMonday = addLocalDays(thisMonday, 7);
+    return { from: nextMonday, to: addLocalDays(nextMonday, 6) };
+}
+
+function isDateInInclusiveRange(date, from, to) {
+    return date >= from && date <= to;
+}
+
 // Check date filter
 function checkDateFilter(concertDate, filter) {
     if (!filter) return true;
 
-    const today = new Date();
-    today.setHours(0, 0, 0, 0);
-    const concert = new Date(concertDate);
-    concert.setHours(0, 0, 0, 0);
+    const today = startOfLocalDay();
+    const concert = startOfLocalDay(new Date(concertDate));
 
     switch (filter) {
         case 'today':
             return concert.getTime() === today.getTime();
-        
-        case 'this_week':
-            const weekEnd = new Date(today);
-            weekEnd.setDate(weekEnd.getDate() + 7);
+
+        case 'tomorrow': {
+            const tomorrow = addLocalDays(today, 1);
+            return concert.getTime() === tomorrow.getTime();
+        }
+
+        case 'this_weekend': {
+            const { from, to } = getThisWeekendRange(today);
+            return isDateInInclusiveRange(concert, from, to);
+        }
+
+        case 'next_weekend': {
+            const { from, to } = getNextWeekendRange(today);
+            return isDateInInclusiveRange(concert, from, to);
+        }
+
+        case 'this_week': {
+            const weekEnd = addLocalDays(today, 7);
             return concert >= today && concert <= weekEnd;
-        
+        }
+
+        case 'next_week': {
+            const { from, to } = getNextWeekRange(today);
+            return isDateInInclusiveRange(concert, from, to);
+        }
+
         case 'this_month':
-            return concert.getMonth() === today.getMonth() && 
-                   concert.getFullYear() === today.getFullYear();
-        
-        case 'next_month':
+            return concert.getMonth() === today.getMonth() &&
+                concert.getFullYear() === today.getFullYear();
+
+        case 'next_month': {
             const nextMonth = new Date(today.getFullYear(), today.getMonth() + 1, 1);
             const monthAfter = new Date(today.getFullYear(), today.getMonth() + 2, 0);
             return concert >= nextMonth && concert <= monthAfter;
-        
-        case 'custom':
+        }
+
+        case 'custom': {
             const dateFrom = document.getElementById('dateFrom').value;
             const dateTo = document.getElementById('dateTo').value;
-            
+
             if (dateFrom && dateTo) {
-                const from = new Date(dateFrom);
-                const to = new Date(dateTo);
-                from.setHours(0, 0, 0, 0);
+                const from = startOfLocalDay(new Date(dateFrom));
+                const to = startOfLocalDay(new Date(dateTo));
                 to.setHours(23, 59, 59, 999);
                 return concert >= from && concert <= to;
             } else if (dateFrom) {
-                const from = new Date(dateFrom);
-                from.setHours(0, 0, 0, 0);
+                const from = startOfLocalDay(new Date(dateFrom));
                 return concert >= from;
             } else if (dateTo) {
-                const to = new Date(dateTo);
+                const to = startOfLocalDay(new Date(dateTo));
                 to.setHours(23, 59, 59, 999);
                 return concert <= to;
             }
             return true;
-        
+        }
+
         default:
             return true;
     }
