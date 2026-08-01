@@ -44,11 +44,12 @@
                         <input type="text" id="searchInput" placeholder="Search artists, genres, venues..." />
                     </div>
 
-                    <div class="filter-group">
+                    <div class="filter-group filter-venues">
                         <label for="venueFilter">🎪 Venue</label>
-                        <select id="venueFilter">
-                            <option value="">All Venues</option>
+                        <select id="venueFilter" class="venue-select">
+                            <option value="">+ Add venue...</option>
                         </select>
+                        <div id="venuePills" class="venue-pills"></div>
                     </div>
 
                     <div class="filter-group">
@@ -240,7 +241,7 @@
                 </div>
             </div>
             <div class="date-modal-buttons">
-                <button id="venueModalFilter" class="modal-btn modal-btn-primary">Filter in this window</button>
+                <button id="venueModalFilter" class="modal-btn modal-btn-primary">Add to current filters</button>
                 <button id="venueModalNewTab" class="modal-btn modal-btn-secondary">Open in new tab</button>
                 <button id="venueModalCancel" class="modal-btn modal-btn-cancel">Cancel</button>
             </div>
@@ -262,6 +263,9 @@
                 <!-- Selected concerts will appear here -->
             </div>
             <div class="basket-actions">
+                <button id="printBasketBtn" class="basket-action-btn basket-print">
+                    <span>🖨️</span> Print plan
+                </button>
                 <button id="shareBasketBtn" class="basket-action-btn">
                     <span>📋</span> Copy Share Link
                 </button>
@@ -308,7 +312,6 @@
     <script src="global-expo-data.js"></script>
     <script src="hala-kolo-data.js"></script>
     <script src="hala-reduta-data.js"></script>
-    <script src="hala-ursynow-data.js"></script>
     <script src="pkin-data.js"></script>
     <script src="elektrownia-powisle-data.js"></script>
     <script src="soho-factory-data.js"></script>

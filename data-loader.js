@@ -180,11 +180,6 @@ async function loadConcertData() {
         datasets.push(window.HALA_REDUTA_DATA);
     }
     
-    if (window.HALA_URSYNOW_DATA) {
-        console.log('Loaded Hala Ursynów data');
-        datasets.push(window.HALA_URSYNOW_DATA);
-    }
-    
     if (window.PKIN_DATA) {
         console.log('Loaded PKiN data');
         datasets.push(window.PKIN_DATA);
@@ -253,7 +248,6 @@ async function loadConcertData() {
         'global-expo.json',
         'hala-kolo.json',
         'hala-reduta.json',
-        'hala-ursynow.json',
         'pkin.json',
         'elektrownia-powisle.json',
         'soho-factory.json',

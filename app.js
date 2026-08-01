@@ -4,6 +4,7 @@ let currentView = 'list';
 let currentDate = new Date();
 let selectedCalendarDate = null;
 let selectedGenres = [];
+let selectedVenues = [];
 let basket = new Set();
 let isBasketMode = false;
 let allVenues = [];
@@ -30,6 +31,8 @@ const VENUE_CODES = {
     'Klub Potok': '18',
     'Plac Defilad': '19',
     'Arena Ursynów': '20',
+    'Arena Ursynów (Hala Ursynów)': '20',
+    'Hala Ursynów': '20',
     'Bulwary Wiślane': '21',
     'Koneser': '22',
     'Młodsza Siostra': '23',
@@ -46,7 +49,6 @@ const VENUE_CODES = {
     'Global Expo': '34',
     'Hala Koło': '35',
     'Hala Reduta Banku Polskiego': '36',
-    'Hala Ursynów': '37',
     'Pałac Kultury i Nauki': '38',
     'Elektrownia Powiśle': '39',
     'Soho Factory': '40',
@@ -54,10 +56,13 @@ const VENUE_CODES = {
     'Muzeum Historii Żydów Polskich POLIN': '42'
 };
 
-// Reverse mapping: code to venue name
-const CODE_TO_VENUE = Object.fromEntries(
-    Object.entries(VENUE_CODES).map(([name, code]) => [code, name])
-);
+// Reverse mapping: code to primary venue name (first alias wins)
+const CODE_TO_VENUE = {};
+for (const [name, code] of Object.entries(VENUE_CODES)) {
+    if (!CODE_TO_VENUE[code]) {
+        CODE_TO_VENUE[code] = name;
+    }
+}
 
 // Generate compact concert ID: venueCode-concertId (e.g., "01-3")
 // Multi-day occurrences append @YYYY-MM-DD so each day is basketable separately
@@ -262,19 +267,56 @@ async function loadAllConcerts() {
 // Populate filter dropdowns
 function populateFilters() {
     // Use all venues, not just those with concerts
-    const venueNames = [...new Set([...allVenues.map(v => v.name), ...allConcerts.map(c => c.venueName)])].sort();
+    window.allVenueNames = [...new Set([...allVenues.map(v => v.name), ...allConcerts.map(c => c.venueName)])].sort();
     window.allGenres = [...new Set(allConcerts.flatMap(c => c.genre || []))].sort();
 
-    const venueFilter = document.getElementById('venueFilter');
+    updateVenueDropdown();
+    updateGenreDropdown();
+}
 
-    venueNames.forEach(venueName => {
+// Update venue dropdown to show only unselected venues
+function updateVenueDropdown() {
+    const venueFilter = document.getElementById('venueFilter');
+    venueFilter.innerHTML = '<option value="">+ Add venue...</option>';
+
+    const availableVenues = (window.allVenueNames || []).filter(v => !selectedVenues.includes(v));
+    availableVenues.forEach(venueName => {
         const option = document.createElement('option');
         option.value = venueName;
         option.textContent = venueName;
         venueFilter.appendChild(option);
     });
-    
-    updateGenreDropdown();
+}
+
+// Add venue pill
+function addVenuePill(venueName) {
+    if (!venueName || selectedVenues.includes(venueName)) return;
+
+    selectedVenues.push(venueName);
+    renderVenuePills();
+    updateVenueDropdown();
+    applyFilters();
+    updateClearButton();
+}
+
+// Remove venue pill
+function removeVenuePill(venueName) {
+    selectedVenues = selectedVenues.filter(v => v !== venueName);
+    renderVenuePills();
+    updateVenueDropdown();
+    applyFilters();
+    updateClearButton();
+}
+
+// Render venue pills
+function renderVenuePills() {
+    const pillsContainer = document.getElementById('venuePills');
+    pillsContainer.innerHTML = selectedVenues.map(venueName => `
+        <div class="venue-pill">
+            ${venueName}
+            <button class="venue-pill-remove" onclick="removeVenuePill('${venueName.replace(/'/g, "\\\\'")}')" title="Remove ${venueName}">×</button>
+        </div>
+    `).join('');
 }
 
 // Update genre dropdown to show only unselected genres
@@ -327,7 +369,7 @@ function serializeFiltersToURL() {
     const params = new URLSearchParams(window.location.search);
     
     const searchInput = document.getElementById('searchInput').value;
-    const venueFilter = document.getElementById('venueFilter').value;
+    const venueFilter = selectedVenues.join(',');
     const genreFilter = selectedGenres.join(',');
     const statusFilter = document.getElementById('statusFilter').value;
     const dateFilter = document.getElementById('dateFilter').value;
@@ -367,7 +409,11 @@ function deserializeFiltersFromURL() {
     const view = params.get('view');
     
     if (searchInput) document.getElementById('searchInput').value = searchInput;
-    if (venueFilter) document.getElementById('venueFilter').value = venueFilter;
+    if (venueFilter) {
+        selectedVenues = venueFilter.split(',').map(v => v.trim()).filter(v => v);
+        renderVenuePills();
+        updateVenueDropdown();
+    }
     if (genreFilter) {
         selectedGenres = genreFilter.split(',').filter(g => g);
         renderGenrePills();
@@ -393,7 +439,9 @@ function deserializeFiltersFromURL() {
 function viewAllEventsOnDate(dateStr) {
     // Clear other filters
     document.getElementById('searchInput').value = '';
-    document.getElementById('venueFilter').value = '';
+    selectedVenues = [];
+    renderVenuePills();
+    updateVenueDropdown();
     document.getElementById('genreFilter').value = '';
     document.getElementById('statusFilter').value = '';
     document.getElementById('durationFilter').value = '';
@@ -469,35 +517,16 @@ function filterByVenue(venueName) {
     newTabBtn.parentNode.replaceChild(newNewTabBtn, newTabBtn);
     cancelBtn.parentNode.replaceChild(newCancelBtn, cancelBtn);
     
-    // Filter in current window
+    // Filter in current window — add venue to multi-select (like genres)
     newFilterBtn.addEventListener('click', () => {
         modal.style.display = 'none';
-        
-        // Clear other filters
-        document.getElementById('searchInput').value = '';
-        selectedGenres = [];
-        renderGenrePills();
-        updateGenreDropdown();
-        document.getElementById('statusFilter').value = '';
-        document.getElementById('durationFilter').value = '';
-        document.getElementById('dateFilter').value = '';
-        document.getElementById('dateFrom').value = '';
-        document.getElementById('dateTo').value = '';
-        document.getElementById('customDateRange').style.display = 'none';
-        
-        // Set venue filter
-        document.getElementById('venueFilter').value = venueName;
-        
+        addVenuePill(venueName);
+
         // Switch to list view and apply filters
         if (currentView !== 'list') {
             switchView('list');
-        } else {
-            applyFilters();
         }
-        
-        // Update clear button
-        updateClearButton();
-        
+
         // Scroll to top
         window.scrollTo({ top: 0, behavior: 'smooth' });
     });
@@ -621,7 +650,9 @@ function filterByDate(dateStr) {
         
         // Clear other filters
         document.getElementById('searchInput').value = '';
-        document.getElementById('venueFilter').value = '';
+        selectedVenues = [];
+        renderVenuePills();
+        updateVenueDropdown();
         selectedGenres = [];
         renderGenrePills();
         updateGenreDropdown();
@@ -673,9 +704,12 @@ function setupEventListeners() {
         applyFilters();
         updateClearButton();
     });
-    document.getElementById('venueFilter').addEventListener('change', () => {
-        applyFilters();
-        updateClearButton();
+    document.getElementById('venueFilter').addEventListener('change', (e) => {
+        const selected = e.target.value;
+        if (selected) {
+            addVenuePill(selected);
+            e.target.value = '';
+        }
     });
     document.getElementById('genreFilter').addEventListener('change', (e) => {
         const selected = e.target.value;
@@ -743,14 +777,21 @@ function setupEventListeners() {
     document.getElementById('basketToggle').addEventListener('click', toggleBasketPanel);
     document.querySelector('.basket-header').addEventListener('click', toggleBasketPanel);
     document.getElementById('shareBasketBtn').addEventListener('click', shareBasket);
+    document.getElementById('printBasketBtn').addEventListener('click', openPrintPlan);
     document.getElementById('clearBasketBtn').addEventListener('click', clearBasket);
     document.getElementById('exitBasketMode').addEventListener('click', exitBasketMode);
+
+    document.addEventListener('click', (e) => {
+        if (!e.target.closest('.event-actions')) {
+            closeAllEventActionsMenus();
+        }
+    });
 }
 
 // Update clear button visibility
 function updateClearButton() {
     const searchInput = document.getElementById('searchInput').value;
-    const venueFilter = document.getElementById('venueFilter').value;
+    const hasVenueFilter = selectedVenues.length > 0;
     const hasGenreFilter = selectedGenres.length > 0;
     const statusFilter = document.getElementById('statusFilter').value;
     const dateFilter = document.getElementById('dateFilter').value;
@@ -758,7 +799,7 @@ function updateClearButton() {
     const dateTo = document.getElementById('dateTo').value;
     const durationFilter = document.getElementById('durationFilter').value;
     
-    const hasActiveFilters = searchInput || venueFilter || hasGenreFilter || statusFilter || dateFilter || dateFrom || dateTo || durationFilter;
+    const hasActiveFilters = searchInput || hasVenueFilter || hasGenreFilter || statusFilter || dateFilter || dateFrom || dateTo || durationFilter;
     
     const clearBtn = document.getElementById('clearFiltersBtn');
     clearBtn.style.display = hasActiveFilters ? 'block' : 'none';
@@ -767,7 +808,9 @@ function updateClearButton() {
 // Clear all filters
 function clearAllFilters() {
     document.getElementById('searchInput').value = '';
-    document.getElementById('venueFilter').value = '';
+    selectedVenues = [];
+    renderVenuePills();
+    updateVenueDropdown();
     selectedGenres = [];
     renderGenrePills();
     updateGenreDropdown();
@@ -785,7 +828,6 @@ function clearAllFilters() {
 // Apply all filters
 function applyFilters() {
     const searchTerm = document.getElementById('searchInput').value.toLowerCase();
-    const venueFilter = document.getElementById('venueFilter').value;
     const statusFilter = document.getElementById('statusFilter').value;
     const dateFilter = document.getElementById('dateFilter').value;
     const durationFilter = document.getElementById('durationFilter').value;
@@ -816,11 +858,12 @@ function applyFilters() {
             (concert.venue && concert.venue.toLowerCase().includes(searchTerm)) ||
             (concert.supportActs && concert.supportActs.some(a => a.toLowerCase().includes(searchTerm)));
 
-        // Venue filter
-        const venueMatch = !venueFilter || concert.venueName === venueFilter;
+        // Venue filter (match if concert is at ANY of the selected venues)
+        const venueMatch = selectedVenues.length === 0 ||
+            selectedVenues.includes(concert.venueName);
 
         // Genre filter (match if concert has ANY of the selected genres)
-        const genreMatch = selectedGenres.length === 0 || 
+        const genreMatch = selectedGenres.length === 0 ||
             (concert.genre && concert.genre.some(g => selectedGenres.includes(g)));
 
         // Status filter
@@ -1114,11 +1157,6 @@ function createConcertCard(concert, isToday = false) {
 
     return `
         <div class="${cardClass}">
-            <input type="checkbox" class="concert-checkbox" 
-                   data-concert-id="${concertId}" 
-                   ${isInBasket ? 'checked' : ''}
-                   onchange="toggleBasket('${concertId}', this.checked)"
-                   title="Add to basket">
             <div class="concert-header">
                 <div class="concert-left">
                     <div class="concert-date clickable" onclick="filterByDate('${dateStr}')" title="Click to filter by this date">
@@ -1139,9 +1177,25 @@ function createConcertCard(concert, isToday = false) {
                 
                 <div class="concert-right">
                     <div class="concert-actions">
-                        <a href="${getGoogleCalendarUrl(concert)}" target="_blank" class="add-to-calendar-btn" title="Add to Google Calendar">
-                            📅 Add to Calendar
-                        </a>
+                        <div class="event-actions">
+                            <button type="button" class="event-actions-btn" onclick="toggleEventActionsMenu(event, this)" aria-expanded="false">
+                                Actions
+                                <span class="event-actions-caret">▾</span>
+                            </button>
+                            <div class="event-actions-menu" hidden>
+                                <button type="button"
+                                    class="event-action-item basket-action ${isInBasket ? 'in-basket' : ''}"
+                                    data-concert-id="${concertId}"
+                                    onclick="toggleBasketFromAction(event, '${concertId}')">
+                                    ${isInBasket ? '✓ In basket' : '🎫 Add to basket'}
+                                </button>
+                                <a href="${getGoogleCalendarUrl(concert)}" target="_blank" rel="noopener noreferrer"
+                                   class="event-action-item"
+                                   onclick="event.stopPropagation()">
+                                    📅 Add to Calendar
+                                </a>
+                            </div>
+                        </div>
                         ${concert.url ? `<a href="${concert.url}" target="_blank" class="concert-link">View Details</a>` : ''}
                     </div>
                     ${price ? `<div class="concert-price-inline">${price}</div>` : ''}
@@ -1152,6 +1206,57 @@ function createConcertCard(concert, isToday = false) {
     `;
 }
 
+function toggleEventActionsMenu(event, button) {
+    event.stopPropagation();
+    const menu = button.parentElement.querySelector('.event-actions-menu');
+    const card = button.closest('.concert-card');
+    const wasOpen = !menu.hidden;
+
+    closeAllEventActionsMenus();
+
+    if (!wasOpen) {
+        menu.hidden = false;
+        button.setAttribute('aria-expanded', 'true');
+        button.classList.add('open');
+        if (card) card.classList.add('actions-open');
+    }
+}
+
+function closeAllEventActionsMenus() {
+    document.querySelectorAll('.event-actions-menu').forEach(menu => {
+        menu.hidden = true;
+    });
+    document.querySelectorAll('.event-actions-btn').forEach(btn => {
+        btn.setAttribute('aria-expanded', 'false');
+        btn.classList.remove('open');
+    });
+    document.querySelectorAll('.concert-card.actions-open').forEach(card => {
+        card.classList.remove('actions-open');
+    });
+}
+
+function syncBasketActionButtons(concertId = null) {
+    const selector = concertId
+        ? `.basket-action[data-concert-id="${concertId}"]`
+        : '.basket-action';
+
+    document.querySelectorAll(selector).forEach(btn => {
+        const id = btn.getAttribute('data-concert-id');
+        const inBasket = basket.has(id);
+        btn.classList.toggle('in-basket', inBasket);
+        btn.textContent = inBasket ? '✓ In basket' : '🎫 Add to basket';
+    });
+
+    if (typeof updateMapPopupCheckboxes === 'function') {
+        updateMapPopupCheckboxes();
+    }
+}
+
+function toggleBasketFromAction(event, concertId) {
+    event.stopPropagation();
+    toggleBasket(concertId, !basket.has(concertId));
+}
+
 // Basket Management Functions
 function toggleBasket(concertId, isChecked) {
     if (isChecked) {
@@ -1159,6 +1264,7 @@ function toggleBasket(concertId, isChecked) {
     } else {
         basket.delete(concertId);
     }
+    syncBasketActionButtons(concertId);
     updateBasketUI();
     serializeBasketToURL();
 }
@@ -1198,34 +1304,18 @@ function updateBasketUI() {
             </div>
         `;
     }).join('');
-    
-    // Update map popup checkboxes if map view is active
-    if (typeof updateMapPopupCheckboxes === 'function') {
-        updateMapPopupCheckboxes();
-    }
 }
 
 function removeFromBasket(concertId) {
     basket.delete(concertId);
-    // Update the checkbox
-    const checkbox = document.querySelector(`input[data-concert-id="${concertId}"]`);
-    if (checkbox) {
-        checkbox.checked = false;
-    }
-    // Update map popup checkboxes
-    const mapCheckbox = document.querySelector(`.map-popup-checkbox[data-concert-id="${concertId}"]`);
-    if (mapCheckbox) {
-        mapCheckbox.checked = false;
-    }
+    syncBasketActionButtons(concertId);
     updateBasketUI();
     serializeBasketToURL();
 }
 
 function clearBasket() {
     basket.clear();
-    // Update all checkboxes
-    document.querySelectorAll('.concert-checkbox').forEach(cb => cb.checked = false);
-    document.querySelectorAll('.map-popup-checkbox').forEach(cb => cb.checked = false);
+    syncBasketActionButtons();
     updateBasketUI();
     serializeBasketToURL();
 }
@@ -1300,6 +1390,243 @@ function shareBasket() {
         console.error('Failed to copy:', err);
         alert('Could not copy link. Please copy it manually from the address bar.');
     });
+}
+
+function escapeHtml(text) {
+    return String(text ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+}
+
+function getBasketConcertsSorted() {
+    return allConcerts
+        .filter(c => basket.has(getConcertId(c)))
+        .sort((a, b) => {
+            const byDate = new Date(a.date) - new Date(b.date);
+            if (byDate !== 0) return byDate;
+            return String(a.time || '').localeCompare(String(b.time || ''));
+        });
+}
+
+function openPrintPlan() {
+    const concerts = getBasketConcertsSorted();
+    if (concerts.length === 0) {
+        alert('Your basket is empty.');
+        return;
+    }
+
+    const byDate = new Map();
+    concerts.forEach(concert => {
+        if (!byDate.has(concert.date)) byDate.set(concert.date, []);
+        byDate.get(concert.date).push(concert);
+    });
+
+    const printedAt = new Date().toLocaleString('en-GB', {
+        year: 'numeric', month: 'long', day: 'numeric',
+        hour: '2-digit', minute: '2-digit'
+    });
+
+    const daySections = [...byDate.entries()].map(([dateStr, dayConcerts]) => {
+        const date = parseLocalDate(dateStr);
+        const heading = date.toLocaleDateString('en-GB', {
+            weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
+        });
+        const rows = dayConcerts.map(concert => {
+            const venue = concert.venue || concert.venueName || '';
+            const genres = (concert.genre || []).join(', ');
+            const multi = concert.multiDay
+                ? `<span class="tag">Multi-day · ${concert.multiDayIndex}/${concert.multiDayTotal}</span>`
+                : '';
+            return `
+                <article class="event">
+                    <div class="time">${escapeHtml(concert.time || 'TBA')}</div>
+                    <div class="details">
+                        <h3>${escapeHtml(concert.name)} ${multi}</h3>
+                        <p class="meta">${escapeHtml(venue)}</p>
+                        ${concert.tour ? `<p class="tour">${escapeHtml(concert.tour)}</p>` : ''}
+                        ${genres ? `<p class="genres">${escapeHtml(genres)}</p>` : ''}
+                        ${concert.url ? `<p class="link">${escapeHtml(concert.url)}</p>` : ''}
+                    </div>
+                </article>`;
+        }).join('');
+
+        return `
+            <section class="day">
+                <h2>${escapeHtml(heading)}</h2>
+                ${rows}
+            </section>`;
+    }).join('');
+
+    const html = `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Concert Plan · ${concerts.length} event${concerts.length === 1 ? '' : 's'}</title>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --muted: #555;
+    --line: #d6d3d1;
+    --paper: #ffffff;
+    --accent: #0f766e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    background: #f5f5f4;
+    line-height: 1.45;
+  }
+  .toolbar {
+    position: sticky;
+    top: 0;
+    display: flex;
+    gap: 0.75rem;
+    justify-content: flex-end;
+    padding: 0.75rem 1.25rem;
+    background: rgba(255,255,255,0.95);
+    border-bottom: 1px solid var(--line);
+    z-index: 10;
+  }
+  .toolbar button {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: #fff;
+    color: var(--ink);
+    font-weight: 600;
+    padding: 0.55rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .toolbar button.primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+  .sheet {
+    max-width: 820px;
+    margin: 1.5rem auto 3rem;
+    background: var(--paper);
+    padding: 2rem 2.25rem 2.5rem;
+    border: 1px solid var(--line);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+  }
+  header.plan-header {
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 1rem;
+    margin-bottom: 1.75rem;
+  }
+  header.plan-header h1 {
+    margin: 0 0 0.35rem;
+    font-size: 1.75rem;
+    letter-spacing: -0.02em;
+  }
+  header.plan-header p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .day {
+    margin-bottom: 1.75rem;
+    break-inside: avoid;
+  }
+  .day h2 {
+    margin: 0 0 0.85rem;
+    font-size: 1.05rem;
+    color: var(--accent);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 0.35rem;
+  }
+  .event {
+    display: grid;
+    grid-template-columns: 4.5rem 1fr;
+    gap: 0.85rem;
+    padding: 0.7rem 0;
+    border-bottom: 1px dotted var(--line);
+    break-inside: avoid;
+  }
+  .event:last-child { border-bottom: none; }
+  .time {
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    font-size: 0.95rem;
+  }
+  .details h3 {
+    margin: 0 0 0.2rem;
+    font-size: 1.05rem;
+    font-weight: 700;
+  }
+  .meta, .tour, .genres, .link {
+    margin: 0.15rem 0 0;
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  .link {
+    word-break: break-all;
+    font-size: 0.8rem;
+  }
+  .tag {
+    display: inline-block;
+    margin-left: 0.35rem;
+    padding: 0.1rem 0.4rem;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--muted);
+    vertical-align: middle;
+  }
+  footer.plan-footer {
+    margin-top: 2rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.8rem;
+  }
+  @media print {
+    body { background: #fff; }
+    .toolbar { display: none !important; }
+    .sheet {
+      margin: 0;
+      max-width: none;
+      border: none;
+      box-shadow: none;
+      padding: 0;
+    }
+    a { color: inherit; text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+  <div class="toolbar">
+    <button type="button" onclick="window.close()">Close</button>
+    <button type="button" class="primary" onclick="window.print()">Print</button>
+  </div>
+  <main class="sheet">
+    <header class="plan-header">
+      <h1>My Concert Plan</h1>
+      <p>${concerts.length} event${concerts.length === 1 ? '' : 's'} · Warsaw · printed ${escapeHtml(printedAt)}</p>
+    </header>
+    ${daySections}
+    <footer class="plan-footer">Warsaw Concerts Calendar · personal plan</footer>
+  </main>
+</body>
+</html>`;
+
+    const printWindow = window.open('', '_blank');
+    if (!printWindow) {
+        alert('Pop-up blocked. Allow pop-ups for this site to open the print plan.');
+        return;
+    }
+    printWindow.document.open();
+    printWindow.document.write(html);
+    printWindow.document.close();
+    printWindow.focus();
 }
 
 function toggleBasketPanel() {
