@@ -16,7 +16,7 @@
         "type": "indoor"
       }
     ],
-    "note": "Hala widowiskowo-sportowa COS Torwar. Kalendarz: torwar.cos.pl + eBilet Places (torwar). Usunięto zmyślone wpisy; Torwar II (lodowisko) osobno wyłączone z filtra."
+    "note": "Hala widowiskowo-sportowa COS Torwar. Kalendarz: torwar.cos.pl + eBilet Places (torwar) + Eventim/Live Nation (stan 2026-08-06). Torwar II (lodowisko) wyłączone z filtra."
   },
   "concerts": [
     {
@@ -177,6 +177,72 @@
       "organizerWebsite": "https://torwar.cos.pl/"
     },
     {
+      "id": 23,
+      "name": "Mrozu",
+      "tour": "Odpowiedni moment tour",
+      "date": "2026-10-07",
+      "time": "20:00",
+      "venue": "COS Torwar – Arena Główna",
+      "genre": [
+        "Pop",
+        "Polish Pop",
+        "Live"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "mrozu",
+        "pop"
+      ],
+      "url": "https://www.eventim.pl/artist/mrozu/mrozu-odpowiedni-moment-tour-4049821/",
+      "organizer": "Live Nation / Kayax",
+      "organizerWebsite": "https://www.livenation.pl/"
+    },
+    {
+      "id": 24,
+      "name": "Mrozu",
+      "tour": "Odpowiedni moment tour · 2. termin",
+      "date": "2026-10-08",
+      "time": "20:00",
+      "venue": "COS Torwar – Arena Główna",
+      "genre": [
+        "Pop",
+        "Polish Pop",
+        "Live"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "mrozu",
+        "pop"
+      ],
+      "url": "https://www.eventim.pl/artist/mrozu/mrozu-odpowiedni-moment-tour-4049821/",
+      "organizer": "Live Nation / Kayax",
+      "organizerWebsite": "https://www.livenation.pl/"
+    },
+    {
+      "id": 25,
+      "name": "Jay Park with LNGSHOT",
+      "tour": "Serenades & Body Rolls",
+      "date": "2026-10-10",
+      "time": "18:00",
+      "venue": "COS Torwar – Arena Główna",
+      "genre": [
+        "Hip-Hop",
+        "R&B",
+        "K-Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "jay-park",
+        "hip-hop"
+      ],
+      "url": "https://www.livenation.pl/event/jay-park-with-special-guests-lngshot-warsaw-tickets-edp1679540",
+      "organizer": "Live Nation",
+      "organizerWebsite": "https://www.livenation.pl/"
+    },
+    {
       "id": 9,
       "name": "Kabaret Neo-Nówka: Pokolenie DNA - Nowy Program 2026",
       "tour": "Kabaret Neo-Nówka: Pokolenie DNA - Nowy Program 2026",
@@ -235,6 +301,28 @@
       "url": "https://www.ebilet.pl/muzyka/pop/khalid",
       "organizer": "Alter Art",
       "organizerWebsite": "https://torwar.cos.pl/"
+    },
+    {
+      "id": 26,
+      "name": "SYNTHONY A Generation of Dance Music",
+      "tour": "SYNTHONY 2026",
+      "date": "2026-10-15",
+      "time": "20:00",
+      "venue": "COS Torwar – Arena Główna",
+      "genre": [
+        "EDM",
+        "Orchestral",
+        "Electronic"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "synthony",
+        "edm"
+      ],
+      "url": "https://www.eventim.pl/event/synthony-a-generation-of-dance-music-cos-torwar-21528695/",
+      "organizer": "Eventim / SYNTHONY",
+      "organizerWebsite": "https://www.eventim.pl/"
     },
     {
       "id": 12,
@@ -454,6 +542,113 @@
       ],
       "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/wwo",
       "organizer": "Muzk Festival Sp. z o.o.",
+      "organizerWebsite": "https://torwar.cos.pl/"
+    },
+    {
+      "id": 27,
+      "name": "The Magic of Disco",
+      "tour": "The Magic of Disco · Thomas Anders, Joy, Dr Alban i inni",
+      "date": "2026-12-04",
+      "time": "19:00",
+      "venue": "COS Torwar – Arena Główna",
+      "genre": [
+        "Disco",
+        "Pop",
+        "Live"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "disco"
+      ],
+      "url": "https://www.ebilet.pl/miejsce/torwar",
+      "organizer": "eBilet / COS Torwar",
+      "organizerWebsite": "https://torwar.cos.pl/"
+    },
+    {
+      "id": 28,
+      "name": "Ich Troje & Przyjaciele",
+      "tour": "Mikołajki z Ich Troje & Przyjaciółmi",
+      "date": "2026-12-05",
+      "time": "19:00",
+      "venue": "COS Torwar – Arena Główna",
+      "genre": [
+        "Pop",
+        "Polish Pop",
+        "Live"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "ich-troje",
+        "pop"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/ich-troje-i-przyjaciele",
+      "organizer": "Stodoła Sp. z o.o.",
+      "organizerWebsite": "https://www.ebilet.pl/"
+    },
+    {
+      "id": 29,
+      "name": "Dawid Kwiatkowski",
+      "tour": "Proszę Tańcz Tour",
+      "date": "2026-12-06",
+      "time": "20:00",
+      "venue": "COS Torwar – Arena Główna",
+      "genre": [
+        "Pop",
+        "Polish Pop",
+        "Live"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "dawid-kwiatkowski",
+        "pop"
+      ],
+      "url": "https://www.ebilet.pl/miejsce/torwar",
+      "organizer": "Live / tour organizer",
+      "organizerWebsite": "https://torwar.cos.pl/"
+    },
+    {
+      "id": 30,
+      "name": "Magic Christmas Concert 2026",
+      "tour": "Magic Christmas Concert",
+      "date": "2026-12-12",
+      "time": "19:00",
+      "venue": "COS Torwar – Arena Główna",
+      "genre": [
+        "Christmas",
+        "Classical Crossover",
+        "Live"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "christmas"
+      ],
+      "url": "https://www.ebilet.pl/miejsce/torwar",
+      "organizer": "eBilet / COS Torwar",
+      "organizerWebsite": "https://torwar.cos.pl/"
+    },
+    {
+      "id": 31,
+      "name": "Lord of the Dance",
+      "tour": "30th Anniversary Tour",
+      "date": "2026-12-16",
+      "time": "19:30",
+      "venue": "COS Torwar – Arena Główna",
+      "genre": [
+        "Dance",
+        "Irish Dance",
+        "Spectacle"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "lord-of-the-dance"
+      ],
+      "url": "https://www.ebilet.pl/miejsce/torwar",
+      "organizer": "eBilet / COS Torwar",
       "organizerWebsite": "https://torwar.cos.pl/"
     }
   ]

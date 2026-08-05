@@ -204,6 +204,11 @@ async function loadConcertData() {
         console.log('Loaded POLIN data');
         datasets.push(window.POLIN_DATA);
     }
+
+    if (window.LOT_KINO_LETNIE_DATA) {
+        console.log('Loaded LOT Kino Letnie data');
+        datasets.push(window.LOT_KINO_LETNIE_DATA);
+    }
     
     // If we have embedded data, use it
     if (datasets.length > 0) {
@@ -252,7 +257,8 @@ async function loadConcertData() {
         'elektrownia-powisle.json',
         'soho-factory.json',
         'iluzjon.json',
-        'polin.json'
+        'polin.json',
+        'lot-kino-letnie.json'
     ];
     
     for (const file of jsonFiles) {

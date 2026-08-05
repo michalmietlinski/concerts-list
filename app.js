@@ -53,7 +53,8 @@ const VENUE_CODES = {
     'Elektrownia Powiśle': '39',
     'Soho Factory': '40',
     'Kino Iluzjon – Filmoteka Narodowa': '41',
-    'Muzeum Historii Żydów Polskich POLIN': '42'
+    'Muzeum Historii Żydów Polskich POLIN': '42',
+    'LOT Kino Letnie': '43'
 };
 
 // Reverse mapping: code to primary venue name (first alias wins)
