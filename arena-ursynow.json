@@ -16,7 +16,7 @@
         "type": "indoor"
       }
     ],
-    "note": "Hala widowiskowo-sportowa UCSiR / Arena Ursynów (dawniej też jako Hala Ursynów), Pileckiego 122. Domena arenaursynow.pl nie działa. Kalendarz z eBilet Places API (stan 2026-08-01)."
+    "note": "Hala widowiskowo-sportowa UCSiR / Arena Ursynów (dawniej też jako Hala Ursynów), Pileckiego 122. Domena arenaursynow.pl nie działa. Kalendarz z eBilet Places refresh 2026-09-09."
   },
   "concerts": [
     {
@@ -83,6 +83,26 @@
       "organizerWebsite": "https://www.ebilet.pl/muzyka/rock/god-save-the-queen"
     },
     {
+      "id": 10,
+      "name": "RCZ Rammstein Tribute Symphonic Show",
+      "tour": "RCZ Rammstein Tribute Symphonic Show",
+      "date": "2026-11-21",
+      "time": "20:00",
+      "venue": "Arena Ursynów",
+      "genre": [
+        "Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "arena-ursynow",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/rammstein-tribute-symphonic-show?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/arena-ursynow"
+    },
+    {
       "id": 4,
       "name": "Jethro Tull „The Curiosity Tour”",
       "tour": "Jethro Tull „The Curiosity Tour”",
@@ -123,6 +143,25 @@
       "url": "https://www.ebilet.pl/rodzina/spektakle-dla-dzieci/pinokio",
       "organizer": "FUNDACJA “SUPPORT U”",
       "organizerWebsite": "https://www.ebilet.pl/rodzina/spektakle-dla-dzieci/pinokio"
+    },
+    {
+      "id": 11,
+      "name": "Golec uOrkiestra - Koncert Kolęd i Pastorałek",
+      "tour": "Golec uOrkiestra - Koncert Kolęd i Pastorałek",
+      "date": "2026-12-19",
+      "time": "19:00",
+      "venue": "Arena Ursynów",
+      "genre": [
+        "Song"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "arena-ursynow",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/piosenka/koncert-koled-i-pastoralek-golec-uorkiestra?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/arena-ursynow"
     },
     {
       "id": 6,
@@ -209,6 +248,25 @@
       "url": "https://www.ebilet.pl/teatr/pozostale/teatr-cieni-teulis-twoja-fantazja",
       "organizer": "FUNDACJA “SUPPORT U”",
       "organizerWebsite": "https://www.ebilet.pl/teatr/pozostale/teatr-cieni-teulis-twoja-fantazja"
+    },
+    {
+      "id": 12,
+      "name": "Electra Beatsymphony",
+      "tour": "Electra Beatsymphony",
+      "date": "2027-10-16",
+      "time": "20:00",
+      "venue": "Arena Ursynów",
+      "genre": [
+        "Electronic"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "arena-ursynow",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/elektro-techno/electra-beatsymphony?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/arena-ursynow"
     }
   ]
 }

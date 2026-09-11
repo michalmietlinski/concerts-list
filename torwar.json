@@ -16,7 +16,7 @@
         "type": "indoor"
       }
     ],
-    "note": "Hala widowiskowo-sportowa COS Torwar. Kalendarz: torwar.cos.pl + eBilet Places (torwar) + Eventim/Live Nation (stan 2026-08-06). Torwar II (lodowisko) wyłączone z filtra."
+    "note": "Hala widowiskowo-sportowa COS Torwar. Kalendarz: torwar.cos.pl + eBilet Places refresh 2026-09-09. Torwar II (lodowisko) wyłączone z filtra."
   },
   "concerts": [
     {
@@ -543,6 +543,25 @@
       "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/wwo",
       "organizer": "Muzk Festival Sp. z o.o.",
       "organizerWebsite": "https://torwar.cos.pl/"
+    },
+    {
+      "id": 32,
+      "name": "Omah Lay",
+      "tour": "Omah Lay",
+      "date": "2026-11-30",
+      "time": "20:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Live"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pozostale/omah-lay",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/torwar"
     },
     {
       "id": 27,

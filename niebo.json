@@ -16,7 +16,7 @@
         "type": "indoor"
       }
     ],
-    "note": "Przestrzeń koncertowa, klubowa i kulturalna w ścisłym centrum Warszawy (pojemność do 700-800 osób)"
+    "note": "Przestrzeń koncertowa, klubowa i kulturalna w ścisłym centrum Warszawy (pojemność do 700-800 osób) eBilet Places refresh 2026-09-09."
   },
   "concerts": [
     {
@@ -26,12 +26,40 @@
       "date": "2026-08-27",
       "time": "19:00",
       "venue": "Niebo – Główna Sala",
-      "genre": ["Americana", "Folk Rock", "Blues"],
+      "genre": [
+        "Americana",
+        "Folk Rock",
+        "Blues"
+      ],
       "status": "on_sale",
-      "tags": ["folk", "rock", "americana"],
+      "tags": [
+        "folk",
+        "rock",
+        "americana"
+      ],
       "url": "https://klubniebo.pl/wydarzenia/",
       "organizer": "Klub Niebo / Going",
       "organizerWebsite": "https://goingapp.pl"
+    },
+    {
+      "id": 11,
+      "name": "Jiluka",
+      "tour": "Jiluka",
+      "date": "2026-09-14",
+      "time": "19:30",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/jiluka?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
     },
     {
       "id": 2,
@@ -40,9 +68,17 @@
       "date": "2026-09-16",
       "time": "19:00",
       "venue": "Niebo – Główna Sala",
-      "genre": ["Synthpop", "Darkwave", "Industrial Pop"],
+      "genre": [
+        "Synthpop",
+        "Darkwave",
+        "Industrial Pop"
+      ],
       "status": "on_sale",
-      "tags": ["electronic", "synthpop", "darkwave"],
+      "tags": [
+        "electronic",
+        "synthpop",
+        "darkwave"
+      ],
       "url": "https://www.ebilet.pl/miejsce/klub-niebo",
       "organizer": "Klub Niebo",
       "organizerWebsite": "https://klubniebo.pl"
@@ -54,9 +90,16 @@
       "date": "2026-09-20",
       "time": "19:00",
       "venue": "Niebo – Główna Sala",
-      "genre": ["Alternative", "Dark Electronic", "Trap Rock"],
+      "genre": [
+        "Alternative",
+        "Dark Electronic",
+        "Trap Rock"
+      ],
       "status": "on_sale",
-      "tags": ["alternative", "electronic"],
+      "tags": [
+        "alternative",
+        "electronic"
+      ],
       "url": "https://www.kupbilecik.pl/obiekty/3337/Niebo/",
       "organizer": "Klub Niebo",
       "organizerWebsite": "https://klubniebo.pl"
@@ -68,12 +111,152 @@
       "date": "2026-09-21",
       "time": "18:00",
       "venue": "Niebo – Główna Sala",
-      "genre": ["Indie Pop", "Electronic"],
+      "genre": [
+        "Indie Pop",
+        "Electronic"
+      ],
       "status": "on_sale",
-      "tags": ["pop", "indie"],
+      "tags": [
+        "pop",
+        "indie"
+      ],
       "url": "https://www.ticketmaster.pl/venue/klub-niebo-warszawa-bilety/nbo/105",
       "organizer": "Ticketmaster / Live Nation",
       "organizerWebsite": "https://www.ticketmaster.pl"
+    },
+    {
+      "id": 12,
+      "name": "Kiss Facility",
+      "tour": "Kiss Facility",
+      "date": "2026-09-28",
+      "time": "20:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/kiss-facility?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 13,
+      "name": "Strawberry Guy",
+      "tour": "Strawberry Guy",
+      "date": "2026-10-03",
+      "time": "20:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/strawberry-guy?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 14,
+      "name": "Hällas",
+      "tour": "Hällas",
+      "date": "2026-10-04",
+      "time": "19:30",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/hallas?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 15,
+      "name": "Parra for Cuva",
+      "tour": "Parra for Cuva",
+      "date": "2026-10-09",
+      "time": "20:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Electronic"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/elektro-techno/parra-for-cuva?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 16,
+      "name": "BEMY: Déjà-vu Trasa 2026",
+      "tour": "BEMY: Déjà-vu Trasa 2026",
+      "date": "2026-10-10",
+      "time": "20:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/bemy?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 17,
+      "name": "Dizzee Rascal",
+      "tour": "Dizzee Rascal",
+      "date": "2026-10-11",
+      "time": "20:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/dizzee-rascal?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 18,
+      "name": "Yard Act",
+      "tour": "Yard Act",
+      "date": "2026-10-12",
+      "time": "20:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/yard-act?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
     },
     {
       "id": 5,
@@ -82,9 +265,17 @@
       "date": "2026-10-24",
       "time": "20:00",
       "venue": "Niebo – Główna Sala",
-      "genre": ["Indie Dance", "Electro House", "Synthpop"],
+      "genre": [
+        "Indie Dance",
+        "Electro House",
+        "Synthpop"
+      ],
       "status": "on_sale",
-      "tags": ["electronic", "dance", "synthpop"],
+      "tags": [
+        "electronic",
+        "dance",
+        "synthpop"
+      ],
       "url": "https://www.ebilet.pl/miejsce/klub-niebo",
       "organizer": "Klub Niebo",
       "organizerWebsite": "https://klubniebo.pl"
@@ -96,9 +287,16 @@
       "date": "2026-10-27",
       "time": "20:00",
       "venue": "Niebo – Główna Sala",
-      "genre": ["Psychedelic Rock", "Indie Rock"],
+      "genre": [
+        "Psychedelic Rock",
+        "Indie Rock"
+      ],
       "status": "on_sale",
-      "tags": ["rock", "psychedelic", "indie"],
+      "tags": [
+        "rock",
+        "psychedelic",
+        "indie"
+      ],
       "url": "https://www.ebilet.pl/miejsce/klub-niebo",
       "organizer": "Klub Niebo",
       "organizerWebsite": "https://klubniebo.pl"
@@ -110,12 +308,78 @@
       "date": "2026-11-01",
       "time": "19:00",
       "venue": "Niebo – Główna Sala",
-      "genre": ["Experimental Rock", "Drone Doom", "Post-Metal"],
+      "genre": [
+        "Experimental Rock",
+        "Drone Doom",
+        "Post-Metal"
+      ],
       "status": "on_sale",
-      "tags": ["metal", "drone", "experimental"],
+      "tags": [
+        "metal",
+        "drone",
+        "experimental"
+      ],
       "url": "https://www.ebilet.pl/miejsce/klub-niebo",
       "organizer": "Knock Out Productions",
       "organizerWebsite": "https://knockoutprod.net"
+    },
+    {
+      "id": 24,
+      "name": "ridgeclub",
+      "tour": "ridgeclub",
+      "date": "2026-11-04",
+      "time": "18:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "ticketmaster",
+        "seller-refresh"
+      ],
+      "url": "https://www.ticketmaster.pl/event/ridgeclub-bilety/1304665776",
+      "organizer": "Ticketmaster",
+      "organizerWebsite": "https://www.ticketmaster.pl/venue/klub-niebo-warszawa-bilety/nbo/105"
+    },
+    {
+      "id": 19,
+      "name": "Martin Turner ex-Wishbone Ash - Two Eras Tour",
+      "tour": "Martin Turner ex-Wishbone Ash - Two Eras Tour",
+      "date": "2026-11-06",
+      "time": "19:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/martin-turner?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 20,
+      "name": "FRANK LEEN - zdanie bez kropki - TOUR 2026",
+      "tour": "FRANK LEEN - zdanie bez kropki - TOUR 2026",
+      "date": "2026-11-08",
+      "time": "19:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Live"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pozostale/frank-leen?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
     },
     {
       "id": 8,
@@ -124,12 +388,158 @@
       "date": "2026-11-17",
       "time": "19:00",
       "venue": "Niebo – Główna Sala",
-      "genre": ["Dream Pop", "Indie Pop", "Ambient"],
+      "genre": [
+        "Dream Pop",
+        "Indie Pop",
+        "Ambient"
+      ],
       "status": "on_sale",
-      "tags": ["indie", "pop", "dream-pop"],
+      "tags": [
+        "indie",
+        "pop",
+        "dream-pop"
+      ],
       "url": "https://klubniebo.pl/wydarzenia/",
       "organizer": "Klub Niebo / Going",
       "organizerWebsite": "https://goingapp.pl"
+    },
+    {
+      "id": 21,
+      "name": "Imperial Triumphant + Knoll",
+      "tour": "Imperial Triumphant + Knoll",
+      "date": "2026-11-18",
+      "time": "19:30",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/imperial-triumphant?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 22,
+      "name": "Linia Nocna w Niebie",
+      "tour": "Linia Nocna w Niebie",
+      "date": "2026-11-20",
+      "time": "20:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Electronic"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/elektro-techno/linia-nocna?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 25,
+      "name": "EWA KOC - Król / Tyszkowski: Nie ma lepszego świata niż ten",
+      "tour": "EWA KOC - Król / Tyszkowski: Nie ma lepszego świata niż ten",
+      "date": "2026-11-21",
+      "time": "18:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "ticketmaster",
+        "seller-refresh"
+      ],
+      "url": "https://www.ticketmaster.pl/event/ewa-koc-krol-tyszkowski-nie-ma-lepszego-swiata-niz-ten-bilety/1433028591",
+      "organizer": "Ticketmaster",
+      "organizerWebsite": "https://www.ticketmaster.pl/venue/klub-niebo-warszawa-bilety/nbo/105"
+    },
+    {
+      "id": 26,
+      "name": "Jeremi Sikorski - WRACAM ON TOUR",
+      "tour": "Jeremi Sikorski - WRACAM ON TOUR",
+      "date": "2026-11-25",
+      "time": "18:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "ticketmaster",
+        "seller-refresh"
+      ],
+      "url": "https://www.ticketmaster.pl/event/jeremi-sikorski-wracam-on-tour-bilety/1254688433",
+      "organizer": "Ticketmaster",
+      "organizerWebsite": "https://www.ticketmaster.pl/venue/klub-niebo-warszawa-bilety/nbo/105"
+    },
+    {
+      "id": 23,
+      "name": "ARK: Goodboys Live",
+      "tour": "ARK: Goodboys Live",
+      "date": "2026-11-27",
+      "time": "19:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Electronic"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/elektro-techno/goodboys?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 29,
+      "name": "The Bullseyes",
+      "tour": "The Bullseyes",
+      "date": "2026-11-28",
+      "time": "20:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "kupbilecik",
+        "seller-refresh"
+      ],
+      "url": "https://www.kupbilecik.pl/pl/event/217177/warszawa/the-bullseyes",
+      "organizer": "KupBilecik",
+      "organizerWebsite": "https://www.kupbilecik.pl/obiekty/3337/Niebo/"
+    },
+    {
+      "id": 27,
+      "name": "Rosalie.",
+      "tour": "Rosalie.",
+      "date": "2026-12-02",
+      "time": "18:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "ticketmaster",
+        "seller-refresh"
+      ],
+      "url": "https://www.ticketmaster.pl/event/rosalie-bilety/2079445513",
+      "organizer": "Ticketmaster",
+      "organizerWebsite": "https://www.ticketmaster.pl/venue/klub-niebo-warszawa-bilety/nbo/105"
     },
     {
       "id": 9,
@@ -138,9 +548,15 @@
       "date": "2027-02-14",
       "time": "18:00",
       "venue": "Niebo – Główna Sala",
-      "genre": ["Synthpop", "Indie Pop"],
+      "genre": [
+        "Synthpop",
+        "Indie Pop"
+      ],
       "status": "on_sale",
-      "tags": ["pop", "synthpop"],
+      "tags": [
+        "pop",
+        "synthpop"
+      ],
       "url": "https://www.ticketmaster.pl/venue/klub-niebo-warszawa-bilety/nbo/105",
       "organizer": "Ticketmaster",
       "organizerWebsite": "https://www.ticketmaster.pl"
@@ -152,12 +568,39 @@
       "date": "2027-02-21",
       "time": "18:00",
       "venue": "Niebo – Główna Sala",
-      "genre": ["Synthwave", "Electronic", "Experimental"],
+      "genre": [
+        "Synthwave",
+        "Electronic",
+        "Experimental"
+      ],
       "status": "on_sale",
-      "tags": ["electronic", "synth"],
+      "tags": [
+        "electronic",
+        "synth"
+      ],
       "url": "https://www.ticketmaster.pl/venue/klub-niebo-warszawa-bilety/nbo/105",
       "organizer": "Ticketmaster",
       "organizerWebsite": "https://www.ticketmaster.pl"
+    },
+    {
+      "id": 28,
+      "name": "Delta Goodrem - PURE World Tour",
+      "tour": "Delta Goodrem - PURE World Tour",
+      "date": "2027-03-10",
+      "time": "18:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "ticketmaster",
+        "seller-refresh"
+      ],
+      "url": "https://www.ticketmaster.pl/event/delta-goodrem-pure-world-tour-bilety/1383770105",
+      "organizer": "Ticketmaster",
+      "organizerWebsite": "https://www.ticketmaster.pl/venue/klub-niebo-warszawa-bilety/nbo/105"
     }
   ]
 }

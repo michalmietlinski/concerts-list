@@ -26,9 +26,16 @@
       "date": "2026-08-15",
       "time": "19:00",
       "venue": "Klub Potok – Scena Główna",
-      "genre": ["Black Metal", "Death Metal"],
+      "genre": [
+        "Black Metal",
+        "Death Metal"
+      ],
       "status": "on_sale",
-      "tags": ["metal", "black-metal", "death-metal"],
+      "tags": [
+        "metal",
+        "black-metal",
+        "death-metal"
+      ],
       "url": "https://www.rockmetal.pl/koncerty.html?club=6280_Potok",
       "organizer": "Klub Potok",
       "organizerWebsite": "https://www.facebook.com/potocka14"
@@ -40,9 +47,16 @@
       "date": "2026-10-15",
       "time": "18:30",
       "venue": "Klub Potok – Scena Główna",
-      "genre": ["Post-Rock", "Instrumental Rock"],
+      "genre": [
+        "Post-Rock",
+        "Instrumental Rock"
+      ],
       "status": "on_sale",
-      "tags": ["post-rock", "rock", "instrumental"],
+      "tags": [
+        "post-rock",
+        "rock",
+        "instrumental"
+      ],
       "url": "https://www.kupbilecik.pl/obiekty/2426/Klub+Potok/",
       "organizer": "Winiary Bookings",
       "organizerWebsite": "https://winiarybookings.pl"
@@ -54,12 +68,40 @@
       "date": "2026-11-15",
       "time": "19:00",
       "venue": "Klub Potok – Scena Główna",
-      "genre": ["New Wave", "Synthpop", "Post-Punk"],
+      "genre": [
+        "New Wave",
+        "Synthpop",
+        "Post-Punk"
+      ],
       "status": "on_sale",
-      "tags": ["post-punk", "synthpop", "new-wave"],
+      "tags": [
+        "post-punk",
+        "synthpop",
+        "new-wave"
+      ],
       "url": "https://www.kupbilecik.pl/obiekty/2426/Klub+Potok/",
       "organizer": "Klub Potok / KupBilecik",
       "organizerWebsite": "https://www.kupbilecik.pl"
+    },
+    {
+      "id": 4,
+      "name": "Trackstone",
+      "tour": "Trackstone",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "venue": "Klub Potok – Scena Główna",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "kupbilecik",
+        "seller-refresh"
+      ],
+      "url": "https://www.kupbilecik.pl/pl/event/198013/warszawa/trackstone",
+      "organizer": "KupBilecik",
+      "organizerWebsite": "https://www.kupbilecik.pl/szukaj.html?q=Potok"
     }
   ]
 }

@@ -16,7 +16,7 @@ window.PALLADIUM_DATA = {
         "type": "indoor"
       }
     ],
-    "note": "Kalendarz wspólny Palladium/Hybrydy/Proxima: hybrydy.pl/category/events/ (tylko venue Palladium). Karty wydarzeń bez biletów też włączone."
+    "note": "Kalendarz wspólny Palladium/Hybrydy/Proxima: hybrydy.pl/category/events/ (tylko venue Palladium). Karty wydarzeń bez biletów też włączone. eBilet Places refresh 2026-09-09."
   },
   "concerts": [
     {
@@ -743,6 +743,26 @@ window.PALLADIUM_DATA = {
       "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
+      "id": 75,
+      "name": "Nemzzz",
+      "tour": "Nemzzz",
+      "date": "2026-10-31",
+      "time": "20:00",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-palladium",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/nemzzz?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-palladium"
+    },
+    {
       "id": 39,
       "name": "Musical Era Rocka",
       "tour": "Musical Era Rocka",
@@ -779,6 +799,26 @@ window.PALLADIUM_DATA = {
       "url": "https://palladium.pl/2025/09/mamma-mia/",
       "organizer": "Fundacja Universitatis Varsoviensis",
       "organizerWebsite": "https://hybrydy.pl/category/events/"
+    },
+    {
+      "id": 76,
+      "name": "Alien x Majtis - Pomiędzy Tour",
+      "tour": "Alien x Majtis - Pomiędzy Tour",
+      "date": "2026-11-12",
+      "time": "20:00",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-palladium",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/alien-i-majtis?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-palladium"
     },
     {
       "id": 41,
@@ -1133,6 +1173,25 @@ window.PALLADIUM_DATA = {
       "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
+      "id": 77,
+      "name": "MARGARET TRIPOLAR - KONCERT PREMIEROWY",
+      "tour": "MARGARET TRIPOLAR - KONCERT PREMIEROWY",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-palladium",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/margaret?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-palladium"
+    },
+    {
       "id": 60,
       "name": "Wigilijna opowieść",
       "tour": "Wigilijna opowieść",
@@ -1388,6 +1447,25 @@ window.PALLADIUM_DATA = {
       "url": "https://palladium.pl/2024/03/balet-kopciuszek-familijny-spektakl-baletowy-2/",
       "organizer": "Fundacja Universitatis Varsoviensis",
       "organizerWebsite": "https://hybrydy.pl/category/events/"
+    },
+    {
+      "id": 78,
+      "name": "Emeli Sandé",
+      "tour": "Emeli Sandé",
+      "date": "2027-03-04",
+      "time": "20:00",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-palladium",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/emeli-sande",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-palladium"
     },
     {
       "id": 74,

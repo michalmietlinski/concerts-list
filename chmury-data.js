@@ -16,7 +16,7 @@ window.CHMURY_DATA = {
         "type": "indoor"
       }
     ],
-    "note": "Klubokawiarnia na podwórku 11 Listopada 22 (obok Hydrozagadki). Kalendarz: biletomat.pl + eBilet Places (chmury). Usunięto zmyślone wpisy i martwy fource.pl/bratty."
+    "note": "Klubokawiarnia na podwórku 11 Listopada 22 (obok Hydrozagadki). Kalendarz: biletomat.pl + eBilet Places refresh 2026-09-09. Usunięto zmyślone wpisy i martwy fource.pl/bratty."
   },
   "concerts": [
     {
@@ -238,6 +238,25 @@ window.CHMURY_DATA = {
       "url": "https://biletomat.pl/wydarzenia/widowspeak-warszawa-31298",
       "organizer": "Klubokawiarnia Chmury",
       "organizerWebsite": "https://www.klubhydrozagadka.com/chmury/"
+    },
+    {
+      "id": 12,
+      "name": "Moyka",
+      "tour": "Moyka",
+      "date": "2027-02-20",
+      "time": "20:00",
+      "venue": "Chmury",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "chmury",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/moyka",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/chmury"
     }
   ]
 };

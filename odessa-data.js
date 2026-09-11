@@ -16,7 +16,7 @@ window.ODESSA_DATA = {
         "type": "indoor"
       }
     ],
-    "note": "Klub na Woli (Kolejowa 8/10). Kalendarz z eBilet Places (odessa-club). Usunięto zmyślone imprezy klubowe."
+    "note": "Klub na Woli (Kolejowa 8/10). Kalendarz z eBilet Places refresh 2026-09-09. Usunięto zmyślone imprezy klubowe."
   },
   "concerts": [
     {
@@ -37,6 +37,25 @@ window.ODESSA_DATA = {
       "url": "https://www.ebilet.pl/muzyka/rock/manchester",
       "organizer": "BAD PRODUCTION WIKTORIA SZARADOWSKA",
       "organizerWebsite": "https://odessaclub.pl/"
+    },
+    {
+      "id": 2,
+      "name": "Kiss&Groove meets Toy Tonics - Warsaw Jam",
+      "tour": "Kiss&Groove meets Toy Tonics - Warsaw Jam",
+      "date": "2026-10-16",
+      "time": "22:00",
+      "venue": "Odessa Club – Main Stage",
+      "genre": [
+        "Electronic"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "odessa-club",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/elektro-techno/kissgroove?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/odessa-club"
     }
   ]
 };

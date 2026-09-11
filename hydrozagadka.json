@@ -16,7 +16,7 @@
         "type": "indoor"
       }
     ],
-    "note": "Klub na podwórku 11 Listopada 22. Kalendarz: klubhydrozagadka.com + biletomat.pl/hydrozagadka + eBilet Places (klub-hydrozagadka). Grudzień: Mentor / Miguel And The Living Dead / Wolfpack (13.12)."
+    "note": "Klub na podwórku 11 Listopada 22. Kalendarz: klubhydrozagadka.com + biletomat + eBilet + Knock Out Productions (stan 2026-09-09). Club site alone misses promoter-sold shows (np. Monolord / Mars Red Sky)."
   },
   "concerts": [
     {
@@ -251,6 +251,25 @@
       "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
+      "id": 44,
+      "name": "Węże",
+      "tour": "Węże",
+      "date": "2026-09-23",
+      "time": "18:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/weze?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hydrozagadka"
+    },
+    {
       "id": 12,
       "name": "Tenside + Aurorawave + Sugar Spine",
       "tour": "Tenside + Aurorawave + Sugar Spine",
@@ -438,6 +457,25 @@
       "url": "https://www.ebilet.pl/muzyka/hard-heavy/king-woman",
       "organizer": "Klub Hydrozagadka",
       "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 45,
+      "name": "Otha",
+      "tour": "Otha",
+      "date": "2026-10-06",
+      "time": "18:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/otha?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hydrozagadka"
     },
     {
       "id": 21,
@@ -690,6 +728,27 @@
       "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
+      "id": 39,
+      "name": "Monolord + Mars Red Sky",
+      "tour": "Monolord + Mars Red Sky",
+      "date": "2026-11-07",
+      "time": "19:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Doom Metal",
+        "Stoner",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "knockout"
+      ],
+      "url": "https://knockoutmusicstore.pl/wydarzenia/monolord",
+      "organizer": "Knock Out Productions",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
       "id": 33,
       "name": "Wij, Fertile Hump I Warszawa",
       "tour": "Wij, Fertile Hump I Warszawa",
@@ -708,6 +767,47 @@
       ],
       "url": "https://biletomat.pl/wydarzenia/wij-fertile-hump-32984",
       "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 40,
+      "name": "The Browning + Within Destruction + Abbie Falls",
+      "tour": "The Browning + Within Destruction + Abbie Falls",
+      "date": "2026-11-14",
+      "time": "19:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Deathcore",
+        "Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "knockout"
+      ],
+      "url": "https://knockoutmusicstore.pl/wydarzenia/the-browning-2",
+      "organizer": "Knock Out Productions",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 41,
+      "name": "Dorian Concept",
+      "tour": "Dorian Concept",
+      "date": "2026-11-18",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Electronic",
+        "Live"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "hint"
+      ],
+      "url": "https://goingapp.pl/wydarzenie/dorian-concept-warszawa/warszawa-listopad-2026",
+      "organizer": "Hydrozagadka",
       "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
@@ -754,10 +854,10 @@
     },
     {
       "id": 36,
-      "name": "Zebrahead + Teenage Bottlerocket",
-      "tour": "Zebrahead + Teenage Bottlerocket",
+      "name": "Zebrahead + Punk Rock Factory",
+      "tour": "Zebrahead + Punk Rock Factory",
       "date": "2026-11-28",
-      "time": "20:00",
+      "time": "19:00",
       "venue": "Hydrozagadka – Main Stage",
       "genre": [
         "Rock",
@@ -769,8 +869,49 @@
         "rock",
         "alternative"
       ],
-      "url": "https://www.klubhydrozagadka.com/events/zebrahead-teenage-bottlerocket/",
-      "organizer": "Klub Hydrozagadka",
+      "url": "https://knockoutmusicstore.pl/wydarzenia/zebrahead-4",
+      "organizer": "Knock Out Productions",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 42,
+      "name": "Sace6",
+      "tour": "Sace6",
+      "date": "2026-12-02",
+      "time": "19:30",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "knockout"
+      ],
+      "url": "https://knockoutmusicstore.pl/wydarzenia/sace6",
+      "organizer": "Knock Out Productions",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 43,
+      "name": "Master Boot Record + Fulci + Arottenbit",
+      "tour": "Master Boot Record + Fulci + Arottenbit",
+      "date": "2026-12-03",
+      "time": "19:30",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Synth Metal",
+        "Death Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "knockout"
+      ],
+      "url": "https://knockoutmusicstore.pl/wydarzenia/master-boot-record",
+      "organizer": "Knock Out Productions",
       "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {

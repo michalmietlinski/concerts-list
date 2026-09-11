@@ -16,9 +16,29 @@ window.PROXIMA_DATA = {
         "type": "indoor"
       }
     ],
-    "note": "Kalendarz wspólny Palladium/Hybrydy/Proxima: hybrydy.pl/category/events/ (tylko venue Proxima). Karty wydarzeń bez biletów też włączone."
+    "note": "Kalendarz wspólny Palladium/Hybrydy/Proxima: hybrydy.pl/category/events/ (tylko venue Proxima). Karty wydarzeń bez biletów też włączone. eBilet Places refresh 2026-09-11."
   },
   "concerts": [
+    {
+      "id": 28,
+      "name": "Feng",
+      "tour": "Feng",
+      "date": "2026-10-01",
+      "time": "20:00",
+      "venue": "Klub Proxima",
+      "genre": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-proxima",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/feng?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-proxima"
+    },
     {
       "id": 1,
       "name": "KAMIJO – sanctuary of Europe – ZMIANA LOKALIZACJI",
@@ -314,6 +334,26 @@ window.PROXIMA_DATA = {
       "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
+      "id": 29,
+      "name": "Azealia Banks",
+      "tour": "Azealia Banks",
+      "date": "2026-11-29",
+      "time": "20:00",
+      "venue": "Klub Proxima",
+      "genre": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-proxima",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/azealia-banks?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-proxima"
+    },
+    {
       "id": 16,
       "name": "STRANGELOVE – THE DEPECHE MODE EXPERIENCE",
       "tour": "STRANGELOVE – THE DEPECHE MODE EXPERIENCE",
@@ -334,6 +374,26 @@ window.PROXIMA_DATA = {
       "url": "https://klubproxima.pl/2026/06/strangelove-the-depeche-mode-experience/",
       "organizer": "Fundacja Universitatis Varsoviensis",
       "organizerWebsite": "https://hybrydy.pl/category/events/"
+    },
+    {
+      "id": 30,
+      "name": "The Ocean",
+      "tour": "The Ocean",
+      "date": "2026-12-09",
+      "time": "19:30",
+      "venue": "Klub Proxima",
+      "genre": [
+        "Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-proxima",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/the-ocean?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-proxima"
     },
     {
       "id": 17,
@@ -375,6 +435,26 @@ window.PROXIMA_DATA = {
       "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
+      "id": 33,
+      "name": "Bonus RPK - Głos Ulicy Tour 2026",
+      "tour": "Bonus RPK - Głos Ulicy Tour 2026",
+      "date": "2026-12-18",
+      "time": "18:00",
+      "venue": "Klub Proxima",
+      "genre": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-proxima",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/bonus-rpk-trasa?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-proxima"
+    },
+    {
       "id": 19,
       "name": "SHRED FEST",
       "tour": "SHRED FEST",
@@ -392,6 +472,26 @@ window.PROXIMA_DATA = {
       "url": "https://klubproxima.pl/2026/04/shred-fest/",
       "organizer": "Fundacja Universitatis Varsoviensis",
       "organizerWebsite": "https://hybrydy.pl/category/events/"
+    },
+    {
+      "id": 31,
+      "name": "Comeback Kid",
+      "tour": "Comeback Kid",
+      "date": "2027-01-26",
+      "time": "18:00",
+      "venue": "Klub Proxima",
+      "genre": [
+        "Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-proxima",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/comeback-kid?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-proxima"
     },
     {
       "id": 20,
@@ -452,6 +552,25 @@ window.PROXIMA_DATA = {
       "url": "https://klubproxima.pl/2026/05/spite-emmure/",
       "organizer": "Fundacja Universitatis Varsoviensis",
       "organizerWebsite": "https://hybrydy.pl/category/events/"
+    },
+    {
+      "id": 32,
+      "name": "Blind Channel",
+      "tour": "Blind Channel",
+      "date": "2027-02-11",
+      "time": "20:00",
+      "venue": "Klub Proxima",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-proxima",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/blind-channel?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-proxima"
     },
     {
       "id": 23,

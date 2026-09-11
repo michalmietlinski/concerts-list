@@ -21,7 +21,7 @@ window.PLAC_DEFILAD_DATA = {
         "type": "indoor"
       }
     ],
-    "note": "STUDIO teatrgaleria w PKiN (Plac Defilad 1). Kalendarz z eBilet Places (teatr-studio) + teatrstudio.pl/repertuar. Bar Studio (barstudio.pl) nie publikuje osobnego kalendarza koncertów. Usunięto zmyślone Lado w Mieście / potańcówki."
+    "note": "STUDIO teatrgaleria w PKiN (Plac Defilad 1). Kalendarz z eBilet Places refresh 2026-09-11.pl/repertuar. Bar Studio (barstudio.pl) nie publikuje osobnego kalendarza koncertów. Usunięto zmyślone Lado w Mieście / potańcówki."
   },
   "concerts": [
     {
@@ -423,6 +423,186 @@ window.PLAC_DEFILAD_DATA = {
       "url": "https://www.ebilet.pl/teatr/pozostale/alphago-lee",
       "organizer": "STUDIO TEATRGALERIA",
       "organizerWebsite": "https://teatrstudio.pl/pl/repertuar/"
+    },
+    {
+      "id": 21,
+      "name": "Mała Empiria",
+      "tour": "Mała Empiria",
+      "date": "2026-10-24",
+      "time": "17:00",
+      "venue": "Teatr Studio / Plac Defilad",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/mala-empiria?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-studio"
+    },
+    {
+      "id": 22,
+      "name": "Serce ze szkła. Musical zen",
+      "tour": "Serce ze szkła. Musical zen",
+      "date": "2026-10-30",
+      "time": "19:00",
+      "venue": "Teatr Studio / Plac Defilad",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/teatr/musicale/krolowa-sniegu-teatr-studio",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-studio"
+    },
+    {
+      "id": 23,
+      "name": "Sukcesja",
+      "tour": "Sukcesja",
+      "date": "2026-11-28",
+      "time": "19:00",
+      "venue": "Teatr Studio / Plac Defilad",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/sukcesja",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-studio"
+    },
+    {
+      "id": 24,
+      "name": "Requiem dla snu",
+      "tour": "Requiem dla snu",
+      "date": "2026-12-02",
+      "time": "19:00",
+      "venue": "Teatr Studio / Plac Defilad",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/requiem-dla-snu",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-studio"
+    },
+    {
+      "id": 25,
+      "name": "Wyspa Jadłonomia",
+      "tour": "Wyspa Jadłonomia",
+      "date": "2026-12-04",
+      "time": "12:00",
+      "venue": "Teatr Studio / Plac Defilad",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/rodzina/spektakle-dla-dzieci/wyspa-jadlonomia",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-studio"
+    },
+    {
+      "id": 26,
+      "name": "Stara kobieta wysiaduje",
+      "tour": "Stara kobieta wysiaduje",
+      "date": "2026-12-12",
+      "time": "17:00",
+      "venue": "Teatr Studio / Plac Defilad",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/teatr/pozostale/stara-kobieta-wysiaduje",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-studio"
+    },
+    {
+      "id": 27,
+      "name": "2049: Witaj, Abdo",
+      "tour": "2049: Witaj, Abdo",
+      "date": "2026-12-12",
+      "time": "19:00",
+      "venue": "Teatr Studio / Plac Defilad",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/witaj-abdo",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-studio"
+    },
+    {
+      "id": 28,
+      "name": "Anonimowi performerzy",
+      "tour": "Anonimowi performerzy",
+      "date": "2026-12-19",
+      "time": "16:00",
+      "venue": "Teatr Studio / Plac Defilad",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/teatr/pozostale/anonimowi-performerzy",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-studio"
+    },
+    {
+      "id": 29,
+      "name": "Stara kobieta wysiaduje",
+      "tour": "Stara kobieta wysiaduje",
+      "date": "2026-12-27",
+      "time": "17:00",
+      "venue": "Teatr Studio / Plac Defilad",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/teatr/pozostale/stara-kobieta-wysiaduje",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-studio"
     }
   ]
 };

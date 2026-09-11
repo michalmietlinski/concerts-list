@@ -16,7 +16,7 @@
         "type": "indoor"
       }
     ],
-    "note": "Koktajl bar / klub przy Nowogrodzkiej 11. Domena bardzobardzo.pl niedostępna. Kalendarz z eBilet Places API (bardzo-bardzo, id 22378). Usunięto zmyślone jam sessions i fałszywy URL /wydarzenia/."
+    "note": "Koktajl bar / klub przy Nowogrodzkiej 11. Domena bardzobardzo.pl niedostępna. Kalendarz z eBilet Places refresh 2026-09-09. Usunięto zmyślone jam sessions i fałszywy URL /wydarzenia/."
   },
   "concerts": [
     {
@@ -26,9 +26,14 @@
       "date": "2026-09-09",
       "time": "20:00",
       "venue": "BARdzo, bardzo – Sala Sceniczna",
-      "genre": ["Rock"],
+      "genre": [
+        "Rock"
+      ],
       "status": "on_sale",
-      "tags": ["rock", "bardzo-bardzo"],
+      "tags": [
+        "rock",
+        "bardzo-bardzo"
+      ],
       "url": "https://www.ebilet.pl/muzyka/rock/alex-spencer",
       "organizer": "Winiary Bookings",
       "organizerWebsite": "https://www.ebilet.pl/muzyka/rock/alex-spencer"
@@ -40,9 +45,15 @@
       "date": "2026-09-12",
       "time": "20:00",
       "venue": "BARdzo, bardzo – Sala Sceniczna",
-      "genre": ["Electronic", "Indie"],
+      "genre": [
+        "Electronic",
+        "Indie"
+      ],
       "status": "on_sale",
-      "tags": ["electronic", "bardzo-bardzo"],
+      "tags": [
+        "electronic",
+        "bardzo-bardzo"
+      ],
       "url": "https://www.ebilet.pl/muzyka/elektro-techno/bayonne",
       "organizer": "Winiary Bookings",
       "organizerWebsite": "https://www.ebilet.pl/muzyka/elektro-techno/bayonne"
@@ -54,9 +65,14 @@
       "date": "2026-11-27",
       "time": "19:00",
       "venue": "BARdzo, bardzo – Sala Sceniczna",
-      "genre": ["Electronic"],
+      "genre": [
+        "Electronic"
+      ],
       "status": "on_sale",
-      "tags": ["electronic", "bardzo-bardzo"],
+      "tags": [
+        "electronic",
+        "bardzo-bardzo"
+      ],
       "url": "https://www.ebilet.pl/muzyka/elektro-techno/janus-rasmussen",
       "organizer": "Winiary Bookings",
       "organizerWebsite": "https://www.ebilet.pl/muzyka/elektro-techno/janus-rasmussen"
@@ -68,9 +84,15 @@
       "date": "2026-11-28",
       "time": "20:00",
       "venue": "BARdzo, bardzo – Sala Sceniczna",
-      "genre": ["Pop", "Electronic"],
+      "genre": [
+        "Pop",
+        "Electronic"
+      ],
       "status": "on_sale",
-      "tags": ["pop", "bardzo-bardzo"],
+      "tags": [
+        "pop",
+        "bardzo-bardzo"
+      ],
       "url": "https://www.ebilet.pl/muzyka/pop/faux-real",
       "organizer": "Winiary Bookings",
       "organizerWebsite": "https://www.ebilet.pl/muzyka/pop/faux-real"
@@ -82,12 +104,37 @@
       "date": "2026-11-29",
       "time": "19:00",
       "venue": "BARdzo, bardzo – Sala Sceniczna",
-      "genre": ["Pop"],
+      "genre": [
+        "Pop"
+      ],
       "status": "on_sale",
-      "tags": ["pop", "polish", "bardzo-bardzo"],
+      "tags": [
+        "pop",
+        "polish",
+        "bardzo-bardzo"
+      ],
       "url": "https://www.ebilet.pl/muzyka/pop/milosz-skierski",
       "organizer": "Boski Development",
       "organizerWebsite": "https://www.ebilet.pl/muzyka/pop/milosz-skierski"
+    },
+    {
+      "id": 6,
+      "name": "Dent May",
+      "tour": "Dent May",
+      "date": "2027-04-23",
+      "time": "20:00",
+      "venue": "BARdzo, bardzo – Sala Sceniczna",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "bardzo-bardzo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/dent-may?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/bardzo-bardzo"
     }
   ]
 }

@@ -16,7 +16,7 @@
         "type": "indoor"
       }
     ],
-    "note": "Kalendarz z oficjalnego hybrydy.pl/category/events/ (venue Hybrydy). Uwzględniono wydarzenia z realną kartą/info — sprzedaż biletów nie jest wymagana."
+    "note": "Kalendarz z oficjalnego hybrydy.pl/category/events/ (venue Hybrydy). Uwzględniono wydarzenia z realną kartą/info — sprzedaż biletów nie jest wymagana. eBilet Places refresh 2026-09-09."
   },
   "concerts": [
     {
@@ -313,6 +313,26 @@
       "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
+      "id": 34,
+      "name": "Babybeard",
+      "tour": "Babybeard",
+      "date": "2026-10-22",
+      "time": "19:30",
+      "venue": "Klub Hybrydy",
+      "genre": [
+        "Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hybrydy",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/babybeard?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hybrydy"
+    },
+    {
       "id": 16,
       "name": "Alpha Wolf",
       "tour": "Alpha Wolf",
@@ -404,6 +424,25 @@
       "url": "https://hybrydy.pl/2026/05/kyle-alessandro/",
       "organizer": "Fundacja Universitatis Varsoviensis",
       "organizerWebsite": "https://hybrydy.pl/category/events/"
+    },
+    {
+      "id": 35,
+      "name": "Zimmer90",
+      "tour": "Zimmer90",
+      "date": "2026-11-05",
+      "time": "18:00",
+      "venue": "Klub Hybrydy",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hybrydy",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/zimmer90?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hybrydy"
     },
     {
       "id": 21,
@@ -581,6 +620,25 @@
       "url": "https://hybrydy.pl/2026/05/alex-henry-foster/",
       "organizer": "Fundacja Universitatis Varsoviensis",
       "organizerWebsite": "https://hybrydy.pl/category/events/"
+    },
+    {
+      "id": 36,
+      "name": "Spirit of Smokie",
+      "tour": "Spirit of Smokie",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "venue": "Klub Hybrydy",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hybrydy",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/spirit-of-smokie?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hybrydy"
     },
     {
       "id": 30,

@@ -16,7 +16,7 @@ window.PARK_SOWINSKIEGO_DATA = {
         "type": "outdoor"
       }
     ],
-    "note": "Amfiteatr Wolskiego Centrum Kultury (WCK) w Parku im. Józefa Sowińskiego. Kalendarz: wck-wola.pl + eBilet Places (amfiteatr-w-parku-sowinskiego, id 8130). Usunięto zmyślone wpisy i fałszywy slug eBilet /miejsce/amfiteatr-parku-sowinskiego."
+    "note": "Amfiteatr Wolskiego Centrum Kultury (WCK) w Parku im. Józefa Sowińskiego. Kalendarz: wck-wola.pl + eBilet Places refresh 2026-09-11. Usunięto zmyślone wpisy i fałszywy slug eBilet /miejsce/amfiteatr-parku-sowinskiego."
   },
   "concerts": [
     {
@@ -104,6 +104,25 @@ window.PARK_SOWINSKIEGO_DATA = {
       "url": "https://biletyna.pl/koncert/Kortez/Lato/Warszawa",
       "organizer": "biletyna.pl",
       "organizerWebsite": "https://biletyna.pl/koncert/Kortez/Lato/Warszawa"
+    },
+    {
+      "id": 6,
+      "name": "Happysad - 25 lat zespołu",
+      "tour": "Happysad - 25 lat zespołu",
+      "date": "2026-09-13",
+      "time": "20:00",
+      "venue": "Amfiteatr Parku Sowińskiego – Scena Główna",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "amfiteatr-w-parku-sowinskiego",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/happysad?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/amfiteatr-w-parku-sowinskiego"
     },
     {
       "id": 5,

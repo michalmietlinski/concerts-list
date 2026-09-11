@@ -16,9 +16,29 @@ window.STUDIO_LUTOSLAWSKIEGO_DATA = {
         "type": "indoor"
       }
     ],
-    "note": "Studio S1 Polskiego Radia. Kalendarz z eBilet Places API. Usunięto zmyślone wpisy; martwe URL studios2.polskieradio.pl/bilety i polskieradio.pl/dwojka."
+    "note": "Studio S1 Polskiego Radia. Kalendarz z eBilet Places refresh 2026-09-11. Usunięto zmyślone wpisy; martwe URL studios2.polskieradio.pl/bilety i polskieradio.pl/dwojka."
   },
   "concerts": [
+    {
+      "id": 10,
+      "name": "Bridgerton: Balet Kameralny",
+      "tour": "Bridgerton: Balet Kameralny",
+      "date": "2026-10-05",
+      "time": "20:00",
+      "venue": "Studio Koncertowe Polskiego Radia im. Witolda Lutosławskiego",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "studio-koncertowe-polskiego-radia-im-witolda-lutoslawskiego",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/klasyka/balet-taniec/bridgerton?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/studio-koncertowe-polskiego-radia-im-witolda-lutoslawskiego"
+    },
     {
       "id": 1,
       "name": "Chris Rea Tribute: The Last Open Road",
@@ -78,6 +98,26 @@ window.STUDIO_LUTOSLAWSKIEGO_DATA = {
       "url": "https://www.ebilet.pl/klasyka/muzyka-filmowa/wim-mertens",
       "organizer": "Your Events Art",
       "organizerWebsite": "https://www.ebilet.pl/klasyka/muzyka-filmowa/wim-mertens"
+    },
+    {
+      "id": 9,
+      "name": "Aleksander Dębicz - 12 Dreams for Piano",
+      "tour": "Aleksander Dębicz - 12 Dreams for Piano",
+      "date": "2026-11-05",
+      "time": "19:00",
+      "venue": "Studio Koncertowe Polskiego Radia im. Witolda Lutosławskiego",
+      "genre": [
+        "Jazz",
+        "Blues"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "studio-koncertowe-polskiego-radia-im-witolda-lutoslawskiego",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/jazz-blues/aleksander-debicz?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/studio-koncertowe-polskiego-radia-im-witolda-lutoslawskiego"
     },
     {
       "id": 4,
