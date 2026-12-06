@@ -525,6 +525,48 @@ window.PLAC_DEFILAD_DATA = {
       "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-studio"
     },
     {
+      "id": 41,
+      "name": "Jarmark Bożonarodzeniowy 2026 w Warszawie na Placu Defilad",
+      "tour": "Jarmark Bożonarodzeniowy 2026 w Warszawie na Placu Defilad",
+      "date": "2026-12-06",
+      "time": "10:00",
+      "venue": "Teatr Studio / Plac Defilad",
+      "genre": [
+        "Event"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "pik",
+        "aggregator-refresh",
+        "ongoing"
+      ],
+      "url": "https://pik.warszawa.pl/inne/jarmark-bozonarodzeniowy-w-warszawie/",
+      "organizer": "pik",
+      "organizerWebsite": "https://pik.warszawa.pl/inne/jarmark-bozonarodzeniowy-w-warszawie/",
+      "ongoing": true,
+      "endDate": "2027-01-06"
+    },
+    {
+      "id": 39,
+      "name": "Warszawski Festiwal Świąteczny – Koncerty na Placu Centralnym",
+      "tour": "Warszawski Festiwal Świąteczny – Koncerty na Placu Centralnym",
+      "date": "2026-12-06",
+      "time": "17:00",
+      "venue": "Teatr Studio / Plac Defilad",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "gotowarsaw",
+        "aggregator-refresh"
+      ],
+      "url": "https://go2warsaw.pl/events/warszawski-festiwal-swiateczny-koncerty-na-placu-centralnym/",
+      "organizer": "gotowarsaw",
+      "organizerWebsite": "https://go2warsaw.pl/events/warszawski-festiwal-swiateczny-koncerty-na-placu-centralnym/"
+    },
+    {
       "id": 30,
       "name": "U mnie wszystko w porządku",
       "tour": "U mnie wszystko w porządku",

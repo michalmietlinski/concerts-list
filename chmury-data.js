@@ -240,6 +240,26 @@ window.CHMURY_DATA = {
       "organizerWebsite": "https://www.klubhydrozagadka.com/chmury/"
     },
     {
+      "id": 16,
+      "name": "ECHOTEKA + ISAAC GOLDENBERG + DRATEWKA",
+      "tour": "ECHOTEKA + ISAAC GOLDENBERG + DRATEWKA",
+      "date": "2026-12-06",
+      "time": "18:00",
+      "venue": "Chmury",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "bywa",
+        "bywa-refresh"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/echoteka-isaac-goldenberg-dratewka/",
+      "organizer": "bywa.my",
+      "organizerWebsite": "https://bywa.my/koncerty/"
+    },
+    {
       "id": 13,
       "name": "Lauren Sanderson",
       "tour": "Lauren Sanderson",

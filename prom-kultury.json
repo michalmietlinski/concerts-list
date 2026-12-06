@@ -241,6 +241,26 @@
       "organizerWebsite": "https://promkultury.pl/"
     },
     {
+      "id": 13,
+      "name": "Katarzyna Żak „OSOBIŚCIE” — piosenki prosto z serca",
+      "tour": "Katarzyna Żak „OSOBIŚCIE” — piosenki prosto z serca",
+      "date": "2026-12-07",
+      "time": "19:00",
+      "venue": "Prom Kultury Saska Kępa – Sala Widowiskowa",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "bywa",
+        "bywa-refresh"
+      ],
+      "url": "https://promkultury.pl/wydarzenie/katarzyna-zak-osobiscie-piosenki-prosto-z-serca/",
+      "organizer": "bywa.my",
+      "organizerWebsite": "https://bywa.my/koncerty/"
+    },
+    {
       "id": 12,
       "name": "Twoja wina",
       "tour": "Twoja wina",

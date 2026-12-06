@@ -57,7 +57,8 @@ const VENUE_CODES = {
     'LOT Kino Letnie': '43',
     'Scena Relax': '44',
     'Klub Mechanik': '45',
-    'Mechanik': '45'
+    'Mechanik': '45',
+    'Inne (Warszawa)': '46'
 };
 
 // Reverse mapping: code to primary venue name (first alias wins)
@@ -94,6 +95,11 @@ function expandMultiDayConcerts(concerts) {
     for (const concert of concerts) {
         const startStr = concert.date;
         const endStr = concert.endDate;
+        // Ongoing exhibitions / visits: one card (still visible under singular filter)
+        if (concert.ongoing && endStr) {
+            expanded.push({ ...concert, multiDay: false });
+            continue;
+        }
         if (!endStr || endStr <= startStr) {
             expanded.push({ ...concert, multiDay: false });
             continue;
@@ -244,7 +250,8 @@ async function loadAllConcerts() {
                     // Add venue information to each concert
                     const concerts = data.concerts.map(concert => ({
                         ...concert,
-                        venueName: data.venue.name,
+                        // Per-concert venueName (bywa "Inne" places) wins over dataset venue
+                        venueName: concert.venueName || data.venue.name,
                         venueAddress: data.venue.address,
                         venueWebsite: data.venue.website
                     }));
@@ -1172,9 +1179,15 @@ function createConcertCard(concert, isToday = false) {
     const multiDayBadge = concert.multiDay
         ? `<span class="multi-day-badge" title="Ongoing ${formatMultiDayRange(concert)} · day ${concert.multiDayIndex}/${concert.multiDayTotal}">Multi-day · ${concert.multiDayIndex}/${concert.multiDayTotal}</span>`
         : '';
+    const freeBadge = concert.free
+        ? `<span class="free-badge" title="Free entry / wstęp wolny">Free</span>`
+        : '';
+    const untilBadge = concert.ongoing && concert.endDate
+        ? `<span class="until-badge" title="Ongoing until ${concert.endDate}">Until ${concert.endDate}</span>`
+        : '';
 
     return `
-        <div class="${cardClass}">
+        <div class="${cardClass}${concert.free ? ' free-entry' : ''}${concert.ongoing ? ' ongoing-entry' : ''}">
             <div class="concert-header">
                 <div class="concert-left">
                     <div class="concert-date clickable" onclick="filterByDate('${dateStr}')" title="Click to filter by this date">
@@ -1183,7 +1196,7 @@ function createConcertCard(concert, isToday = false) {
                         <span class="year">${year}</span>
                     </div>
                     <div class="concert-title">
-                        <h3>${concert.name}${multiDayBadge}</h3>
+                        <h3>${concert.name}${freeBadge}${untilBadge}${multiDayBadge}</h3>
                         ${tour}
                         ${supportActs}
                         <div class="concert-info-line">
@@ -1457,11 +1470,12 @@ function openPrintPlan() {
             const multi = concert.multiDay
                 ? `<span class="tag">Multi-day · ${concert.multiDayIndex}/${concert.multiDayTotal}</span>`
                 : '';
+            const free = concert.free ? `<span class="tag">Free</span>` : '';
             return `
                 <article class="event">
                     <div class="time">${escapeHtml(concert.time || 'TBA')}</div>
                     <div class="details">
-                        <h3>${escapeHtml(concert.name)} ${multi}</h3>
+                        <h3>${escapeHtml(concert.name)} ${free}${multi}</h3>
                         <p class="meta">${escapeHtml(venue)}</p>
                         ${concert.tour ? `<p class="tour">${escapeHtml(concert.tour)}</p>` : ''}
                         ${genres ? `<p class="genres">${escapeHtml(genres)}</p>` : ''}

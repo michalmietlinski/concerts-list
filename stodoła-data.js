@@ -1224,11 +1224,14 @@ window.STODOLA_DATA = {
       "status": "on_sale",
       "tags": [
         "stodola-site",
-        "venue-site"
+        "venue-site",
+        "free",
+        "bywa"
       ],
       "url": "https://www.stodola.pl/koncerty/liveurope-night-2026-137170.html",
       "organizer": "Klub Stodoła",
-      "organizerWebsite": "https://www.stodola.pl/koncerty"
+      "organizerWebsite": "https://www.stodola.pl/koncerty",
+      "free": true
     },
     {
       "id": 62,
@@ -2172,6 +2175,25 @@ window.STODOLA_DATA = {
       "url": "https://www.stodola.pl/koncerty/eartheater-137224.html",
       "organizer": "Klub Stodoła",
       "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 129,
+      "name": "Passenger – Wild Love Tour – Europe 2027",
+      "tour": "Passenger – Wild Love Tour – Europe 2027",
+      "date": "2027-04-14",
+      "time": "20:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Event"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "gotowarsaw",
+        "aggregator-refresh"
+      ],
+      "url": "https://go2warsaw.pl/events/passenger-wild-love-tour-europe-2027/",
+      "organizer": "gotowarsaw",
+      "organizerWebsite": "https://go2warsaw.pl/events/passenger-wild-love-tour-europe-2027/"
     },
     {
       "id": 116,

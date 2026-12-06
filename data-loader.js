@@ -219,6 +219,11 @@ async function loadConcertData() {
         console.log('Loaded Klub Mechanik data');
         datasets.push(window.MECHANIK_DATA);
     }
+
+    if (window.INNE_WARSZAWA_DATA) {
+        console.log('Loaded Inne Warszawa data');
+        datasets.push(window.INNE_WARSZAWA_DATA);
+    }
     
     // If we have embedded data, use it
     if (datasets.length > 0) {
@@ -270,7 +275,8 @@ async function loadConcertData() {
         'polin.json',
         'lot-kino-letnie.json',
         'scena-relax.json',
-        'mechanik.json'
+        'mechanik.json',
+        'inne-warszawa.json'
     ];
     
     for (const file of jsonFiles) {

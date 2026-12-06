@@ -542,6 +542,26 @@
       "organizerWebsite": "https://www.ticketmaster.pl/venue/klub-niebo-warszawa-bilety/nbo/105"
     },
     {
+      "id": 51,
+      "name": "Echo Rodu",
+      "tour": "Echo Rodu",
+      "date": "2026-12-06",
+      "time": "19:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "bywa",
+        "bywa-refresh"
+      ],
+      "url": "https://klubniebo.pl/echo-rodu/",
+      "organizer": "bywa.my",
+      "organizerWebsite": "https://bywa.my/koncerty/"
+    },
+    {
       "id": 30,
       "name": "FRANK LEEN - zdanie bez kropki - TOUR 2026",
       "tour": "FRANK LEEN - zdanie bez kropki - TOUR 2026",

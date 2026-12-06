@@ -663,8 +663,50 @@ main {
     white-space: nowrap;
 }
 
+.free-badge {
+    display: inline-flex;
+    align-items: center;
+    margin-left: 0.45rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    padding: 0.2rem 0.55rem;
+    border-radius: 6px;
+    color: #064e3b;
+    background: linear-gradient(135deg, #6ee7b7, #34d399);
+    box-shadow: var(--shadow-sm);
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
 .concert-card.multi-day {
     border-left: 4px solid #f59e0b;
+}
+
+.concert-card.free-entry {
+    border-left: 4px solid #34d399;
+}
+
+.until-badge {
+    display: inline-flex;
+    align-items: center;
+    margin-left: 0.45rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    padding: 0.2rem 0.55rem;
+    border-radius: 6px;
+    color: #1e3a5f;
+    background: linear-gradient(135deg, #93c5fd, #60a5fa);
+    box-shadow: var(--shadow-sm);
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
+.concert-card.ongoing-entry:not(.free-entry) {
+    border-left: 4px solid #60a5fa;
 }
 
 .clickable {

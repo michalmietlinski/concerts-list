@@ -220,6 +220,66 @@
       "organizerWebsite": "https://www.ebilet.pl/miejsce/voodoo-club"
     },
     {
+      "id": 29,
+      "name": "1 YEAR OF NEUROSTATIC + Junon Kyanon, Dead Due, Scarlet Light",
+      "tour": "1 YEAR OF NEUROSTATIC + Junon Kyanon, Dead Due, Scarlet Light",
+      "date": "2026-12-06",
+      "time": "18:30",
+      "venue": "VooDoo Club – Stage 1",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "bywa",
+        "bywa-refresh"
+      ],
+      "url": "https://www.voodooclub.pl/event/1-year-of-neurostatic-junon-kyanon-dead-due-scarlet-light/",
+      "organizer": "bywa.my",
+      "organizerWebsite": "https://bywa.my/koncerty/"
+    },
+    {
+      "id": 31,
+      "name": "LAViNA (SRB) Live in Warsaw",
+      "tour": "LAViNA (SRB) Live in Warsaw",
+      "date": "2026-12-07",
+      "time": "20:00",
+      "venue": "VooDoo Club – Stage 1",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "bywa",
+        "bywa-refresh"
+      ],
+      "url": "https://www.voodooclub.pl/event/lavina-srb-live-in-warsaw/",
+      "organizer": "bywa.my",
+      "organizerWebsite": "https://bywa.my/koncerty/"
+    },
+    {
+      "id": 34,
+      "name": "GAPA Rock 2026",
+      "tour": "GAPA Rock 2026",
+      "date": "2026-12-10",
+      "time": "19:00",
+      "venue": "VooDoo Club – Stage 1",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "bywa",
+        "bywa-refresh"
+      ],
+      "url": "https://www.voodooclub.pl/event/gapa-rock-2026/",
+      "organizer": "bywa.my",
+      "organizerWebsite": "https://bywa.my/koncerty/"
+    },
+    {
       "id": 27,
       "name": "K-POP PARTY",
       "tour": "K-POP PARTY",

@@ -118,6 +118,46 @@
       "organizerWebsite": "https://www.ebilet.pl/muzyka/pop/milosz-skierski"
     },
     {
+      "id": 7,
+      "name": "6.12 | LAST CHRISTMAS | Mikołajki w BARdzo bardzo!",
+      "tour": "6.12 | LAST CHRISTMAS | Mikołajki w BARdzo bardzo!",
+      "date": "2026-12-06",
+      "time": "20:00",
+      "venue": "BARdzo, bardzo – Sala Sceniczna",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "bywa",
+        "bywa-refresh"
+      ],
+      "url": "https://www.bardzobardzo.pl/event/6-12-last-christmas-mikolajki-w-bardzo-bardzo/",
+      "organizer": "bywa.my",
+      "organizerWebsite": "https://bywa.my/koncerty/"
+    },
+    {
+      "id": 9,
+      "name": "PATRYK ZAKROCKI | duety i tria",
+      "tour": "PATRYK ZAKROCKI | duety i tria",
+      "date": "2026-12-09",
+      "time": "20:00",
+      "venue": "BARdzo, bardzo – Sala Sceniczna",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "bywa",
+        "bywa-refresh"
+      ],
+      "url": "https://www.bardzobardzo.pl/event/patryk-zakrocki-duety-i-tria/",
+      "organizer": "bywa.my",
+      "organizerWebsite": "https://bywa.my/koncerty/"
+    },
+    {
       "id": 6,
       "name": "Dent May",
       "tour": "Dent May",

@@ -139,6 +139,26 @@ window.STUDIO_LUTOSLAWSKIEGO_DATA = {
       "organizerWebsite": "https://www.ebilet.pl/klasyka/koncert/koncert-wiedenski-w-krainie-czardasza"
     },
     {
+      "id": 16,
+      "name": "Kontekst Karałow",
+      "tour": "Kontekst Karałow",
+      "date": "2026-12-06",
+      "time": "19:00",
+      "venue": "Studio Koncertowe Polskiego Radia im. Witolda Lutosławskiego",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "bywa",
+        "bywa-refresh"
+      ],
+      "url": "https://festiwaltrzycztery.pl/program",
+      "organizer": "bywa.my",
+      "organizerWebsite": "https://bywa.my/koncerty/"
+    },
+    {
       "id": 5,
       "name": "Koncert Wiedeński z Gwiazdami 2027",
       "tour": "Koncert Wiedeński z Gwiazdami 2027",

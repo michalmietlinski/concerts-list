@@ -187,6 +187,30 @@ window.POLIN_DATA = {
       "url": "https://krajownik.pl/warszawa/wydarzenia/warszemuzik-koncert-finalowy-214146",
       "organizer": "oto fundacja / WarszeMuzik",
       "organizerWebsite": "https://warszemuzik.org/"
+    },
+    {
+      "id": 8,
+      "name": "\"Świat na głowie\" – miniwystawa dla rodzin z dziećmi",
+      "tour": "\"Świat na głowie\" – miniwystawa dla rodzin z dziećmi",
+      "date": "2026-12-06",
+      "time": "10:00",
+      "venue": "Muzeum Historii Żydów Polskich POLIN",
+      "genre": [
+        "Exhibition"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "bywa",
+        "bywa-refresh",
+        "ongoing",
+        "free"
+      ],
+      "url": "https://polin.pl/pl/wydarzenie/swiat-na-glowie-miniwystawa-dla-rodzin-z-dziecmi",
+      "organizer": "bywa.my",
+      "organizerWebsite": "https://bywa.my/",
+      "free": true,
+      "ongoing": true,
+      "endDate": "2026-12-31"
     }
   ]
 };
