@@ -21,7 +21,7 @@
         "type": "indoor"
       }
     ],
-    "note": "Klub muzyczny skupiony na muzyce metalowej, rockowej, punkowej, goth oraz alternatywnej elektronice eBilet Places refresh 2026-09-09."
+    "note": "Klub muzyczny skupiony na muzyce metalowej, rockowej, punkowej, goth oraz alternatywnej elektronice eBilet Places refresh 2026-12-06."
   },
   "concerts": [
     {
@@ -220,6 +220,26 @@
       "organizerWebsite": "https://www.ebilet.pl/miejsce/voodoo-club"
     },
     {
+      "id": 27,
+      "name": "K-POP PARTY",
+      "tour": "K-POP PARTY",
+      "date": "2026-12-18",
+      "time": "23:00",
+      "venue": "VooDoo Club – Stage 1",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "eventim",
+        "eventim-refresh"
+      ],
+      "url": "https://www.eventim.pl/artist/k-pop-party/",
+      "organizer": "Eventim",
+      "organizerWebsite": "https://www.eventim.pl/city/warszawa-243/koncerty-62/"
+    },
+    {
       "id": 23,
       "name": "Pure Reason Revolution - double show with Amarok",
       "tour": "Pure Reason Revolution - double show with Amarok",
@@ -235,6 +255,85 @@
         "ebilet"
       ],
       "url": "https://www.ebilet.pl/muzyka/rock/pure-reason-revolution?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/voodoo-club"
+    },
+    {
+      "id": 28,
+      "name": "K-POP PARTY",
+      "tour": "K-POP PARTY",
+      "date": "2027-01-08",
+      "time": "23:00",
+      "venue": "VooDoo Club – Stage 1",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "eventim",
+        "eventim-refresh"
+      ],
+      "url": "https://www.eventim.pl/artist/k-pop-party/",
+      "organizer": "Eventim",
+      "organizerWebsite": "https://www.eventim.pl/city/warszawa-243/koncerty-62/"
+    },
+    {
+      "id": 24,
+      "name": "Deys",
+      "tour": "Deys",
+      "date": "2027-01-30",
+      "time": "20:00",
+      "venue": "VooDoo Club – Stage 1",
+      "genre": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "voodoo-club",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/deys?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/voodoo-club"
+    },
+    {
+      "id": 25,
+      "name": "Svartsot + Trold + Morgarten",
+      "tour": "Svartsot + Trold + Morgarten",
+      "date": "2027-02-18",
+      "time": "19:30",
+      "venue": "VooDoo Club – Stage 1",
+      "genre": [
+        "Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "voodoo-club",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/svartsot?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/voodoo-club"
+    },
+    {
+      "id": 26,
+      "name": "Dead Butterflies",
+      "tour": "Dead Butterflies",
+      "date": "2027-03-09",
+      "time": "20:00",
+      "venue": "VooDoo Club – Stage 1",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "voodoo-club",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/dead-butterflies?city=Warszawa",
       "organizer": "eBilet",
       "organizerWebsite": "https://www.ebilet.pl/miejsce/voodoo-club"
     },

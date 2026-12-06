@@ -21,7 +21,7 @@ window.ROMA_DATA = {
         "type": "indoor"
       }
     ],
-    "note": "Repertuar z oficjalnej karty Wicked (teatrroma.pl) + kalendarz bilety.teatrroma.pl. Usunięto zmyślone koncerty (Queen musical / Cugowski / Morricone). Nova Scena: brak terminów w otwartym kalendarzu sprzedaży (stan 2026-08)."
+    "note": "Repertuar z oficjalnej karty Wicked (teatrroma.pl) + kalendarz bilety.teatrroma.pl. Usunięto zmyślone koncerty (Queen musical / Cugowski / Morricone). Nova Scena: brak terminów w otwartym kalendarzu sprzedaży (stan 2026-08). eBilet Places refresh 2026-12-06."
   },
   "concerts": [
     {
@@ -1031,6 +1031,358 @@ window.ROMA_DATA = {
       "url": "https://www.teatrroma.pl/spektakl/wicked/",
       "organizer": "Teatr Muzyczny Roma",
       "organizerWebsite": "https://www.teatrroma.pl/"
+    },
+    {
+      "id": 49,
+      "name": "Portret Doriana Graya - spektakl taneczny w choreografii Piotra Jeznacha",
+      "tour": "Portret Doriana Graya - spektakl taneczny w choreografii Piotra Jeznacha",
+      "date": "2026-12-09",
+      "time": "19:30",
+      "venue": "Teatr Muzyczny Roma – Duża Scena",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-muzyczny-roma",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/klasyka/balet-taniec/portret-doriana-graya?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-muzyczny-roma"
+    },
+    {
+      "id": 50,
+      "name": "Wicked",
+      "tour": "Wicked",
+      "date": "2026-12-10",
+      "time": "19:00",
+      "venue": "Teatr Muzyczny Roma – Duża Scena",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-muzyczny-roma",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/teatr/musicale/wicked?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-muzyczny-roma"
+    },
+    {
+      "id": 51,
+      "name": "Do serca tanga",
+      "tour": "Do serca tanga",
+      "date": "2026-12-16",
+      "time": "19:30",
+      "venue": "Teatr Muzyczny Roma – Duża Scena",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-muzyczny-roma",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/teatr/teatr-tanca/do-serca-tanga?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-muzyczny-roma"
+    },
+    {
+      "id": 52,
+      "name": "Osobowości ROMY: Damian Aleksander - Między ciszą a aplauzem",
+      "tour": "Osobowości ROMY: Damian Aleksander - Między ciszą a aplauzem",
+      "date": "2026-12-20",
+      "time": "17:00",
+      "venue": "Teatr Muzyczny Roma – Duża Scena",
+      "genre": [
+        "Song"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-muzyczny-roma",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/piosenka/damian-aleksander?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-muzyczny-roma"
+    },
+    {
+      "id": 53,
+      "name": "Baciary - Największe Przeboje",
+      "tour": "Baciary - Największe Przeboje",
+      "date": "2026-12-22",
+      "time": "19:00",
+      "venue": "Teatr Muzyczny Roma – Duża Scena",
+      "genre": [
+        "Ethno",
+        "Folk"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-muzyczny-roma",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/ethno/baciary-koncert?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-muzyczny-roma"
+    },
+    {
+      "id": 54,
+      "name": "Tre Voci Świątecznie",
+      "tour": "Tre Voci Świątecznie",
+      "date": "2026-12-28",
+      "time": "18:00",
+      "venue": "Teatr Muzyczny Roma – Duża Scena",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-muzyczny-roma",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/klasyka/opera-operetka/tre-voci?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-muzyczny-roma"
+    },
+    {
+      "id": 55,
+      "name": "Janusz Kruciński i Małgorzata Czajka - Szukamy Stajenki - koncert świąteczny",
+      "tour": "Janusz Kruciński i Małgorzata Czajka - Szukamy Stajenki - koncert świąteczny",
+      "date": "2026-12-28",
+      "time": "19:30",
+      "venue": "Teatr Muzyczny Roma – Duża Scena",
+      "genre": [
+        "Song"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-muzyczny-roma",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/piosenka/szukamy-stajenki?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-muzyczny-roma"
+    },
+    {
+      "id": 56,
+      "name": "Anna Sroka-Hryń, Michał Juraszek, Kuba Szyperski – O niebo lepiej",
+      "tour": "Anna Sroka-Hryń, Michał Juraszek, Kuba Szyperski – O niebo lepiej",
+      "date": "2027-01-02",
+      "time": "18:00",
+      "venue": "Teatr Muzyczny Roma – Duża Scena",
+      "genre": [
+        "Song"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-muzyczny-roma",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/piosenka/anna-sroka-hryn",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-muzyczny-roma"
+    },
+    {
+      "id": 57,
+      "name": "Warszawska Orkiestra Sentymentalna i Gabriela Mościcka - Koncert noworoczny",
+      "tour": "Warszawska Orkiestra Sentymentalna i Gabriela Mościcka - Koncert noworoczny",
+      "date": "2027-01-04",
+      "time": "19:00",
+      "venue": "Teatr Muzyczny Roma – Duża Scena",
+      "genre": [
+        "Song"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-muzyczny-roma",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/piosenka/warszawska-orkiestra-sentymentalna",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-muzyczny-roma"
+    },
+    {
+      "id": 58,
+      "name": "Męskie Brzmienia",
+      "tour": "Męskie Brzmienia",
+      "date": "2027-01-05",
+      "time": "19:00",
+      "venue": "Teatr Muzyczny Roma – Duża Scena",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-muzyczny-roma",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/meskie-brzmienia",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-muzyczny-roma"
+    },
+    {
+      "id": 64,
+      "name": "Natalia Kukulska - Czy ona jest taka jak ja? - trasa jubileuszowa",
+      "tour": "Natalia Kukulska - Czy ona jest taka jak ja? - trasa jubileuszowa",
+      "date": "2027-01-12",
+      "time": "19:30",
+      "venue": "Teatr Muzyczny Roma – Duża Scena",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "eventim",
+        "eventim-refresh"
+      ],
+      "url": "https://www.eventim.pl/artist/natalia-kukulska/",
+      "organizer": "Eventim",
+      "organizerWebsite": "https://www.eventim.pl/city/warszawa-243/koncerty-62/"
+    },
+    {
+      "id": 59,
+      "name": "Ania z Zielonego Wzgórza - Teatr Muzyczny ROMA",
+      "tour": "Ania z Zielonego Wzgórza - Teatr Muzyczny ROMA",
+      "date": "2027-01-23",
+      "time": "11:00",
+      "venue": "Teatr Muzyczny Roma – Duża Scena",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-muzyczny-roma",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/rodzina/spektakle-dla-dzieci/ania-z-zielonego-wzgorza-spektakl",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-muzyczny-roma"
+    },
+    {
+      "id": 60,
+      "name": "Koncert Mikołajkowy",
+      "tour": "Koncert Mikołajkowy",
+      "date": "2027-01-25",
+      "time": "17:00",
+      "venue": "Teatr Muzyczny Roma – Duża Scena",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-muzyczny-roma",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/rodzina/spektakle-dla-dzieci/koncert-mikolajkowy",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-muzyczny-roma"
+    },
+    {
+      "id": 61,
+      "name": "Alicja Majewska & Włodzimierz Korcz & Warsaw String Quartet „O szczęściu i o nadziei”",
+      "tour": "Alicja Majewska & Włodzimierz Korcz & Warsaw String Quartet „O szczęściu i o nadziei”",
+      "date": "2027-01-26",
+      "time": "19:00",
+      "venue": "Teatr Muzyczny Roma – Duża Scena",
+      "genre": [
+        "Song"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-muzyczny-roma",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/piosenka/alicja-majewska-wlodzimierz-korcz",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-muzyczny-roma"
+    },
+    {
+      "id": 62,
+      "name": "Grechuta Herbuta 2.0",
+      "tour": "Grechuta Herbuta 2.0",
+      "date": "2027-05-17",
+      "time": "20:00",
+      "venue": "Teatr Muzyczny Roma – Duża Scena",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-muzyczny-roma",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/igor-herbut",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-muzyczny-roma"
+    },
+    {
+      "id": 63,
+      "name": "Artur Rojek Mirafiori Tour 2027",
+      "tour": "Artur Rojek Mirafiori Tour 2027",
+      "date": "2027-05-24",
+      "time": "17:30",
+      "venue": "Teatr Muzyczny Roma – Duża Scena",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-muzyczny-roma",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/artur-rojek-mirafiori",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-muzyczny-roma"
+    },
+    {
+      "id": 65,
+      "name": "Marcin Kydryński prezentuje SIESTA w drodze: Tribute to Cesaria Evora",
+      "tour": "Marcin Kydryński prezentuje SIESTA w drodze: Tribute to Cesaria Evora",
+      "date": "2027-05-31",
+      "time": "20:00",
+      "venue": "Teatr Muzyczny Roma – Duża Scena",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "eventim",
+        "eventim-refresh"
+      ],
+      "url": "https://www.eventim.pl/artist/siesta-w-drodze/",
+      "organizer": "Eventim",
+      "organizerWebsite": "https://www.eventim.pl/city/warszawa-243/koncerty-62/"
+    },
+    {
+      "id": 66,
+      "name": "Marcin Kydryński prezentuje SIESTA w drodze: One More Night with Yasmin Levy",
+      "tour": "Marcin Kydryński prezentuje SIESTA w drodze: One More Night with Yasmin Levy",
+      "date": "2027-11-15",
+      "time": "20:00",
+      "venue": "Teatr Muzyczny Roma – Duża Scena",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "eventim",
+        "eventim-refresh"
+      ],
+      "url": "https://www.eventim.pl/artist/siesta-w-drodze/",
+      "organizer": "Eventim",
+      "organizerWebsite": "https://www.eventim.pl/city/warszawa-243/koncerty-62/"
     }
   ]
 };

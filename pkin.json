@@ -26,58 +26,9 @@
         "type": "outdoor"
       }
     ],
-    "note": "Kalendarz z pkin.pl + eBilet Places API (id 5750) + Gastro Miasto. Usunięto zmyślone targi/festiwale pod /wydarzenia/*-2026."
+    "note": "Kalendarz z pkin.pl + eBilet Places refresh 2026-12-06. Usunięto zmyślone targi/festiwale pod /wydarzenia/*-2026."
   },
   "concerts": [
-    {
-      "id": 1,
-      "name": "Gastro Miasto Warszawa",
-      "tour": "31.07–2.08.2026 · Plac Centralny przy PKiN · wstęp wolny",
-      "date": "2026-08-01",
-      "time": "12:00",
-      "venue": "Plac Centralny / Plac Defilad (plener przy PKiN)",
-      "genre": [
-        "Food Festival",
-        "Outdoor",
-        "Music"
-      ],
-      "status": "on_sale",
-      "tags": [
-        "gastro-miasto",
-        "food",
-        "outdoor",
-        "free",
-        "pkin"
-      ],
-      "url": "https://gastromiasto.pl/warszawa/",
-      "organizer": "Gastro Miasto",
-      "organizerWebsite": "https://pkin.pl/aktualnosci-i-wydarzenia/gastro-miasto-przy-palacu-kultury-i-nauki/",
-      "endDate": "2026-08-02"
-    },
-    {
-      "id": 2,
-      "name": "Mercedes-Benz Studio na Placu Defilad",
-      "tour": "9.07–5.09.2026 · koncerty, warsztaty, kino",
-      "date": "2026-08-01",
-      "time": "12:00",
-      "venue": "Plac Centralny / Plac Defilad (plener przy PKiN)",
-      "genre": [
-        "Pop-up",
-        "Family",
-        "Outdoor"
-      ],
-      "status": "on_sale",
-      "tags": [
-        "mercedes",
-        "plac-defilad",
-        "summer",
-        "pkin"
-      ],
-      "url": "https://pkin.pl/aktualnosci-i-wydarzenia/mercedes-benz-studio-na-placu-defilad/",
-      "organizer": "Mercedes-Benz / PKiN",
-      "organizerWebsite": "https://pkin.pl/",
-      "endDate": "2026-09-05"
-    },
     {
       "id": 3,
       "name": "Wystawa Pamiątek PKiN",
@@ -144,6 +95,55 @@
       "url": "https://www.ebilet.pl/rodzina/pozostale/palac-kultury-i-nauki-wycieczki-z-przewodnikiem",
       "organizer": "Pałac Kultury i Nauki",
       "organizerWebsite": "https://pkin.pl/zwiedzanie/"
+    },
+    {
+      "id": 1,
+      "name": "Gastro Miasto Warszawa",
+      "tour": "31.07–2.08.2026 · Plac Centralny przy PKiN · wstęp wolny",
+      "date": "2026-08-01",
+      "time": "12:00",
+      "venue": "Plac Centralny / Plac Defilad (plener przy PKiN)",
+      "genre": [
+        "Food Festival",
+        "Outdoor",
+        "Music"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "gastro-miasto",
+        "food",
+        "outdoor",
+        "free",
+        "pkin"
+      ],
+      "url": "https://gastromiasto.pl/warszawa/",
+      "organizer": "Gastro Miasto",
+      "organizerWebsite": "https://pkin.pl/aktualnosci-i-wydarzenia/gastro-miasto-przy-palacu-kultury-i-nauki/",
+      "endDate": "2026-08-02"
+    },
+    {
+      "id": 2,
+      "name": "Mercedes-Benz Studio na Placu Defilad",
+      "tour": "9.07–5.09.2026 · koncerty, warsztaty, kino",
+      "date": "2026-08-01",
+      "time": "12:00",
+      "venue": "Plac Centralny / Plac Defilad (plener przy PKiN)",
+      "genre": [
+        "Pop-up",
+        "Family",
+        "Outdoor"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "mercedes",
+        "plac-defilad",
+        "summer",
+        "pkin"
+      ],
+      "url": "https://pkin.pl/aktualnosci-i-wydarzenia/mercedes-benz-studio-na-placu-defilad/",
+      "organizer": "Mercedes-Benz / PKiN",
+      "organizerWebsite": "https://pkin.pl/",
+      "endDate": "2026-09-05"
     },
     {
       "id": 6,
@@ -305,6 +305,221 @@
       "url": "https://gastromiasto.pl/warszawa/",
       "organizer": "Gastro Miasto",
       "organizerWebsite": "https://pkin.pl/aktualnosci-i-wydarzenia/gastro-miasto-przy-palacu-kultury-i-nauki/"
+    },
+    {
+      "id": 13,
+      "name": "Koncert przy świecach: Świąteczne Klasyki",
+      "tour": "Koncert przy świecach: Świąteczne Klasyki",
+      "date": "2026-12-19",
+      "time": "16:00",
+      "venue": "PKiN – sale widowiskowe / hol",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "palac-kultury-i-nauki",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/klasyka/koncert/swiateczne-klasyki-przy-swiecach?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/palac-kultury-i-nauki"
+    },
+    {
+      "id": 14,
+      "name": "Koncert przy świecach: Tribute to Kevin sam w domu",
+      "tour": "Koncert przy świecach: Tribute to Kevin sam w domu",
+      "date": "2026-12-19",
+      "time": "20:00",
+      "venue": "PKiN – sale widowiskowe / hol",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "palac-kultury-i-nauki",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/klasyka/muzyka-filmowa/kevin-sam-w-domu?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/palac-kultury-i-nauki"
+    },
+    {
+      "id": 15,
+      "name": "Tango Passion – Viva Latino América przy świecach",
+      "tour": "Tango Passion – Viva Latino América przy świecach",
+      "date": "2027-01-30",
+      "time": "16:00",
+      "venue": "PKiN – sale widowiskowe / hol",
+      "genre": [
+        "Live"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "palac-kultury-i-nauki",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pozostale/tango-passion?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/palac-kultury-i-nauki"
+    },
+    {
+      "id": 16,
+      "name": "Hans Zimmer – Muzyka Filmowa Klasycznie przy Świecach",
+      "tour": "Hans Zimmer – Muzyka Filmowa Klasycznie przy Świecach",
+      "date": "2027-01-30",
+      "time": "18:00",
+      "venue": "PKiN – sale widowiskowe / hol",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "palac-kultury-i-nauki",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/klasyka/muzyka-filmowa/muzyka-filmowa-klasycznie-przy-swiecach?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/palac-kultury-i-nauki"
+    },
+    {
+      "id": 17,
+      "name": "ABBA – Mamma Mia! Klasycznie przy świecach",
+      "tour": "ABBA – Mamma Mia! Klasycznie przy świecach",
+      "date": "2027-01-30",
+      "time": "20:00",
+      "venue": "PKiN – sale widowiskowe / hol",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "palac-kultury-i-nauki",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/abba-przy-swiecach?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/palac-kultury-i-nauki"
+    },
+    {
+      "id": 18,
+      "name": "Cztery Pory Roku - Antonio Vivaldi",
+      "tour": "Cztery Pory Roku - Antonio Vivaldi",
+      "date": "2027-02-13",
+      "time": "16:00",
+      "venue": "PKiN – sale widowiskowe / hol",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "palac-kultury-i-nauki",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/klasyka/koncert/vivaldi?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/palac-kultury-i-nauki"
+    },
+    {
+      "id": 19,
+      "name": "Muzyczny życiorys Franka Sinatry przy świecach",
+      "tour": "Muzyczny życiorys Franka Sinatry przy świecach",
+      "date": "2027-02-13",
+      "time": "18:00",
+      "venue": "PKiN – sale widowiskowe / hol",
+      "genre": [
+        "Song"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "palac-kultury-i-nauki",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/piosenka/muzyczny-zyciorys-franka-sinatry?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/palac-kultury-i-nauki"
+    },
+    {
+      "id": 20,
+      "name": "Michael Jackson - Klasycznie przy świecach",
+      "tour": "Michael Jackson - Klasycznie przy świecach",
+      "date": "2027-02-13",
+      "time": "19:00",
+      "venue": "PKiN – sale widowiskowe / hol",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "palac-kultury-i-nauki",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/michael-jackson-klasycznie?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/palac-kultury-i-nauki"
+    },
+    {
+      "id": 21,
+      "name": "Freddie Mercury Rock-Operowo przy świecach",
+      "tour": "Freddie Mercury Rock-Operowo przy świecach",
+      "date": "2027-02-13",
+      "time": "20:00",
+      "venue": "PKiN – sale widowiskowe / hol",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "palac-kultury-i-nauki",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/freddie-mercury-rock-operowo?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/palac-kultury-i-nauki"
+    },
+    {
+      "id": 22,
+      "name": "Koncert przy świecach: Hans Zimmer i inni - Muzyka Filmowa",
+      "tour": "Koncert przy świecach: Hans Zimmer i inni - Muzyka Filmowa",
+      "date": "2027-02-14",
+      "time": "18:00",
+      "venue": "PKiN – sale widowiskowe / hol",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "palac-kultury-i-nauki",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/klasyka/muzyka-filmowa/koncert-przy-swiecach-muzyka-filmowa?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/palac-kultury-i-nauki"
+    },
+    {
+      "id": 23,
+      "name": "Koncert Walentynkowy przy świecach",
+      "tour": "Koncert Walentynkowy przy świecach",
+      "date": "2027-02-14",
+      "time": "20:00",
+      "venue": "PKiN – sale widowiskowe / hol",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "palac-kultury-i-nauki",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/klasyka/koncert/walentynkowy-koncert-przy-swiecach?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/palac-kultury-i-nauki"
     }
   ]
 }

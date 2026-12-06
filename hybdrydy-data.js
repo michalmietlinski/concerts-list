@@ -16,7 +16,7 @@ window.HYBRYDY_DATA = {
         "type": "indoor"
       }
     ],
-    "note": "Kalendarz z oficjalnego hybrydy.pl/category/events/ (venue Hybrydy). Uwzględniono wydarzenia z realną kartą/info — sprzedaż biletów nie jest wymagana. eBilet Places refresh 2026-09-09."
+    "note": "Kalendarz z oficjalnego hybrydy.pl/category/events/ (venue Hybrydy). Uwzględniono wydarzenia z realną kartą/info — sprzedaż biletów nie jest wymagana. eBilet Places refresh 2026-12-06."
   },
   "concerts": [
     {
@@ -622,6 +622,26 @@ window.HYBRYDY_DATA = {
       "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
+      "id": 37,
+      "name": "String Connection Tribute to Janusz Skowron",
+      "tour": "String Connection Tribute to Janusz Skowron",
+      "date": "2026-12-14",
+      "time": "19:00",
+      "venue": "Klub Hybrydy",
+      "genre": [
+        "Jazz",
+        "Blues"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hybrydy",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/jazz-blues/string-connection?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hybrydy"
+    },
+    {
       "id": 36,
       "name": "Spirit of Smokie",
       "tour": "Spirit of Smokie",
@@ -637,6 +657,83 @@ window.HYBRYDY_DATA = {
         "ebilet"
       ],
       "url": "https://www.ebilet.pl/muzyka/rock/spirit-of-smokie?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hybrydy"
+    },
+    {
+      "id": 38,
+      "name": "Marek Kościkiewicz 4.0",
+      "tour": "Marek Kościkiewicz 4.0",
+      "date": "2027-01-30",
+      "time": "20:00",
+      "venue": "Klub Hybrydy",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hybrydy",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/marek-koscikiewicz?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hybrydy"
+    },
+    {
+      "id": 39,
+      "name": "Rikas",
+      "tour": "Rikas",
+      "date": "2027-02-23",
+      "time": "18:00",
+      "venue": "Klub Hybrydy",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hybrydy",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/rikas?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hybrydy"
+    },
+    {
+      "id": 40,
+      "name": "Dominika Płonka",
+      "tour": "Dominika Płonka",
+      "date": "2027-02-25",
+      "time": "18:00",
+      "venue": "Klub Hybrydy",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hybrydy",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/dominika-plonka?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hybrydy"
+    },
+    {
+      "id": 41,
+      "name": "WiztheMC",
+      "tour": "WiztheMC",
+      "date": "2027-03-04",
+      "time": "20:00",
+      "venue": "Klub Hybrydy",
+      "genre": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hybrydy",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/wizthemc?city=Warszawa",
       "organizer": "eBilet",
       "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hybrydy"
     },
@@ -681,6 +778,83 @@ window.HYBRYDY_DATA = {
       "url": "https://hybrydy.pl/2026/07/twocolors-2/",
       "organizer": "Fundacja Universitatis Varsoviensis",
       "organizerWebsite": "https://hybrydy.pl/category/events/"
+    },
+    {
+      "id": 42,
+      "name": "Brujeria",
+      "tour": "Brujeria",
+      "date": "2027-03-12",
+      "time": "20:00",
+      "venue": "Klub Hybrydy",
+      "genre": [
+        "Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hybrydy",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/brujeria?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hybrydy"
+    },
+    {
+      "id": 43,
+      "name": "Chanpan",
+      "tour": "Chanpan",
+      "date": "2027-03-13",
+      "time": "20:00",
+      "venue": "Klub Hybrydy",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hybrydy",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/chanpan?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hybrydy"
+    },
+    {
+      "id": 44,
+      "name": "Charlotte Sands",
+      "tour": "Charlotte Sands",
+      "date": "2027-04-07",
+      "time": "20:00",
+      "venue": "Klub Hybrydy",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hybrydy",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/charlotte-sands?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hybrydy"
+    },
+    {
+      "id": 45,
+      "name": "Skinshape",
+      "tour": "Skinshape",
+      "date": "2027-04-10",
+      "time": "20:00",
+      "venue": "Klub Hybrydy",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hybrydy",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/skinshape?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hybrydy"
     },
     {
       "id": 32,

@@ -16,7 +16,7 @@
         "type": "indoor"
       }
     ],
-    "note": "Kalendarz wspólny Palladium/Hybrydy/Proxima: hybrydy.pl/category/events/ (tylko venue Proxima). Karty wydarzeń bez biletów też włączone. eBilet Places refresh 2026-09-11."
+    "note": "Kalendarz wspólny Palladium/Hybrydy/Proxima: hybrydy.pl/category/events/ (tylko venue Proxima). Karty wydarzeń bez biletów też włączone. eBilet Places refresh 2026-12-06."
   },
   "concerts": [
     {
@@ -455,6 +455,26 @@
       "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-proxima"
     },
     {
+      "id": 34,
+      "name": "Terrestrial Hospice - Omnicide: Five Nights of Ruin",
+      "tour": "Terrestrial Hospice - Omnicide: Five Nights of Ruin",
+      "date": "2027-01-16",
+      "time": "19:30",
+      "venue": "Klub Proxima",
+      "genre": [
+        "Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-proxima",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/terrestrial-hospice?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-proxima"
+    },
+    {
       "id": 19,
       "name": "SHRED FEST",
       "tour": "SHRED FEST",
@@ -554,6 +574,25 @@
       "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
+      "id": 35,
+      "name": "The Mary Wallopers",
+      "tour": "The Mary Wallopers",
+      "date": "2027-02-07",
+      "time": "18:00",
+      "venue": "Klub Proxima",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-proxima",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/the-mary-wallopers?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-proxima"
+    },
+    {
       "id": 32,
       "name": "Blind Channel",
       "tour": "Blind Channel",
@@ -569,6 +608,26 @@
         "ebilet"
       ],
       "url": "https://www.ebilet.pl/muzyka/rock/blind-channel?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-proxima"
+    },
+    {
+      "id": 36,
+      "name": "Signs of the Swarm",
+      "tour": "Signs of the Swarm",
+      "date": "2027-02-15",
+      "time": "20:00",
+      "venue": "Klub Proxima",
+      "genre": [
+        "Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-proxima",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/signs-of-the-swarm?city=Warszawa",
       "organizer": "eBilet",
       "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-proxima"
     },
@@ -590,6 +649,26 @@
       "url": "https://klubproxima.pl/2026/06/dead-poet-society-2/",
       "organizer": "Fundacja Universitatis Varsoviensis",
       "organizerWebsite": "https://hybrydy.pl/category/events/"
+    },
+    {
+      "id": 44,
+      "name": "Giant Rooks",
+      "tour": "Giant Rooks",
+      "date": "2027-02-20",
+      "time": "19:00",
+      "venue": "Klub Proxima",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "eventim",
+        "eventim-refresh"
+      ],
+      "url": "https://www.eventim.pl/event/giant-rooks-klub-proxima-22146984/",
+      "organizer": "Eventim",
+      "organizerWebsite": "https://www.eventim.pl/city/warszawa-243/venue/klub-proxima-17063/"
     },
     {
       "id": 24,
@@ -651,6 +730,26 @@
       "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
+      "id": 37,
+      "name": "D'espairsRay",
+      "tour": "D'espairsRay",
+      "date": "2027-03-10",
+      "time": "20:00",
+      "venue": "Klub Proxima",
+      "genre": [
+        "Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-proxima",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/despairsray?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-proxima"
+    },
+    {
       "id": 27,
       "name": "Helicon Metal Festival VII",
       "tour": "Helicon Metal Festival VII",
@@ -668,6 +767,84 @@
       "url": "https://klubproxima.pl/2026/04/helicon-metal-festival-vii/",
       "organizer": "Fundacja Universitatis Varsoviensis",
       "organizerWebsite": "https://hybrydy.pl/category/events/"
+    },
+    {
+      "id": 38,
+      "name": "Soen",
+      "tour": "Soen",
+      "date": "2027-03-29",
+      "time": "19:30",
+      "venue": "Klub Proxima",
+      "genre": [
+        "Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-proxima",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/soen?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-proxima"
+    },
+    {
+      "id": 39,
+      "name": "16 Horsepower",
+      "tour": "16 Horsepower",
+      "date": "2027-04-16",
+      "time": "20:00",
+      "venue": "Klub Proxima",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-proxima",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/16-horsepower?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-proxima"
+    },
+    {
+      "id": 40,
+      "name": "Ninajirachi",
+      "tour": "Ninajirachi",
+      "date": "2027-04-20",
+      "time": "20:00",
+      "venue": "Klub Proxima",
+      "genre": [
+        "Electronic"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-proxima",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/elektro-techno/ninajirachi?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-proxima"
+    },
+    {
+      "id": 41,
+      "name": "Nevermore + Rivers Of Nihil + Urne",
+      "tour": "Nevermore + Rivers Of Nihil + Urne",
+      "date": "2027-05-04",
+      "time": "19:30",
+      "venue": "Klub Proxima",
+      "genre": [
+        "Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-proxima",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/nevermore",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-proxima"
     }
   ]
 }

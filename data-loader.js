@@ -209,6 +209,16 @@ async function loadConcertData() {
         console.log('Loaded LOT Kino Letnie data');
         datasets.push(window.LOT_KINO_LETNIE_DATA);
     }
+
+    if (window.SCENA_RELAX_DATA) {
+        console.log('Loaded Scena Relax data');
+        datasets.push(window.SCENA_RELAX_DATA);
+    }
+
+    if (window.MECHANIK_DATA) {
+        console.log('Loaded Klub Mechanik data');
+        datasets.push(window.MECHANIK_DATA);
+    }
     
     // If we have embedded data, use it
     if (datasets.length > 0) {
@@ -258,7 +268,9 @@ async function loadConcertData() {
         'soho-factory.json',
         'iluzjon.json',
         'polin.json',
-        'lot-kino-letnie.json'
+        'lot-kino-letnie.json',
+        'scena-relax.json',
+        'mechanik.json'
     ];
     
     for (const file of jsonFiles) {

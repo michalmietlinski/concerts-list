@@ -16,7 +16,7 @@ window.STUDIO_LUTOSLAWSKIEGO_DATA = {
         "type": "indoor"
       }
     ],
-    "note": "Studio S1 Polskiego Radia. Kalendarz z eBilet Places refresh 2026-09-11. Usunięto zmyślone wpisy; martwe URL studios2.polskieradio.pl/bilety i polskieradio.pl/dwojka."
+    "note": "Studio S1 Polskiego Radia. Kalendarz z eBilet Places refresh 2026-12-06. Usunięto zmyślone wpisy; martwe URL studios2.polskieradio.pl/bilety i polskieradio.pl/dwojka."
   },
   "concerts": [
     {
@@ -196,6 +196,44 @@ window.STUDIO_LUTOSLAWSKIEGO_DATA = {
       "organizerWebsite": "https://www.ebilet.pl/klasyka/koncert/strauss-gala"
     },
     {
+      "id": 11,
+      "name": "Epitafium dla Stanisława Soyki",
+      "tour": "Epitafium dla Stanisława Soyki",
+      "date": "2027-01-25",
+      "time": "20:00",
+      "venue": "Studio Koncertowe Polskiego Radia im. Witolda Lutosławskiego",
+      "genre": [
+        "Song"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "studio-koncertowe-polskiego-radia-im-witolda-lutoslawskiego",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/piosenka/epitafium-dla-stanislawa-soyki?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/studio-koncertowe-polskiego-radia-im-witolda-lutoslawskiego"
+    },
+    {
+      "id": 12,
+      "name": "Elvis Legend",
+      "tour": "Elvis Legend",
+      "date": "2027-02-01",
+      "time": "19:00",
+      "venue": "Studio Koncertowe Polskiego Radia im. Witolda Lutosławskiego",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "studio-koncertowe-polskiego-radia-im-witolda-lutoslawskiego",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/graceband?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/studio-koncertowe-polskiego-radia-im-witolda-lutoslawskiego"
+    },
+    {
       "id": 8,
       "name": "The Gentlemen Show",
       "tour": "The Gentlemen Show",
@@ -214,6 +252,66 @@ window.STUDIO_LUTOSLAWSKIEGO_DATA = {
       "url": "https://www.ebilet.pl/muzyka/pop/the-gentlemen-show",
       "organizer": "AVIP TERESA MROZEK",
       "organizerWebsite": "https://www.ebilet.pl/muzyka/pop/the-gentlemen-show"
+    },
+    {
+      "id": 13,
+      "name": "Koncert Wiedeński W Krainie Czardasza - Część 2",
+      "tour": "Koncert Wiedeński W Krainie Czardasza - Część 2",
+      "date": "2027-02-14",
+      "time": "16:00",
+      "venue": "Studio Koncertowe Polskiego Radia im. Witolda Lutosławskiego",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "studio-koncertowe-polskiego-radia-im-witolda-lutoslawskiego",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/klasyka/koncert/koncert-wiedenski-w-krainie-czardasza?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/studio-koncertowe-polskiego-radia-im-witolda-lutoslawskiego"
+    },
+    {
+      "id": 14,
+      "name": "„Chopin – Poeta Fortepianu” - recital fortepianowy Grzegorza Niemczuka",
+      "tour": "„Chopin – Poeta Fortepianu” - recital fortepianowy Grzegorza Niemczuka",
+      "date": "2027-02-23",
+      "time": "19:00",
+      "venue": "Studio Koncertowe Polskiego Radia im. Witolda Lutosławskiego",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "studio-koncertowe-polskiego-radia-im-witolda-lutoslawskiego",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/klasyka/koncert/urodziny-chopina?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/studio-koncertowe-polskiego-radia-im-witolda-lutoslawskiego"
+    },
+    {
+      "id": 15,
+      "name": "Mayday 2",
+      "tour": "Mayday 2",
+      "date": "2027-04-04",
+      "time": "20:15",
+      "venue": "Studio Koncertowe Polskiego Radia im. Witolda Lutosławskiego",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "studio-koncertowe-polskiego-radia-im-witolda-lutoslawskiego",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/teatr/komedia/mayday-2?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/studio-koncertowe-polskiego-radia-im-witolda-lutoslawskiego"
     }
   ]
 };

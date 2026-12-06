@@ -21,7 +21,7 @@
         "type": "indoor"
       }
     ],
-    "note": "STUDIO teatrgaleria w PKiN (Plac Defilad 1). Kalendarz z eBilet Places refresh 2026-09-11.pl/repertuar. Bar Studio (barstudio.pl) nie publikuje osobnego kalendarza koncertów. Usunięto zmyślone Lado w Mieście / potańcówki."
+    "note": "STUDIO teatrgaleria w PKiN (Plac Defilad 1). Kalendarz z eBilet Places refresh 2026-12-06.pl/repertuar. Bar Studio (barstudio.pl) nie publikuje osobnego kalendarza koncertów. Usunięto zmyślone Lado w Mieście / potańcówki."
   },
   "concerts": [
     {
@@ -525,6 +525,26 @@
       "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-studio"
     },
     {
+      "id": 30,
+      "name": "U mnie wszystko w porządku",
+      "tour": "U mnie wszystko w porządku",
+      "date": "2026-12-11",
+      "time": "19:00",
+      "venue": "Teatr Studio / Plac Defilad",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/teatr/pozostale/u-mnie-wszystko-w-porzadku?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-studio"
+    },
+    {
       "id": 26,
       "name": "Stara kobieta wysiaduje",
       "tour": "Stara kobieta wysiaduje",
@@ -565,6 +585,26 @@
       "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-studio"
     },
     {
+      "id": 31,
+      "name": "Sukcesja",
+      "tour": "Sukcesja",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "venue": "Teatr Studio / Plac Defilad",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/sukcesja?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-studio"
+    },
+    {
       "id": 28,
       "name": "Anonimowi performerzy",
       "tour": "Anonimowi performerzy",
@@ -601,6 +641,146 @@
         "ebilet"
       ],
       "url": "https://www.ebilet.pl/teatr/pozostale/stara-kobieta-wysiaduje",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-studio"
+    },
+    {
+      "id": 32,
+      "name": "Magiczna rana",
+      "tour": "Magiczna rana",
+      "date": "2026-12-27",
+      "time": "19:00",
+      "venue": "Teatr Studio / Plac Defilad",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/magiczna-rana?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-studio"
+    },
+    {
+      "id": 33,
+      "name": "Mała Empiria",
+      "tour": "Mała Empiria",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "venue": "Teatr Studio / Plac Defilad",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/mala-empiria?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-studio"
+    },
+    {
+      "id": 34,
+      "name": "BYK",
+      "tour": "BYK",
+      "date": "2027-01-09",
+      "time": "16:30",
+      "venue": "Teatr Studio / Plac Defilad",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/byk?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-studio"
+    },
+    {
+      "id": 35,
+      "name": "AlphaGo_Lee. Teoria poświęcenia",
+      "tour": "AlphaGo_Lee. Teoria poświęcenia",
+      "date": "2027-01-15",
+      "time": "19:00",
+      "venue": "Teatr Studio / Plac Defilad",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/teatr/pozostale/alphago-lee?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-studio"
+    },
+    {
+      "id": 36,
+      "name": "Nieśmiała dżokejka",
+      "tour": "Nieśmiała dżokejka",
+      "date": "2027-01-17",
+      "time": "19:00",
+      "venue": "Teatr Studio / Plac Defilad",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/teatr/pozostale/niesmiala-dzokejka",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-studio"
+    },
+    {
+      "id": 37,
+      "name": "KONIEC Z EDDYM",
+      "tour": "KONIEC Z EDDYM",
+      "date": "2027-01-22",
+      "time": "19:00",
+      "venue": "Teatr Studio / Plac Defilad",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/teatr/tragedia-dramat/koniec-z-eddym",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-studio"
+    },
+    {
+      "id": 38,
+      "name": "Bowie w Warszawie",
+      "tour": "Bowie w Warszawie",
+      "date": "2027-01-30",
+      "time": "16:00",
+      "venue": "Teatr Studio / Plac Defilad",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "teatr-studio",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/teatr/kryminal-thriller/bowie-w-warszawie",
       "organizer": "eBilet",
       "organizerWebsite": "https://www.ebilet.pl/miejsce/teatr-studio"
     }

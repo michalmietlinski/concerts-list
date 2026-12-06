@@ -21,7 +21,7 @@ window.STODOLA_DATA = {
         "type": "indoor"
       }
     ],
-    "note": "Klub Studencki Politechniki Warszawskiej Stodoła. Repertuar: https://www.stodola.pl/koncerty — dane z oficjalnego harmonogramu (Warszawa). eBilet Places refresh 2026-09-11."
+    "note": "Klub Studencki Politechniki Warszawskiej Stodoła. Repertuar: https://www.stodola.pl/koncerty — dane z oficjalnego harmonogramu (Warszawa). eBilet Places refresh 2026-12-06."
   },
   "concerts": [
     {
@@ -1211,6 +1211,26 @@ window.STODOLA_DATA = {
       "organizerWebsite": "https://www.stodola.pl"
     },
     {
+      "id": 92,
+      "name": "LIVEUROPE NIGHT 2026",
+      "tour": "LIVEUROPE NIGHT 2026",
+      "date": "2026-12-08",
+      "time": "18:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/liveurope-night-2026-137170.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
       "id": 62,
       "name": "MYSLOVITZ",
       "tour": "",
@@ -1383,6 +1403,26 @@ window.STODOLA_DATA = {
       "organizerWebsite": "https://www.stodola.pl"
     },
     {
+      "id": 93,
+      "name": "GIEŁDA PŁYTOWA + GIEŁDA FOTOGRAFICZNA",
+      "tour": "GIEŁDA PŁYTOWA + GIEŁDA FOTOGRAFICZNA",
+      "date": "2026-12-20",
+      "time": "10:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/gielda-plytowa-gielda-fotograficzna-137220.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
       "id": 71,
       "name": "MASZ MINUTĘ",
       "tour": "",
@@ -1400,6 +1440,86 @@ window.STODOLA_DATA = {
       "url": "https://www.stodola.pl/koncerty/masz-minute-137129.html",
       "organizer": "Klub Stodoła",
       "organizerWebsite": "https://www.stodola.pl"
+    },
+    {
+      "id": 94,
+      "name": "Sylwester w Warszawie - Berek, czyli upiór w moherze",
+      "tour": "Sylwester w Warszawie - Berek, czyli upiór w moherze",
+      "date": "2026-12-31",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/sylwester-w-warszawie-berek-czyli-upior-w-moherze-137180.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 84,
+      "name": "Krzysztof Cugowski - Wiek to tylko liczba",
+      "tour": "Krzysztof Cugowski - Wiek to tylko liczba",
+      "date": "2027-01-10",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-stodola",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/klasyka/koncert/krzysztof-cugowski-wiek-to-tylko-liczba?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-stodola"
+    },
+    {
+      "id": 95,
+      "name": "HUMAN",
+      "tour": "HUMAN",
+      "date": "2027-01-15",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/human-137159.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 90,
+      "name": "De Mono",
+      "tour": "De Mono",
+      "date": "2027-01-16",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "kupbilecik",
+        "seller-refresh"
+      ],
+      "url": "https://www.kupbilecik.pl/pl/event/221355/warszawa/de-mono",
+      "organizer": "KupBilecik",
+      "organizerWebsite": "https://www.kupbilecik.pl/szukaj.html?q=Stodo%C5%82a"
     },
     {
       "id": 72,
@@ -1421,6 +1541,25 @@ window.STODOLA_DATA = {
       "organizerWebsite": "https://www.stodola.pl"
     },
     {
+      "id": 85,
+      "name": "The Cassino",
+      "tour": "The Cassino",
+      "date": "2027-01-29",
+      "time": "18:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-stodola",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/the-cassino?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-stodola"
+    },
+    {
       "id": 73,
       "name": "BLACK VEIL BRIDES",
       "tour": "",
@@ -1439,6 +1578,45 @@ window.STODOLA_DATA = {
       "url": "https://www.stodola.pl/koncerty/black-veil-brides-137110.html",
       "organizer": "Klub Stodoła",
       "organizerWebsite": "https://www.stodola.pl"
+    },
+    {
+      "id": 96,
+      "name": "ISAIAH RASHAD",
+      "tour": "ISAIAH RASHAD",
+      "date": "2027-01-31",
+      "time": "10:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/isaiah-rashad-137138.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 86,
+      "name": "Adéla",
+      "tour": "Adéla",
+      "date": "2027-02-03",
+      "time": "20:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-stodola",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/adela?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-stodola"
     },
     {
       "id": 74,
@@ -1481,6 +1659,126 @@ window.STODOLA_DATA = {
       "organizerWebsite": "https://www.stodola.pl"
     },
     {
+      "id": 97,
+      "name": "MONATIK",
+      "tour": "MONATIK",
+      "date": "2027-02-12",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/monatik-137149.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 98,
+      "name": "KAMIL BEDNAREK",
+      "tour": "KAMIL BEDNAREK",
+      "date": "2027-02-13",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/kamil-bednarek-137178.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 99,
+      "name": "J:МОРС",
+      "tour": "J:МОРС",
+      "date": "2027-02-14",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/j-mors-137179.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 100,
+      "name": "Julian Lage",
+      "tour": "Julian Lage",
+      "date": "2027-02-15",
+      "time": "10:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/julian-lage-137154.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 101,
+      "name": "PAWEŁ DOMAGAŁA",
+      "tour": "PAWEŁ DOMAGAŁA",
+      "date": "2027-02-26",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/pawel-domagala-137195.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 102,
+      "name": "Szczyl „przedwczoraj, dzisiaj, pojutrze” na żywo Warszawa",
+      "tour": "Szczyl „przedwczoraj, dzisiaj, pojutrze” na żywo Warszawa",
+      "date": "2027-02-27",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/szczyl-przedwczoraj-dzisiaj-pojutrze-na-zywo-warszawa-137205.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
       "id": 76,
       "name": "STAND-UP WARSZAWA | RAFAŁ RUTKOWSKI W PROGRAMIE \"WEHIKUŁ CZASU\"",
       "tour": "",
@@ -1499,6 +1797,26 @@ window.STODOLA_DATA = {
       "url": "https://www.stodola.pl/koncerty/stand-up-warszawa-rafal-rutkowski-w-programie-wehikul-czasu-137119.html",
       "organizer": "Klub Stodoła",
       "organizerWebsite": "https://www.stodola.pl"
+    },
+    {
+      "id": 91,
+      "name": "Under the sky of Paris",
+      "tour": "Under the sky of Paris",
+      "date": "2027-03-03",
+      "time": "20:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "kupbilecik",
+        "seller-refresh"
+      ],
+      "url": "https://www.kupbilecik.pl/pl/event/219191/warszawa/under-the-sky-of-paris",
+      "organizer": "KupBilecik",
+      "organizerWebsite": "https://www.kupbilecik.pl/szukaj.html?q=Stodo%C5%82a"
     },
     {
       "id": 77,
@@ -1520,6 +1838,164 @@ window.STODOLA_DATA = {
       "organizerWebsite": "https://www.stodola.pl"
     },
     {
+      "id": 103,
+      "name": "Edyta Geppert",
+      "tour": "Edyta Geppert",
+      "date": "2027-03-05",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/edyta-geppert-137214.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 104,
+      "name": "NATALIA SZROEDER",
+      "tour": "NATALIA SZROEDER",
+      "date": "2027-03-06",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/natalia-szroeder-137222.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 105,
+      "name": "Szczyl „przedwczoraj, dzisiaj, pojutrze” na żywo Warszawa",
+      "tour": "Szczyl „przedwczoraj, dzisiaj, pojutrze” na żywo Warszawa",
+      "date": "2027-03-07",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/szczyl-przedwczoraj-dzisiaj-pojutrze-na-zywo-warszawa-137219.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 87,
+      "name": "Świetliki w Klubie Stodoła",
+      "tour": "Świetliki w Klubie Stodoła",
+      "date": "2027-03-11",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-stodola",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/koncert-swietliki?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-stodola"
+    },
+    {
+      "id": 106,
+      "name": "SAINT ETIENNE",
+      "tour": "SAINT ETIENNE",
+      "date": "2027-03-13",
+      "time": "10:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/saint-etienne-137197.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 88,
+      "name": "Lizzy McAlpine",
+      "tour": "Lizzy McAlpine",
+      "date": "2027-03-15",
+      "time": "20:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-stodola",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/lizzy-mcalpine?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-stodola"
+    },
+    {
+      "id": 107,
+      "name": "KLANGPHONICS",
+      "tour": "KLANGPHONICS",
+      "date": "2027-03-16",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/klangphonics-137199.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 108,
+      "name": "GRAVEYARD / BLUES PILLS",
+      "tour": "GRAVEYARD / BLUES PILLS",
+      "date": "2027-03-17",
+      "time": "10:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/graveyard-blues-pills-137136.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
       "id": 78,
       "name": "NENE HEROINE",
       "tour": "",
@@ -1537,6 +2013,205 @@ window.STODOLA_DATA = {
       "url": "https://www.stodola.pl/koncerty/nene-heroine-137054.html",
       "organizer": "Klub Stodoła",
       "organizerWebsite": "https://www.stodola.pl"
+    },
+    {
+      "id": 89,
+      "name": "Waglewski Fisz Emade - Duchy ludzi i zwierząt",
+      "tour": "Waglewski Fisz Emade - Duchy ludzi i zwierząt",
+      "date": "2027-03-19",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-stodola",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/waglewski-fisz-emade-koncert?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-stodola"
+    },
+    {
+      "id": 109,
+      "name": "TSA DREAM TEAM",
+      "tour": "TSA DREAM TEAM",
+      "date": "2027-03-20",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/tsa-dream-team-137176.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 110,
+      "name": "CARPENTER BRUT + Kittie + Violent Magic Orchestra",
+      "tour": "CARPENTER BRUT + Kittie + Violent Magic Orchestra",
+      "date": "2027-03-22",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/carpenter-brut-kittie-violent-magic-orchestra-137166.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 111,
+      "name": "Nessa Barrett",
+      "tour": "Nessa Barrett",
+      "date": "2027-03-24",
+      "time": "10:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/nessa-barrett-137164.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 112,
+      "name": "Kasia Sienkiewicz | Nadal śpiewam o miłości | Warszawa",
+      "tour": "Kasia Sienkiewicz | Nadal śpiewam o miłości | Warszawa",
+      "date": "2027-04-03",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/kasia-sienkiewicz-nadal-spiewam-o-milosci-warszawa-137186.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 113,
+      "name": "RAZ, DWA, TRZY",
+      "tour": "RAZ, DWA, TRZY",
+      "date": "2027-04-04",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/raz-dwa-trzy-137206.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 114,
+      "name": "ARTUR ANDRUS - RECITAL KABARETOWY",
+      "tour": "ARTUR ANDRUS - RECITAL KABARETOWY",
+      "date": "2027-04-11",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/artur-andrus-recital-kabaretowy-137218.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 115,
+      "name": "Eartheater",
+      "tour": "Eartheater",
+      "date": "2027-04-12",
+      "time": "10:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/eartheater-137224.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 116,
+      "name": "The Cinematic Orchestra",
+      "tour": "The Cinematic Orchestra",
+      "date": "2027-04-15",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/the-cinematic-orchestra-137201.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 117,
+      "name": "BASS ASTRAL",
+      "tour": "BASS ASTRAL",
+      "date": "2027-04-17",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/bass-astral-137217.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
     },
     {
       "id": 79,
@@ -1558,6 +2233,66 @@ window.STODOLA_DATA = {
       "organizerWebsite": "https://www.stodola.pl"
     },
     {
+      "id": 118,
+      "name": "DRAGONFORCE",
+      "tour": "DRAGONFORCE",
+      "date": "2027-04-25",
+      "time": "20:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/dragonforce-137158.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 119,
+      "name": "MARC ALMOND",
+      "tour": "MARC ALMOND",
+      "date": "2027-05-09",
+      "time": "10:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/marc-almond-137223.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 128,
+      "name": "Loreen - THE WILDFIRE TOUR",
+      "tour": "Loreen - THE WILDFIRE TOUR",
+      "date": "2027-05-18",
+      "time": "18:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "ticketmaster",
+        "seller-refresh"
+      ],
+      "url": "https://www.ticketmaster.pl/event/loreen-the-wildfire-tour-bilety/895109827",
+      "organizer": "Ticketmaster",
+      "organizerWebsite": "https://www.ticketmaster.pl/venue/klub-stodola-warszawa-bilety/st3/101"
+    },
+    {
       "id": 80,
       "name": "MASZ MINUTĘ",
       "tour": "",
@@ -1577,6 +2312,106 @@ window.STODOLA_DATA = {
       "organizerWebsite": "https://www.stodola.pl"
     },
     {
+      "id": 120,
+      "name": "Foil Arms and Hog · Smithereens",
+      "tour": "Foil Arms and Hog · Smithereens",
+      "date": "2027-06-02",
+      "time": "19:30",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/foil-arms-and-hog-smithereens-137202.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 121,
+      "name": "SBB",
+      "tour": "SBB",
+      "date": "2027-10-06",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/sbb-137171.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 122,
+      "name": "ARCHIVE",
+      "tour": "ARCHIVE",
+      "date": "2027-10-09",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/archive-137162.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 123,
+      "name": "Kacper Ruciński · Szósty raz ci mówię",
+      "tour": "Kacper Ruciński · Szósty raz ci mówię",
+      "date": "2027-10-17",
+      "time": "17:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/kacper-rucinski-szosty-raz-ci-mowie-137173.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 124,
+      "name": "KOVACS",
+      "tour": "KOVACS",
+      "date": "2027-10-20",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/kovacs-137096.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
       "id": 81,
       "name": "ANDREAS VOLLENWEIDER & FRIENDS",
       "tour": "",
@@ -1594,6 +2429,66 @@ window.STODOLA_DATA = {
       "url": "https://www.stodola.pl/koncerty/andreas-vollenweider-friends-137106.html",
       "organizer": "Klub Stodoła",
       "organizerWebsite": "https://www.stodola.pl"
+    },
+    {
+      "id": 125,
+      "name": "Fisz Emade Tworzywo",
+      "tour": "Fisz Emade Tworzywo",
+      "date": "2027-11-06",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/fisz-emade-tworzywo-137204.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 126,
+      "name": "BRUCE DICKINSON",
+      "tour": "BRUCE DICKINSON",
+      "date": "2027-11-10",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/bruce-dickinson-137198.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
+    },
+    {
+      "id": 127,
+      "name": "Wielki Finał WBW • XXI edycja • Bitwa Freestyle w Klub Stodoła - 13.11.2027 - Warszawa",
+      "tour": "Wielki Finał WBW • XXI edycja • Bitwa Freestyle w Klub Stodoła - 13.11.2027 - Warszawa",
+      "date": "2027-11-13",
+      "time": "19:00",
+      "venue": "Stodoła – Duża Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "stodola-site",
+        "venue-site"
+      ],
+      "url": "https://www.stodola.pl/koncerty/wielki-final-wbw-o-xxi-edycja-o-bitwa-freestyle-w-klub-stodola-13-11-2027-warszawa-137216.html",
+      "organizer": "Klub Stodoła",
+      "organizerWebsite": "https://www.stodola.pl/koncerty"
     },
     {
       "id": 82,

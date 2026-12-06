@@ -16,7 +16,7 @@
         "type": "indoor"
       }
     ],
-    "note": "Przestrzeń koncertowa, klubowa i kulturalna w ścisłym centrum Warszawy (pojemność do 700-800 osób) eBilet Places refresh 2026-09-09."
+    "note": "Przestrzeń koncertowa, klubowa i kulturalna w ścisłym centrum Warszawy (pojemność do 700-800 osób) eBilet Places refresh 2026-12-06."
   },
   "concerts": [
     {
@@ -542,6 +542,102 @@
       "organizerWebsite": "https://www.ticketmaster.pl/venue/klub-niebo-warszawa-bilety/nbo/105"
     },
     {
+      "id": 30,
+      "name": "FRANK LEEN - zdanie bez kropki - TOUR 2026",
+      "tour": "FRANK LEEN - zdanie bez kropki - TOUR 2026",
+      "date": "2026-12-13",
+      "time": "19:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Live"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pozostale/frank-leen?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 31,
+      "name": "Sylwester w Niebie",
+      "tour": "Sylwester w Niebie",
+      "date": "2026-12-31",
+      "time": "22:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Electronic"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/elektro-techno/sylwester-w-niebie?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 32,
+      "name": "Katarsis",
+      "tour": "Katarsis",
+      "date": "2027-01-23",
+      "time": "20:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/katarsis?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 33,
+      "name": "Giles Corey",
+      "tour": "Giles Corey",
+      "date": "2027-01-31",
+      "time": "20:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/giles-corey?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 34,
+      "name": "TUZZA Dekada // 10-lecie TUZZY",
+      "tour": "TUZZA Dekada // 10-lecie TUZZY",
+      "date": "2027-02-06",
+      "time": "18:30",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/tuzza?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
       "id": 9,
       "name": "Dagny",
       "tour": "EU Tour 2027",
@@ -583,6 +679,121 @@
       "organizerWebsite": "https://www.ticketmaster.pl"
     },
     {
+      "id": 35,
+      "name": "Jacob Banks",
+      "tour": "Jacob Banks",
+      "date": "2027-02-26",
+      "time": "20:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/jacob-banks?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 36,
+      "name": "Madison McFerrin",
+      "tour": "Madison McFerrin",
+      "date": "2027-02-28",
+      "time": "20:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Jazz",
+        "Blues"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/jazz-blues/madison-mcferrin?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 37,
+      "name": "Peaches",
+      "tour": "Peaches",
+      "date": "2027-03-05",
+      "time": "20:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Live"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pozostale/peaches?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 38,
+      "name": "Wojciech Baranowski",
+      "tour": "Wojciech Baranowski",
+      "date": "2027-03-06",
+      "time": "18:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/baranovski?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 39,
+      "name": "H-Blockx",
+      "tour": "H-Blockx",
+      "date": "2027-03-07",
+      "time": "19:30",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/h-blockx?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 40,
+      "name": "Julia Rocka: SAVOIR-VIVRE TOUR 2027",
+      "tour": "Julia Rocka: SAVOIR-VIVRE TOUR 2027",
+      "date": "2027-03-09",
+      "time": "20:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/julia-rocka?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
       "id": 28,
       "name": "Delta Goodrem - PURE World Tour",
       "tour": "Delta Goodrem - PURE World Tour",
@@ -599,6 +810,200 @@
         "seller-refresh"
       ],
       "url": "https://www.ticketmaster.pl/event/delta-goodrem-pure-world-tour-bilety/1383770105",
+      "organizer": "Ticketmaster",
+      "organizerWebsite": "https://www.ticketmaster.pl/venue/klub-niebo-warszawa-bilety/nbo/105"
+    },
+    {
+      "id": 41,
+      "name": "Haiden Henderson",
+      "tour": "Haiden Henderson",
+      "date": "2027-03-12",
+      "time": "20:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/haiden-henderson?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 42,
+      "name": "Kalandra + Finnegan Tui",
+      "tour": "Kalandra + Finnegan Tui",
+      "date": "2027-03-13",
+      "time": "19:30",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/kalandra?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 43,
+      "name": "Getdown Services",
+      "tour": "Getdown Services",
+      "date": "2027-03-15",
+      "time": "20:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/getdown-services?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 44,
+      "name": "The Kilimanjaro Darkjazz Ensemble",
+      "tour": "The Kilimanjaro Darkjazz Ensemble",
+      "date": "2027-04-04",
+      "time": "20:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Jazz",
+        "Blues"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/jazz-blues/the-kilimanjaro-darkjazz-ensemble?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 45,
+      "name": "Wargasm",
+      "tour": "Wargasm",
+      "date": "2027-04-06",
+      "time": "20:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/wargasm?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 48,
+      "name": "Wednesday Campanella",
+      "tour": "Wednesday Campanella",
+      "date": "2027-04-13",
+      "time": "18:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "ticketmaster",
+        "seller-refresh"
+      ],
+      "url": "https://www.ticketmaster.pl/event/wednesday-campanella-bilety/248734735",
+      "organizer": "Ticketmaster",
+      "organizerWebsite": "https://www.ticketmaster.pl/venue/klub-niebo-warszawa-bilety/nbo/105"
+    },
+    {
+      "id": 46,
+      "name": "Lanberry - Droga Wolna Tour 2027",
+      "tour": "Lanberry - Droga Wolna Tour 2027",
+      "date": "2027-04-18",
+      "time": "19:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/lanberry?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 49,
+      "name": "Kuba Karaś - OBEJMIJ MNIE",
+      "tour": "Kuba Karaś - OBEJMIJ MNIE",
+      "date": "2027-04-20",
+      "time": "18:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "ticketmaster",
+        "seller-refresh"
+      ],
+      "url": "https://www.ticketmaster.pl/event/kuba-karas-obejmij-mnie-bilety/1164379295",
+      "organizer": "Ticketmaster",
+      "organizerWebsite": "https://www.ticketmaster.pl/venue/klub-niebo-warszawa-bilety/nbo/105"
+    },
+    {
+      "id": 47,
+      "name": "Kuba i Kuba",
+      "tour": "Kuba i Kuba",
+      "date": "2027-04-23",
+      "time": "20:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-niebo",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/kuba-i-kuba?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-niebo"
+    },
+    {
+      "id": 50,
+      "name": "Jadu Heart",
+      "tour": "Jadu Heart",
+      "date": "2027-04-24",
+      "time": "18:00",
+      "venue": "Niebo – Główna Sala",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "ticketmaster",
+        "seller-refresh"
+      ],
+      "url": "https://www.ticketmaster.pl/event/jadu-heart-bilety/121725279",
       "organizer": "Ticketmaster",
       "organizerWebsite": "https://www.ticketmaster.pl/venue/klub-niebo-warszawa-bilety/nbo/105"
     }

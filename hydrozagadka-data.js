@@ -915,6 +915,144 @@ window.HYDROZAGADKA_DATA = {
       "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
+      "id": 46,
+      "name": "Saam Sultan",
+      "tour": "Saam Sultan",
+      "date": "2026-12-06",
+      "time": "18:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/saam-sultan",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hydrozagadka"
+    },
+    {
+      "id": 65,
+      "name": "TONIC WALTER",
+      "tour": "TONIC WALTER",
+      "date": "2026-12-07",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "club"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/tonic-walter/",
+      "organizer": "Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 66,
+      "name": "maks.tachasiuk",
+      "tour": "maks.tachasiuk",
+      "date": "2026-12-09",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "club"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/maks-tachasiuk/",
+      "organizer": "Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 67,
+      "name": "27.fuckdemons",
+      "tour": "27.fuckdemons",
+      "date": "2026-12-10",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "club"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/27-fuckdemons/",
+      "organizer": "Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 68,
+      "name": "SARIUS",
+      "tour": "SARIUS",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "club"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/sarius/",
+      "organizer": "Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 47,
+      "name": "ARK: MYD",
+      "tour": "ARK: MYD",
+      "date": "2026-12-11",
+      "time": "23:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Electronic"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/elektro-techno/myd?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hydrozagadka"
+    },
+    {
+      "id": 48,
+      "name": "Mery Spolsky - Kontrola M",
+      "tour": "Mery Spolsky - Kontrola M",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/mery-spolsky?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hydrozagadka"
+    },
+    {
       "id": 37,
       "name": "Mentor, Miguel And The Living Dead, Wolfpack Heading Nowhere | Warszawa",
       "tour": "Mentor, Miguel And The Living Dead, Wolfpack Heading Nowhere | Warszawa",
@@ -936,6 +1074,637 @@ window.HYDROZAGADKA_DATA = {
       "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
+      "id": 69,
+      "name": "5-lecie Vocalis – laboratorium głosu | Zimowy Koncert Vocalis",
+      "tour": "5-lecie Vocalis – laboratorium głosu | Zimowy Koncert Vocalis",
+      "date": "2026-12-16",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "club"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/5-lecie-vocalis-laboratorium-glosu-zimowy-koncert-vocalis/",
+      "organizer": "Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 49,
+      "name": "Maustetytöt",
+      "tour": "Maustetytöt",
+      "date": "2026-12-18",
+      "time": "18:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/maustetytot?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hydrozagadka"
+    },
+    {
+      "id": 70,
+      "name": "Po prostu Kajtek – Ostatni Mohikanin Tour",
+      "tour": "Po prostu Kajtek – Ostatni Mohikanin Tour",
+      "date": "2026-12-19",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "club"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/po-prostu-kajtek-ostatni-mohikanin-tour/",
+      "organizer": "Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 50,
+      "name": "Panzerfaust",
+      "tour": "Panzerfaust",
+      "date": "2026-12-20",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/panzerfaust?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hydrozagadka"
+    },
+    {
+      "id": 71,
+      "name": "J.Bernardt",
+      "tour": "J.Bernardt",
+      "date": "2027-01-14",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "club"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/j-bernardt/",
+      "organizer": "Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 72,
+      "name": "SZARAN \"KŁY\" TOUR",
+      "tour": "SZARAN \"KŁY\" TOUR",
+      "date": "2027-01-15",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "club"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/szaran-kly-tour/",
+      "organizer": "Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 73,
+      "name": "da Googie (MBV) + Cara Tivey",
+      "tour": "da Googie (MBV) + Cara Tivey",
+      "date": "2027-01-21",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "club"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/da-googie-mbv-cara-tivey/",
+      "organizer": "Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 51,
+      "name": "Dziwna Wiosna",
+      "tour": "Dziwna Wiosna",
+      "date": "2027-01-22",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/dziwna-wiosna?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hydrozagadka"
+    },
+    {
+      "id": 74,
+      "name": "ALL THE SMOKE INSIDE | PUNCHED ORANGE",
+      "tour": "ALL THE SMOKE INSIDE | PUNCHED ORANGE",
+      "date": "2027-01-23",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "club"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/all-the-smoke-inside-punched-orange/",
+      "organizer": "Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 52,
+      "name": "Karolina Czarnecka",
+      "tour": "Karolina Czarnecka",
+      "date": "2027-01-24",
+      "time": "18:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/karolina-czarnecka?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hydrozagadka"
+    },
+    {
+      "id": 53,
+      "name": "Gilla Band",
+      "tour": "Gilla Band",
+      "date": "2027-01-30",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/gilla-band?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hydrozagadka"
+    },
+    {
+      "id": 54,
+      "name": "Show Me The Body",
+      "tour": "Show Me The Body",
+      "date": "2027-02-03",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/show-me-the-body?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hydrozagadka"
+    },
+    {
+      "id": 75,
+      "name": "💧 Kartky – SKUP ŁEZ TOUR 💧",
+      "tour": "💧 Kartky – SKUP ŁEZ TOUR 💧",
+      "date": "2027-02-13",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "club"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/%f0%9f%92%a7-kartky-skup-lez-tour-%f0%9f%92%a7/",
+      "organizer": "Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 55,
+      "name": "TX2",
+      "tour": "TX2",
+      "date": "2027-02-20",
+      "time": "19:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/tx2?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hydrozagadka"
+    },
+    {
+      "id": 56,
+      "name": "Turmion Kätilöt",
+      "tour": "Turmion Kätilöt",
+      "date": "2027-02-21",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/turmion-katilot?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hydrozagadka"
+    },
+    {
+      "id": 57,
+      "name": "Draconian + Saturnus + Ann My Guard",
+      "tour": "Draconian + Saturnus + Ann My Guard",
+      "date": "2027-02-23",
+      "time": "19:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/draconian?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hydrozagadka"
+    },
+    {
+      "id": 58,
+      "name": "Yonaka",
+      "tour": "Yonaka",
+      "date": "2027-02-24",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/yonaka?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hydrozagadka"
+    },
+    {
+      "id": 59,
+      "name": "Colour Haze",
+      "tour": "Colour Haze",
+      "date": "2027-03-02",
+      "time": "19:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/colour-haze?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hydrozagadka"
+    },
+    {
+      "id": 84,
+      "name": "Nerd-up: stand-up dla geeków",
+      "tour": "Nerd-up: stand-up dla geeków",
+      "date": "2027-03-03",
+      "time": "19:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "kupbilecik",
+        "seller-refresh"
+      ],
+      "url": "https://www.kupbilecik.pl/pl/event/227533/warszawa/nerd-up-stand-up-dla-geekow",
+      "organizer": "KupBilecik",
+      "organizerWebsite": "https://www.kupbilecik.pl/szukaj.html?q=Hydrozagadka"
+    },
+    {
+      "id": 60,
+      "name": "Dea Matrona",
+      "tour": "Dea Matrona",
+      "date": "2027-03-05",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/dea-matrona?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hydrozagadka"
+    },
+    {
+      "id": 85,
+      "name": "Stand-up: Marcel Bieńkowski",
+      "tour": "Stand-up: Marcel Bieńkowski",
+      "date": "2027-03-08",
+      "time": "19:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "kupbilecik",
+        "seller-refresh"
+      ],
+      "url": "https://www.kupbilecik.pl/pl/event/227753/warszawa/stand-up-marcel-bienkowski",
+      "organizer": "KupBilecik",
+      "organizerWebsite": "https://www.kupbilecik.pl/szukaj.html?q=Hydrozagadka"
+    },
+    {
+      "id": 61,
+      "name": "Party Cannon, Internal Bleeding + Guttural Slug",
+      "tour": "Party Cannon, Internal Bleeding + Guttural Slug",
+      "date": "2027-03-09",
+      "time": "19:30",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/party-cannon?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hydrozagadka"
+    },
+    {
+      "id": 62,
+      "name": "Gutalax + Neuropathia + Nuclear Vomit",
+      "tour": "Gutalax + Neuropathia + Nuclear Vomit",
+      "date": "2027-03-12",
+      "time": "19:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/gutalax?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hydrozagadka"
+    },
+    {
+      "id": 63,
+      "name": "NICE 2 MIÜ 2027",
+      "tour": "NICE 2 MIÜ 2027",
+      "date": "2027-03-18",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/miu?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hydrozagadka"
+    },
+    {
+      "id": 76,
+      "name": "BLASPHEMY",
+      "tour": "BLASPHEMY",
+      "date": "2027-03-22",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "club"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/blasphemy/",
+      "organizer": "Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 83,
+      "name": "Ellende, Sunken and Duir",
+      "tour": "Ellende, Sunken and Duir",
+      "date": "2027-03-24",
+      "time": "19:10",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "kupbilecik",
+        "seller-refresh"
+      ],
+      "url": "https://www.kupbilecik.pl/pl/event/228436/warszawa/ellende-sunken-and-duir",
+      "organizer": "KupBilecik",
+      "organizerWebsite": "https://www.kupbilecik.pl/szukaj.html?q=Hydrozagadka"
+    },
+    {
+      "id": 64,
+      "name": "Bella Poarch",
+      "tour": "Bella Poarch",
+      "date": "2027-03-26",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/bella-poarch?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hydrozagadka"
+    },
+    {
+      "id": 77,
+      "name": "THUNDERMOTHER + The Karma Effect",
+      "tour": "THUNDERMOTHER + The Karma Effect",
+      "date": "2027-03-28",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "club"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/thundermother-the-karma-effect/",
+      "organizer": "Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 78,
+      "name": "Flower Face",
+      "tour": "Flower Face",
+      "date": "2027-04-14",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "club"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/flower-face/",
+      "organizer": "Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 79,
+      "name": "TRAMHAUS",
+      "tour": "TRAMHAUS",
+      "date": "2027-04-15",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "club"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/tramhaus/",
+      "organizer": "Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 80,
+      "name": "Sadness (USA)",
+      "tour": "Sadness (USA)",
+      "date": "2027-05-08",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "club"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/sadness-usa/",
+      "organizer": "Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 81,
+      "name": "Baby Bugs",
+      "tour": "Baby Bugs",
+      "date": "2027-05-12",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "club"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/baby-bugs/",
+      "organizer": "Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
       "id": 38,
       "name": "WIŚNIOSZ 05.06.2027 || Hydrozagadka || Warszawa",
       "tour": "WIŚNIOSZ 05.06.2027 || Hydrozagadka || Warszawa",
@@ -954,6 +1723,26 @@ window.HYDROZAGADKA_DATA = {
       ],
       "url": "https://biletomat.pl/wydarzenia/wisniosz-05062027-hydrozagadka-warszawa-32082",
       "organizer": "Klub Hydrozagadka",
+      "organizerWebsite": "https://www.klubhydrozagadka.com/"
+    },
+    {
+      "id": 82,
+      "name": "Komety + Muzyka Końca Lata + Szewska Pasja",
+      "tour": "Komety + Muzyka Końca Lata + Szewska Pasja",
+      "date": "2027-10-16",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "hydrozagadka",
+        "club"
+      ],
+      "url": "https://www.klubhydrozagadka.com/events/komety-muzyka-konca-lata-szewska-pasja/",
+      "organizer": "Hydrozagadka",
       "organizerWebsite": "https://www.klubhydrozagadka.com/"
     }
   ]

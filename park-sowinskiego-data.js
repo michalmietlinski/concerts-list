@@ -16,7 +16,7 @@ window.PARK_SOWINSKIEGO_DATA = {
         "type": "outdoor"
       }
     ],
-    "note": "Amfiteatr Wolskiego Centrum Kultury (WCK) w Parku im. Józefa Sowińskiego. Kalendarz: wck-wola.pl + eBilet Places refresh 2026-09-11. Usunięto zmyślone wpisy i fałszywy slug eBilet /miejsce/amfiteatr-parku-sowinskiego."
+    "note": "Amfiteatr Wolskiego Centrum Kultury (WCK) w Parku im. Józefa Sowińskiego. Kalendarz: wck-wola.pl + eBilet Places refresh 2026-12-06. Usunięto zmyślone wpisy i fałszywy slug eBilet /miejsce/amfiteatr-parku-sowinskiego."
   },
   "concerts": [
     {
@@ -144,6 +144,26 @@ window.PARK_SOWINSKIEGO_DATA = {
       "url": "https://www.ebilet.pl/widowiska/kabarety/polska-noc-kabaretowa-2027",
       "organizer": "Escada Art",
       "organizerWebsite": "https://www.ebilet.pl/widowiska/kabarety/polska-noc-kabaretowa-2027"
+    },
+    {
+      "id": 7,
+      "name": "Marcus Miller - The Where My People At Tour",
+      "tour": "Marcus Miller - The Where My People At Tour",
+      "date": "2027-07-10",
+      "time": "20:00",
+      "venue": "Amfiteatr Parku Sowińskiego – Scena Główna",
+      "genre": [
+        "Jazz",
+        "Blues"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "amfiteatr-w-parku-sowinskiego",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/jazz-blues/marcus-miller?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/amfiteatr-w-parku-sowinskiego"
     }
   ]
 };

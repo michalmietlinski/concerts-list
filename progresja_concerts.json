@@ -1005,6 +1005,46 @@
       "url": "https://progresja.com/en/event/guzior-2/"
     },
     {
+      "id": 103,
+      "name": "Hubert. & prawy brzeg",
+      "tour": "Hubert. & prawy brzeg",
+      "date": "2026-12-07",
+      "time": "18:30",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/hubert-prawy-brzeg-2026/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 104,
+      "name": "Hubert. & prawy brzeg",
+      "tour": "Hubert. & prawy brzeg",
+      "date": "2026-12-08",
+      "time": "18:30",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/hubert-prawy-brzeg-2026-3/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
       "id": 70,
       "name": "Boombox",
       "tour": "Drone Tour 2026",
@@ -1099,6 +1139,26 @@
       "url": "https://progresja.com/en/event/safri-duo/"
     },
     {
+      "id": 105,
+      "name": "Cosmic Gate",
+      "tour": "Cosmic Gate",
+      "date": "2026-12-18",
+      "time": "23:30",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/cosmic-gate/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
       "id": 77,
       "name": "Nocny Kochanek",
       "subtitle": "Hewi Metalowe Jaja Na Trasie",
@@ -1114,6 +1174,66 @@
         "newly_announced"
       ],
       "url": "https://progresja.com/en/event/nocny-kochanek-2/"
+    },
+    {
+      "id": 98,
+      "name": "Zacieralia XX",
+      "tour": "Zacieralia XX",
+      "date": "2027-01-08",
+      "time": "17:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "kupbilecik",
+        "seller-refresh"
+      ],
+      "url": "https://www.kupbilecik.pl/pl/event/227728/warszawa/zacieralia-xx",
+      "organizer": "KupBilecik",
+      "organizerWebsite": "https://www.kupbilecik.pl/szukaj.html?q=Progresja+Warszawa"
+    },
+    {
+      "id": 159,
+      "name": "Zacieralia XX",
+      "tour": "Zacieralia XX",
+      "date": "2027-01-09",
+      "time": "17:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "eventim",
+        "eventim-refresh"
+      ],
+      "url": "https://www.eventim.pl/event/zacieralia-xx-progresja-22409131/",
+      "organizer": "Eventim",
+      "organizerWebsite": "https://www.eventim.pl/city/warszawa-243/venue/progresja-18476/"
+    },
+    {
+      "id": 106,
+      "name": "Dan & Phil",
+      "tour": "Dan & Phil",
+      "date": "2027-01-10",
+      "time": "19:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/dan-phil-2/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
     },
     {
       "id": 78,
@@ -1189,6 +1309,106 @@
       "url": "https://progresja.com/en/event/imminence-august-burns-red/"
     },
     {
+      "id": 107,
+      "name": "Night Lovell + 1nonly",
+      "tour": "Night Lovell + 1nonly",
+      "date": "2027-02-05",
+      "time": "20:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/night-lovell-1nonly-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 108,
+      "name": "Madmans Espirit",
+      "tour": "Madmans Espirit",
+      "date": "2027-02-07",
+      "time": "19:30",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/madmans-espirit-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 109,
+      "name": "Everlast",
+      "tour": "Everlast",
+      "date": "2027-02-11",
+      "time": "21:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/everlast-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 99,
+      "name": "Euforia Dźwięku",
+      "tour": "Euforia Dźwięku",
+      "date": "2027-02-13",
+      "time": "20:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "kupbilecik",
+        "seller-refresh"
+      ],
+      "url": "https://www.kupbilecik.pl/pl/event/220842/warszawa/euforia-dzwieku",
+      "organizer": "KupBilecik",
+      "organizerWebsite": "https://www.kupbilecik.pl/szukaj.html?q=Progresja+Warszawa"
+    },
+    {
+      "id": 110,
+      "name": "Westbam + Leeroy Thornhill (ex The Prodigy) + K-Paul + Dune + A*S*Y*S + Hardy Hard + Cirillo + Hanna von Beeskov & Madame Kitty",
+      "tour": "Westbam + Leeroy Thornhill (ex The Prodigy) + K-Paul + Dune + A*S*Y*S + Hardy Hard + Cirillo + Hanna von Beeskov & Madame Kitty",
+      "date": "2027-02-13",
+      "time": "21:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/westbam-leeroy-thornhill-ex-the-prodigy-k-paul-dune-asys-hardy-hard-cirillo-hanna-von-beeskov-madame-kitty-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
       "id": 83,
       "name": "U.D.O.",
       "date": "2027-02-14",
@@ -1199,6 +1419,46 @@
       ],
       "status": "on_sale",
       "url": "https://progresja.com/en/event/u-d-o/"
+    },
+    {
+      "id": 111,
+      "name": "Ecco2k",
+      "tour": "Ecco2k",
+      "date": "2027-02-15",
+      "time": "20:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/ecco2k-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 112,
+      "name": "Ghinzu",
+      "tour": "Ghinzu",
+      "date": "2027-02-16",
+      "time": "20:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/ghinzu-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
     },
     {
       "id": 84,
@@ -1218,6 +1478,106 @@
       "url": "https://progresja.com/en/event/catch-your-breath/"
     },
     {
+      "id": 113,
+      "name": "Westside Gunn + Smoke DZA + Feed The Family + Brother Tom SOS + DJ-a Relly Rell",
+      "tour": "Westside Gunn + Smoke DZA + Feed The Family + Brother Tom SOS + DJ-a Relly Rell",
+      "date": "2027-02-18",
+      "time": "20:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/westside-gunn-smoke-dza-feed-the-family-brother-tom-sos-dj-a-relly-rell-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 114,
+      "name": "Dead Poet Society",
+      "tour": "Dead Poet Society",
+      "date": "2027-02-19",
+      "time": "19:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/dead-poet-society-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 100,
+      "name": "Trip Hop meets Orchestra",
+      "tour": "Trip Hop meets Orchestra",
+      "date": "2027-02-22",
+      "time": "19:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "kupbilecik",
+        "seller-refresh"
+      ],
+      "url": "https://www.kupbilecik.pl/pl/event/206752/warszawa/trip-hop-meets-orchestra",
+      "organizer": "KupBilecik",
+      "organizerWebsite": "https://www.kupbilecik.pl/szukaj.html?q=Progresja+Warszawa"
+    },
+    {
+      "id": 115,
+      "name": "Enslaved + Sólstafir + Gaahls Wyrd",
+      "tour": "Enslaved + Sólstafir + Gaahls Wyrd",
+      "date": "2027-02-26",
+      "time": "19:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/enslaved-solstafir-gaahls-wyrd-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 116,
+      "name": "15-lecie POLSKIEJ WERSJI / FINAŁ TRASY “PW4EVER”",
+      "tour": "15-lecie POLSKIEJ WERSJI / FINAŁ TRASY “PW4EVER”",
+      "date": "2027-02-27",
+      "time": "19:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/15-lecie-polskiej-wersji-final-trasy-pw4ever-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
       "id": 85,
       "name": "Whitechapel",
       "supportActs": [
@@ -1235,6 +1595,186 @@
       "url": "https://progresja.com/en/event/whitechapel-sylosis-200-stab-wounds-tribal-gaze/"
     },
     {
+      "id": 117,
+      "name": "Oskar Med K",
+      "tour": "Oskar Med K",
+      "date": "2027-03-03",
+      "time": "19:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/oskar-med-k-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 118,
+      "name": "Sokołowski",
+      "tour": "Sokołowski",
+      "date": "2027-03-05",
+      "time": "19:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/sokolowski-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 119,
+      "name": "Tax Free",
+      "tour": "Tax Free",
+      "date": "2027-03-06",
+      "time": "21:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/tax-free-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 120,
+      "name": "Decapitated + Septicflesh + Frontside + Damnation",
+      "tour": "Decapitated + Septicflesh + Frontside + Damnation",
+      "date": "2027-03-10",
+      "time": "18:30",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/decapitated-septicflesh-frontside-damnation-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 121,
+      "name": "Palace",
+      "tour": "Palace",
+      "date": "2027-03-11",
+      "time": "20:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/palace-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 122,
+      "name": "Ostatnia Krucjata: Imperator / Deus Mortem / Deamonolith",
+      "tour": "Ostatnia Krucjata: Imperator / Deus Mortem / Deamonolith",
+      "date": "2027-03-12",
+      "time": "19:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/ostatnia-krucjata-imperator-deus-mortem-deamonolith-prox-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 123,
+      "name": "Cult of Luna + Bruit + Youth Code",
+      "tour": "Cult of Luna + Bruit + Youth Code",
+      "date": "2027-03-12",
+      "time": "19:30",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/cult-of-luna/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 124,
+      "name": "Ostatnia Krucjata: Imperator / Deus Mortem / Deamonolith",
+      "tour": "Ostatnia Krucjata: Imperator / Deus Mortem / Deamonolith",
+      "date": "2027-03-13",
+      "time": "19:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/ostatnia-krucjata-imperator-deus-mortem-deamonolith-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 125,
+      "name": "Ostatnia Krucjata: Imperator / Deus Mortem / Deamonolith",
+      "tour": "Ostatnia Krucjata: Imperator / Deus Mortem / Deamonolith",
+      "date": "2027-03-14",
+      "time": "19:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/ostatnia-krucjata-imperator-deus-mortem-deamonolith-2027-2-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
       "id": 86,
       "name": "The Halo Effect",
       "supportActs": [
@@ -1249,6 +1789,86 @@
       ],
       "status": "on_sale",
       "url": "https://progresja.com/en/event/the-halo-effect-lacuna-coil-omnium-gatherum/"
+    },
+    {
+      "id": 126,
+      "name": "Fimiguerrero",
+      "tour": "Fimiguerrero",
+      "date": "2027-03-16",
+      "time": "20:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/fimiguerrero/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 127,
+      "name": "Warhaus",
+      "tour": "Warhaus",
+      "date": "2027-03-18",
+      "time": "20:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/warhaus/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 128,
+      "name": "Jan-rapowanie",
+      "tour": "Jan-rapowanie",
+      "date": "2027-03-19",
+      "time": "19:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/jan-rapowanie-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 129,
+      "name": "Jan-rapowanie",
+      "tour": "Jan-rapowanie",
+      "date": "2027-03-20",
+      "time": "19:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/jan-rapowanie-2027-3/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
     },
     {
       "id": 87,
@@ -1282,6 +1902,26 @@
       "url": "https://progresja.com/en/event/kmfdm/"
     },
     {
+      "id": 130,
+      "name": "Eve",
+      "tour": "Eve",
+      "date": "2027-03-31",
+      "time": "21:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/eve/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
       "id": 89,
       "name": "The Doors Alive",
       "date": "2027-04-02",
@@ -1295,6 +1935,146 @@
       "url": "https://progresja.com/en/event/the-doors-alive/"
     },
     {
+      "id": 101,
+      "name": "Euforia Dźwięku",
+      "tour": "Euforia Dźwięku",
+      "date": "2027-04-03",
+      "time": "20:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "kupbilecik",
+        "seller-refresh"
+      ],
+      "url": "https://www.kupbilecik.pl/pl/event/225596/warszawa/euforia-dzwieku",
+      "organizer": "KupBilecik",
+      "organizerWebsite": "https://www.kupbilecik.pl/szukaj.html?q=Progresja+Warszawa"
+    },
+    {
+      "id": 131,
+      "name": "Paul van Dyk + Bryan Kearney + John O’Callaghan + Marcus Schössow",
+      "tour": "Paul van Dyk + Bryan Kearney + John O’Callaghan + Marcus Schössow",
+      "date": "2027-04-03",
+      "time": "22:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/paul-van-dyk-bryan-kearney-john-ocallaghan-marcus-schossow-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 132,
+      "name": "Bitamina",
+      "tour": "Bitamina",
+      "date": "2027-04-04",
+      "time": "21:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/bitamina-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 133,
+      "name": "Underoath + Saosin + I Promised the World",
+      "tour": "Underoath + Saosin + I Promised the World",
+      "date": "2027-04-06",
+      "time": "20:30",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/underoath-saosin-i-promised-the-world-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 134,
+      "name": "Moonspell + Iotunn + TodoMal",
+      "tour": "Moonspell + Iotunn + TodoMal",
+      "date": "2027-04-07",
+      "time": "20:30",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/moonspell-iotunn-todomal-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 135,
+      "name": "POMME",
+      "tour": "POMME",
+      "date": "2027-04-10",
+      "time": "21:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/pomme-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 102,
+      "name": "Ballady Rockowe przy Świecach: Polskie Legendy",
+      "tour": "Ballady Rockowe przy Świecach: Polskie Legendy",
+      "date": "2027-04-11",
+      "time": "19:30",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "kupbilecik",
+        "seller-refresh"
+      ],
+      "url": "https://www.kupbilecik.pl/pl/event/229844/warszawa/ballady-rockowe-przy-swiecach-polskie-legendy",
+      "organizer": "KupBilecik",
+      "organizerWebsite": "https://www.kupbilecik.pl/szukaj.html?q=Progresja+Warszawa"
+    },
+    {
       "id": 90,
       "name": "Morcheeba",
       "date": "2027-04-13",
@@ -1306,6 +2086,46 @@
       ],
       "status": "on_sale",
       "url": "https://progresja.com/en/event/morcheeba-2/"
+    },
+    {
+      "id": 136,
+      "name": "Mastodon + Monolord",
+      "tour": "Mastodon + Monolord",
+      "date": "2027-04-14",
+      "time": "20:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/mastodon-monolord-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 157,
+      "name": "James Bermingham Sings George Michael",
+      "tour": "James Bermingham Sings George Michael",
+      "date": "2027-04-16",
+      "time": "20:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "ticketmaster",
+        "seller-refresh"
+      ],
+      "url": "https://www.ticketmaster.pl/event/james-bermingham-sings-george-michael-bilety/407258137",
+      "organizer": "Ticketmaster",
+      "organizerWebsite": "https://www.ticketmaster.pl/venue/klub-progresja-warszawa-bilety/pro/101"
     },
     {
       "id": 91,
@@ -1352,6 +2172,66 @@
       "url": "https://progresja.com/en/event/tarja-turunen/"
     },
     {
+      "id": 137,
+      "name": "The Cat Empire + Little Quirks",
+      "tour": "The Cat Empire + Little Quirks",
+      "date": "2027-04-29",
+      "time": "21:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/the-cat-empire-little-quirks-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 138,
+      "name": "James Marriott",
+      "tour": "James Marriott",
+      "date": "2027-05-07",
+      "time": "21:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/james-marriott-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 139,
+      "name": "Noga Erez",
+      "tour": "Noga Erez",
+      "date": "2027-05-10",
+      "time": "21:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/noga-erez-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
       "id": 94,
       "name": "Tangerine Dream",
       "date": "2027-05-14",
@@ -1363,6 +2243,266 @@
       ],
       "status": "on_sale",
       "url": "https://progresja.com/en/event/tangerine-dream-2/"
+    },
+    {
+      "id": 140,
+      "name": "Ezhel",
+      "tour": "Ezhel",
+      "date": "2027-05-22",
+      "time": "20:30",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/ezhel-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 141,
+      "name": "Wønder: Games X Anime Show",
+      "tour": "Wønder: Games X Anime Show",
+      "date": "2027-05-23",
+      "time": "20:30",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/wonder-games-x-anime-show/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 142,
+      "name": "Leon Bridges",
+      "tour": "Leon Bridges",
+      "date": "2027-05-31",
+      "time": "20:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/leon-bridges-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 143,
+      "name": "Sleeping With Sirens + Novelists + Sace6 + Shyeye",
+      "tour": "Sleeping With Sirens + Novelists + Sace6 + Shyeye",
+      "date": "2027-06-02",
+      "time": "21:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/sleeping-with-sirens-novelists-sace6-shyeye-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 144,
+      "name": "The Orchestra",
+      "tour": "The Orchestra",
+      "date": "2027-06-03",
+      "time": "21:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/the-orchestra-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 145,
+      "name": "Slash feat. Myles Kennedy & The Conspirators",
+      "tour": "Slash feat. Myles Kennedy & The Conspirators",
+      "date": "2027-06-09",
+      "time": "20:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/slash-feat-myles-kennedy-the-conspirators-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 146,
+      "name": "Take That",
+      "tour": "Take That",
+      "date": "2027-06-13",
+      "time": "21:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/take-that/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 147,
+      "name": "Kansas",
+      "tour": "Kansas",
+      "date": "2027-06-15",
+      "time": "20:30",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/kansas-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 148,
+      "name": "Summer Punch Festival",
+      "tour": "Summer Punch Festival",
+      "date": "2027-06-17",
+      "time": "02:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/summer-punch-festival-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 149,
+      "name": "Neurosis",
+      "tour": "Neurosis",
+      "date": "2027-06-27",
+      "time": "20:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/neurosis-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 150,
+      "name": "The Cult",
+      "tour": "The Cult",
+      "date": "2027-08-11",
+      "time": "21:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/the-cult-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 151,
+      "name": "Tokio Hotel",
+      "tour": "Tokio Hotel",
+      "date": "2027-08-19",
+      "time": "20:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/tokio-hotel-27/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
+    },
+    {
+      "id": 152,
+      "name": "The Kolors",
+      "tour": "The Kolors",
+      "date": "2027-10-16",
+      "time": "21:00",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/the-kolors-2027/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
     },
     {
       "id": 95,
@@ -1377,6 +2517,26 @@
       "status": "on_sale",
       "tags": [],
       "url": "https://progresja.com/en/event/diary-of-dreams-27/"
+    },
+    {
+      "id": 153,
+      "name": "Oskar Cyms",
+      "tour": "Oskar Cyms",
+      "date": "2027-12-04",
+      "time": "19:30",
+      "venue": "Progresja – Main Stage",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "progresja-site",
+        "venue-site"
+      ],
+      "url": "https://progresja.com/en/event/oskar-cyms-2026/",
+      "organizer": "Progresja",
+      "organizerWebsite": "https://progresja.com/"
     }
   ],
   "metadata": {

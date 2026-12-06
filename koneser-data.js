@@ -36,9 +36,17 @@
       "date": "2026-08-27",
       "time": "19:00",
       "venue": "Plac Konesera – Scena Plenerowa",
-      "genre": ["Classical", "Chopin"],
+      "genre": [
+        "Classical",
+        "Chopin"
+      ],
       "status": "on_sale",
-      "tags": ["classical", "outdoor", "free-entry", "chopin"],
+      "tags": [
+        "classical",
+        "outdoor",
+        "free-entry",
+        "chopin"
+      ],
       "url": "https://koneser.eu/wydarzenia/",
       "organizer": "Centrum Praskie Koneser",
       "organizerWebsite": "https://koneser.eu"
@@ -50,9 +58,18 @@
       "date": "2026-09-04",
       "time": "12:00",
       "venue": "Butelkownia / Ośrodek Kultury Koneser",
-      "genre": ["Street Art", "Hip-Hop", "Electronic"],
+      "genre": [
+        "Street Art",
+        "Hip-Hop",
+        "Electronic"
+      ],
       "status": "on_sale",
-      "tags": ["art", "festival", "exhibition", "urban"],
+      "tags": [
+        "art",
+        "festival",
+        "exhibition",
+        "urban"
+      ],
       "url": "https://koneser.eu/wydarzenia/",
       "organizer": "Urban Art Area",
       "organizerWebsite": "https://koneser.eu"
@@ -64,9 +81,16 @@
       "date": "2026-10-30",
       "time": "19:00",
       "venue": "Butelkownia / Ośrodek Kultury Koneser",
-      "genre": ["Theatre", "Interactive"],
+      "genre": [
+        "Theatre",
+        "Interactive"
+      ],
       "status": "on_sale",
-      "tags": ["theatre", "food", "entertainment"],
+      "tags": [
+        "theatre",
+        "food",
+        "entertainment"
+      ],
       "url": "https://feverup.com/pl/warszawa/venue/centrum-praskie-koneser",
       "organizer": "Fever / Centrum Praskie Koneser",
       "organizerWebsite": "https://feverup.com"
@@ -78,9 +102,17 @@
       "date": "2026-11-14",
       "time": "11:00",
       "venue": "Butelkownia / Ośrodek Kultury Koneser",
-      "genre": ["Fair", "Acoustic", "Indie"],
+      "genre": [
+        "Fair",
+        "Acoustic",
+        "Indie"
+      ],
       "status": "on_sale",
-      "tags": ["fair", "design", "acoustic"],
+      "tags": [
+        "fair",
+        "design",
+        "acoustic"
+      ],
       "url": "https://koneser.eu/wydarzenia/",
       "organizer": "Centrum Praskie Koneser",
       "organizerWebsite": "https://koneser.eu"
@@ -92,12 +124,60 @@
       "date": "2026-12-04",
       "time": "19:30",
       "venue": "Muzeum Polskiej Wódki – Sala Kinowa/Bar",
-      "genre": ["Jazz", "Tasting Event"],
+      "genre": [
+        "Jazz",
+        "Tasting Event"
+      ],
       "status": "on_sale",
-      "tags": ["jazz", "vodka-museum", "culture", "polish"],
+      "tags": [
+        "jazz",
+        "vodka-museum",
+        "culture",
+        "polish"
+      ],
       "url": "https://muzeumpolskiejwodki.pl",
       "organizer": "Muzeum Polskiej Wódki",
       "organizerWebsite": "https://muzeumpolskiejwodki.pl"
+    },
+    {
+      "id": 6,
+      "name": "Jacek Brzeszczyński Jazz Christmass - Koneser",
+      "tour": "Jacek Brzeszczyński Jazz Christmass - Koneser",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "venue": "Centrum Praskie Koneser",
+      "genre": [
+        "Live",
+        "Jazz"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "koneser-site",
+        "venue-site"
+      ],
+      "url": "https://koneser.eu/wydarzenia/jacek-brzeszczynski-jazz-christmass/",
+      "organizer": "Koneser",
+      "organizerWebsite": "https://koneser.eu/"
+    },
+    {
+      "id": 7,
+      "name": "BEAT THE NIGHT | DJ Teacher - Koneser",
+      "tour": "BEAT THE NIGHT | DJ Teacher - Koneser",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "venue": "Centrum Praskie Koneser",
+      "genre": [
+        "Live",
+        "Jazz"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "koneser-site",
+        "venue-site"
+      ],
+      "url": "https://koneser.eu/wydarzenia/beat-the-night-7/",
+      "organizer": "Koneser",
+      "organizerWebsite": "https://koneser.eu/"
     }
   ]
 };

@@ -16,7 +16,7 @@ window.PALLADIUM_DATA = {
         "type": "indoor"
       }
     ],
-    "note": "Kalendarz wspólny Palladium/Hybrydy/Proxima: hybrydy.pl/category/events/ (tylko venue Palladium). Karty wydarzeń bez biletów też włączone. eBilet Places refresh 2026-09-09."
+    "note": "Kalendarz wspólny Palladium/Hybrydy/Proxima: hybrydy.pl/category/events/ (tylko venue Palladium). Karty wydarzeń bez biletów też włączone. eBilet Places refresh 2026-12-06."
   },
   "concerts": [
     {
@@ -1302,6 +1302,46 @@ window.PALLADIUM_DATA = {
       "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
+      "id": 91,
+      "name": "K-POP Koncert: Taneczna Mikołajkowa Misja \"Łowcy Gwiazd”",
+      "tour": "K-POP Koncert: Taneczna Mikołajkowa Misja \"Łowcy Gwiazd”",
+      "date": "2026-12-15",
+      "time": "11:00",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "eventim",
+        "eventim-refresh"
+      ],
+      "url": "https://www.eventim.pl/event/k-pop-koncert-taneczna-mikolajkowa-misja-lowcy-gwiazd-palladium-22297661/",
+      "organizer": "Eventim",
+      "organizerWebsite": "https://www.eventim.pl/city/warszawa-243/venue/palladium-21530/"
+    },
+    {
+      "id": 92,
+      "name": "SŁAWEK UNIATOWSKI - „Magic Christmas Jazz Night\"",
+      "tour": "SŁAWEK UNIATOWSKI - „Magic Christmas Jazz Night\"",
+      "date": "2026-12-15",
+      "time": "17:30",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "eventim",
+        "eventim-refresh"
+      ],
+      "url": "https://www.eventim.pl/event/slawek-uniatowski-magic-christmas-jazz-night-palladium-22058366/",
+      "organizer": "Eventim",
+      "organizerWebsite": "https://www.eventim.pl/city/warszawa-243/venue/palladium-21530/"
+    },
+    {
       "id": 66,
       "name": "SŁAWEK UNIATOWSKI – „Magic Christmas Jazz Night”",
       "tour": "SŁAWEK UNIATOWSKI – „Magic Christmas Jazz Night”",
@@ -1413,6 +1453,144 @@ window.PALLADIUM_DATA = {
       "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
+      "id": 79,
+      "name": "Włodi - III dekady z dymem",
+      "tour": "Włodi - III dekady z dymem",
+      "date": "2027-01-16",
+      "time": "20:00",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-palladium",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/wlodi?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-palladium"
+    },
+    {
+      "id": 95,
+      "name": "EDDIE JOBSON’S UK REVISITED, Marc Bonilla, Alex Machacek, Marco Minnemann",
+      "tour": "EDDIE JOBSON’S UK REVISITED, Marc Bonilla, Alex Machacek, Marco Minnemann",
+      "date": "2027-01-19",
+      "time": "20:00",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "eventim",
+        "eventim-refresh"
+      ],
+      "url": "https://www.eventim.pl/event/eddie-jobsons-uk-revisited-marc-bonilla-alex-machacek-marco-minnemann-palladium-22221676/",
+      "organizer": "Eventim",
+      "organizerWebsite": "https://www.eventim.pl/city/warszawa-243/venue/palladium-21530/"
+    },
+    {
+      "id": 96,
+      "name": "SHE WANTS REVENGE",
+      "tour": "SHE WANTS REVENGE",
+      "date": "2027-01-30",
+      "time": "20:00",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "eventim",
+        "eventim-refresh"
+      ],
+      "url": "https://www.eventim.pl/event/she-wants-revenge-palladium-22355984/",
+      "organizer": "Eventim",
+      "organizerWebsite": "https://www.eventim.pl/city/warszawa-243/venue/palladium-21530/"
+    },
+    {
+      "id": 80,
+      "name": "She Wants Revenge",
+      "tour": "She Wants Revenge",
+      "date": "2027-01-31",
+      "time": "20:00",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-palladium",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/she-wants-revenge?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-palladium"
+    },
+    {
+      "id": 97,
+      "name": "SQUIRT - niezapomniane widowisko erotyczne 18+",
+      "tour": "SQUIRT - niezapomniane widowisko erotyczne 18+",
+      "date": "2027-02-01",
+      "time": "20:30",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "eventim",
+        "eventim-refresh"
+      ],
+      "url": "https://www.eventim.pl/event/squirt-niezapomniane-widowisko-erotyczne-18-palladium-22486351/",
+      "organizer": "Eventim",
+      "organizerWebsite": "https://www.eventim.pl/city/warszawa-243/venue/palladium-21530/"
+    },
+    {
+      "id": 98,
+      "name": "IRA ROMANTYCZNIE",
+      "tour": "IRA ROMANTYCZNIE",
+      "date": "2027-02-07",
+      "time": "18:00",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "eventim",
+        "eventim-refresh"
+      ],
+      "url": "https://www.eventim.pl/event/ira-romantycznie-palladium-22487237/",
+      "organizer": "Eventim",
+      "organizerWebsite": "https://www.eventim.pl/city/warszawa-243/venue/palladium-21530/"
+    },
+    {
+      "id": 81,
+      "name": "almost monday",
+      "tour": "almost monday",
+      "date": "2027-02-11",
+      "time": "18:00",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-palladium",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/almost-monday?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-palladium"
+    },
+    {
       "id": 72,
       "name": "Balet Kopciuszek – familijny spektakl baletowy",
       "tour": "Balet Kopciuszek – familijny spektakl baletowy",
@@ -1449,6 +1627,26 @@ window.PALLADIUM_DATA = {
       "organizerWebsite": "https://hybrydy.pl/category/events/"
     },
     {
+      "id": 85,
+      "name": "DUO JATEKOK – Rammstein on the beach",
+      "tour": "DUO JATEKOK – Rammstein on the beach",
+      "date": "2027-03-01",
+      "time": "18:00",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "ticketmaster",
+        "seller-refresh"
+      ],
+      "url": "https://www.ticketmaster.pl/event/duo-jatekok--rammstein-on-the-beach-bilety/1016583590",
+      "organizer": "Ticketmaster",
+      "organizerWebsite": "https://www.ticketmaster.pl/venue/klub-palladium-warszawa-bilety/pall/105"
+    },
+    {
       "id": 78,
       "name": "Emeli Sandé",
       "tour": "Emeli Sandé",
@@ -1464,6 +1662,45 @@ window.PALLADIUM_DATA = {
         "ebilet"
       ],
       "url": "https://www.ebilet.pl/muzyka/pop/emeli-sande",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-palladium"
+    },
+    {
+      "id": 86,
+      "name": "Acid Arab",
+      "tour": "Acid Arab",
+      "date": "2027-03-05",
+      "time": "18:00",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "ticketmaster",
+        "seller-refresh"
+      ],
+      "url": "https://www.ticketmaster.pl/event/acid-arab-bilety/1866494007",
+      "organizer": "Ticketmaster",
+      "organizerWebsite": "https://www.ticketmaster.pl/venue/klub-palladium-warszawa-bilety/pall/105"
+    },
+    {
+      "id": 82,
+      "name": "Jary - Oddział Zamknięty, Kobranocka",
+      "tour": "Jary - Oddział Zamknięty, Kobranocka",
+      "date": "2027-03-12",
+      "time": "19:00",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-palladium",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/jary-oddzial?city=Warszawa",
       "organizer": "eBilet",
       "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-palladium"
     },
@@ -1485,6 +1722,144 @@ window.PALLADIUM_DATA = {
       "url": "https://palladium.pl/2026/05/son-lux/",
       "organizer": "Fundacja Universitatis Varsoviensis",
       "organizerWebsite": "https://hybrydy.pl/category/events/"
+    },
+    {
+      "id": 83,
+      "name": "Blanco White",
+      "tour": "Blanco White",
+      "date": "2027-03-27",
+      "time": "18:00",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-palladium",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/blanco-white?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-palladium"
+    },
+    {
+      "id": 87,
+      "name": "The Pineapple Thief: Far and Wide - European Tour 2027",
+      "tour": "The Pineapple Thief: Far and Wide - European Tour 2027",
+      "date": "2027-04-07",
+      "time": "18:00",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "ticketmaster",
+        "seller-refresh"
+      ],
+      "url": "https://www.ticketmaster.pl/event/the-pineapple-thief-far-and-wide-european-tour-2027-bilety/219381319",
+      "organizer": "Ticketmaster",
+      "organizerWebsite": "https://www.ticketmaster.pl/venue/klub-palladium-warszawa-bilety/pall/105"
+    },
+    {
+      "id": 88,
+      "name": "Lor - Lowlight 2027",
+      "tour": "Lor - Lowlight 2027",
+      "date": "2027-04-08",
+      "time": "18:00",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "ticketmaster",
+        "seller-refresh"
+      ],
+      "url": "https://www.ticketmaster.pl/event/lor-lowlight-2027-bilety/1355109528",
+      "organizer": "Ticketmaster",
+      "organizerWebsite": "https://www.ticketmaster.pl/venue/klub-palladium-warszawa-bilety/pall/105"
+    },
+    {
+      "id": 99,
+      "name": "Zalia Tylko kochaj mnie",
+      "tour": "Zalia Tylko kochaj mnie",
+      "date": "2027-04-28",
+      "time": "20:00",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "eventim",
+        "eventim-refresh"
+      ],
+      "url": "https://www.eventim.pl/artist/zalia/",
+      "organizer": "Eventim",
+      "organizerWebsite": "https://www.eventim.pl/city/warszawa-243/koncerty-62/"
+    },
+    {
+      "id": 89,
+      "name": "José González",
+      "tour": "José González",
+      "date": "2027-05-21",
+      "time": "18:00",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "ticketmaster",
+        "seller-refresh"
+      ],
+      "url": "https://www.ticketmaster.pl/event/jose-gonzalez-bilety/1984559723",
+      "organizer": "Ticketmaster",
+      "organizerWebsite": "https://www.ticketmaster.pl/venue/klub-palladium-warszawa-bilety/pall/105"
+    },
+    {
+      "id": 90,
+      "name": "Aries Spears: Euro Trip",
+      "tour": "Aries Spears: Euro Trip",
+      "date": "2027-05-26",
+      "time": "18:00",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "ticketmaster",
+        "seller-refresh"
+      ],
+      "url": "https://www.ticketmaster.pl/event/aries-spears-euro-trip-bilety/380301691",
+      "organizer": "Ticketmaster",
+      "organizerWebsite": "https://www.ticketmaster.pl/venue/klub-palladium-warszawa-bilety/pall/105"
+    },
+    {
+      "id": 84,
+      "name": "Mass of the Fermenting Dregs",
+      "tour": "Mass of the Fermenting Dregs",
+      "date": "2027-10-02",
+      "time": "20:00",
+      "venue": "Klub Palladium",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-palladium",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/mass-of-the-fermenting-dregs?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-palladium"
     }
   ]
 };

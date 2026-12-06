@@ -16,7 +16,7 @@
         "type": "outdoor"
       }
     ],
-    "note": "Stadion PGE Narodowy. Kalendarz: pgenarodowy.pl + eBilet Places (pge-narodowy). Usunięto zmyślone The Weeknd i martwy URL /nasze-wydarzenia/kalendarium."
+    "note": "Stadion PGE Narodowy. Kalendarz: pgenarodowy.pl + eBilet Places refresh 2026-12-06. Usunięto zmyślone The Weeknd i martwy URL /nasze-wydarzenia/kalendarium."
   },
   "concerts": [
     {
@@ -97,6 +97,26 @@
       "organizerWebsite": "https://www.pgenarodowy.pl/wydarzenia/kalendarium-wydarzen"
     },
     {
+      "id": 6,
+      "name": "2027 PZM FIM Speedway Grand Prix of Poland - Warsaw",
+      "tour": "2027 PZM FIM Speedway Grand Prix of Poland - Warsaw",
+      "date": "2027-05-15",
+      "time": "18:45",
+      "venue": "PGE Narodowy",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "pge-narodowy",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/sport/sporty-motorowe/speedway-grand-prix?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/pge-narodowy"
+    },
+    {
       "id": 5,
       "name": "Karol G",
       "tour": "Karol G",
@@ -115,6 +135,65 @@
       "url": "https://www.ebilet.pl/muzyka/pop/karol-g",
       "organizer": "Live Nation",
       "organizerWebsite": "https://www.pgenarodowy.pl/wydarzenia/kalendarium-wydarzen"
+    },
+    {
+      "id": 7,
+      "name": "BEDOES 2115 - ORLEN NARODOWY",
+      "tour": "BEDOES 2115 - ORLEN NARODOWY",
+      "date": "2027-08-28",
+      "time": "19:00",
+      "venue": "PGE Narodowy",
+      "genre": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "pge-narodowy",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/bedoes2115?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/pge-narodowy"
+    },
+    {
+      "id": 8,
+      "name": "Red Bull Drift Masters Grand Finale 2027, Poland",
+      "tour": "Red Bull Drift Masters Grand Finale 2027, Poland",
+      "date": "2027-09-10",
+      "time": "15:00",
+      "venue": "PGE Narodowy",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "pge-narodowy",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/sport/sporty-motorowe/drift-masters?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/pge-narodowy"
+    },
+    {
+      "id": 9,
+      "name": "Roztańczony 2027",
+      "tour": "Roztańczony 2027",
+      "date": "2027-10-16",
+      "time": "18:00",
+      "venue": "PGE Narodowy",
+      "genre": [
+        "Festival"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "pge-narodowy",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/festiwale/roztanczony-narodowy?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/pge-narodowy"
     }
   ]
 }

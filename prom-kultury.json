@@ -239,6 +239,26 @@
       "url": "https://promkultury.pl/wydarzenie/jazz-dla-dzieci-quartet-feat-michal-zaborski/",
       "organizer": "Prom Kultury Saska Kępa",
       "organizerWebsite": "https://promkultury.pl/"
+    },
+    {
+      "id": 12,
+      "name": "Twoja wina",
+      "tour": "Twoja wina",
+      "date": "2026-12-12",
+      "time": "19:00",
+      "venue": "Prom Kultury Saska Kępa – Sala Widowiskowa",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "kupbilecik",
+        "seller-refresh"
+      ],
+      "url": "https://www.kupbilecik.pl/pl/event/228062/warszawa/twoja-wina",
+      "organizer": "KupBilecik",
+      "organizerWebsite": "https://www.kupbilecik.pl/szukaj.html?q=PROM+Kultury+Saska"
     }
   ]
 }

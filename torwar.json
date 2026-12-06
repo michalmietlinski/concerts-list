@@ -16,7 +16,7 @@
         "type": "indoor"
       }
     ],
-    "note": "Hala widowiskowo-sportowa COS Torwar. Kalendarz: torwar.cos.pl + eBilet Places refresh 2026-09-09. Torwar II (lodowisko) wyłączone z filtra."
+    "note": "Hala widowiskowo-sportowa COS Torwar. Kalendarz: torwar.cos.pl + eBilet Places refresh 2026-12-06. Torwar II (lodowisko) wyłączone z filtra."
   },
   "concerts": [
     {
@@ -629,6 +629,66 @@
       "organizerWebsite": "https://torwar.cos.pl/"
     },
     {
+      "id": 57,
+      "name": "PINK PARTY: PUDELEK 20 LAT",
+      "tour": "PINK PARTY: PUDELEK 20 LAT",
+      "date": "2026-12-08",
+      "time": "20:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "eventim",
+        "eventim-refresh"
+      ],
+      "url": "https://www.eventim.pl/event/pink-party-pudelek-20-lat-cos-torwar-21748245/",
+      "organizer": "Eventim",
+      "organizerWebsite": "https://www.eventim.pl/city/warszawa-243/venue/cos-torwar-18799/"
+    },
+    {
+      "id": 58,
+      "name": "Ostatnia trasa GENZIE - 404 TOUR",
+      "tour": "Ostatnia trasa GENZIE - 404 TOUR",
+      "date": "2026-12-11",
+      "time": "13:15",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "eventim",
+        "eventim-refresh"
+      ],
+      "url": "https://www.eventim.pl/event/ostatnia-trasa-genzie-404-tour-cos-torwar-22091554/",
+      "organizer": "Eventim",
+      "organizerWebsite": "https://www.eventim.pl/city/warszawa-243/venue/cos-torwar-18799/"
+    },
+    {
+      "id": 59,
+      "name": "Ostatnia trasa GENZIE - 404 TOUR",
+      "tour": "Ostatnia trasa GENZIE - 404 TOUR",
+      "date": "2026-12-11",
+      "time": "19:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "eventim",
+        "eventim-refresh"
+      ],
+      "url": "https://www.eventim.pl/event/ostatnia-trasa-genzie-404-tour-cos-torwar-22047220/",
+      "organizer": "Eventim",
+      "organizerWebsite": "https://www.eventim.pl/city/warszawa-243/venue/cos-torwar-18799/"
+    },
+    {
       "id": 30,
       "name": "Magic Christmas Concert 2026",
       "tour": "Magic Christmas Concert",
@@ -650,6 +710,26 @@
       "organizerWebsite": "https://torwar.cos.pl/"
     },
     {
+      "id": 61,
+      "name": "LORD OF THE DANCE - 30th Anniversary Tour",
+      "tour": "LORD OF THE DANCE - 30th Anniversary Tour",
+      "date": "2026-12-16",
+      "time": "14:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "eventim",
+        "eventim-refresh"
+      ],
+      "url": "https://www.eventim.pl/event/lord-of-the-dance-30th-anniversary-tour-cos-torwar-21687074/",
+      "organizer": "Eventim",
+      "organizerWebsite": "https://www.eventim.pl/city/warszawa-243/venue/cos-torwar-18799/"
+    },
+    {
       "id": 31,
       "name": "Lord of the Dance",
       "tour": "30th Anniversary Tour",
@@ -669,6 +749,536 @@
       "url": "https://www.ebilet.pl/miejsce/torwar",
       "organizer": "eBilet / COS Torwar",
       "organizerWebsite": "https://torwar.cos.pl/"
+    },
+    {
+      "id": 62,
+      "name": "Kuba Badach: Jazzy Christmas",
+      "tour": "Kuba Badach: Jazzy Christmas",
+      "date": "2026-12-18",
+      "time": "20:30",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "eventim",
+        "eventim-refresh"
+      ],
+      "url": "https://www.eventim.pl/event/kuba-badach-jazzy-christmas-cos-torwar-21355130/",
+      "organizer": "Eventim",
+      "organizerWebsite": "https://www.eventim.pl/city/warszawa-243/venue/cos-torwar-18799/"
+    },
+    {
+      "id": 33,
+      "name": "Zadzwońcie po milicję",
+      "tour": "Zadzwońcie po milicję",
+      "date": "2027-01-09",
+      "time": "18:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/zadzwoncie-po-milicje?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/torwar"
+    },
+    {
+      "id": 54,
+      "name": "Olka Szczęśniak",
+      "tour": "Olka Szczęśniak",
+      "date": "2027-01-13",
+      "time": "19:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "kupbilecik",
+        "seller-refresh"
+      ],
+      "url": "https://www.kupbilecik.pl/pl/event/202208/warszawa/olka-szczesniak",
+      "organizer": "KupBilecik",
+      "organizerWebsite": "https://www.kupbilecik.pl/szukaj.html?q=Torwar"
+    },
+    {
+      "id": 34,
+      "name": "Igo na hali",
+      "tour": "Igo na hali",
+      "date": "2027-01-14",
+      "time": "20:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/igo?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/torwar"
+    },
+    {
+      "id": 35,
+      "name": "Paluch O MÓJ BORZE 3.0",
+      "tour": "Paluch O MÓJ BORZE 3.0",
+      "date": "2027-01-23",
+      "time": "20:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/paluch?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/torwar"
+    },
+    {
+      "id": 63,
+      "name": "Góralskie kolędowanie z Małą Armią Janosika",
+      "tour": "Góralskie kolędowanie z Małą Armią Janosika",
+      "date": "2027-01-24",
+      "time": "16:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "eventim",
+        "eventim-refresh"
+      ],
+      "url": "https://www.eventim.pl/event/mala-armia-janosika-goralskie-koledowanie-z-mala-armia-janosika-cos-torwar-22083376/",
+      "organizer": "Eventim",
+      "organizerWebsite": "https://www.eventim.pl/city/warszawa-243/venue/cos-torwar-18799/"
+    },
+    {
+      "id": 48,
+      "name": "wane",
+      "tour": "wane",
+      "date": "2027-01-30",
+      "time": "18:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "ticketmaster",
+        "seller-refresh"
+      ],
+      "url": "https://www.ticketmaster.pl/event/wane-bilety/1833226897",
+      "organizer": "Ticketmaster",
+      "organizerWebsite": "https://www.ticketmaster.pl/venue/cos-torwar-warszawa-bilety/to1/101"
+    },
+    {
+      "id": 36,
+      "name": "Hollywood Undead",
+      "tour": "Hollywood Undead",
+      "date": "2027-02-08",
+      "time": "18:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Metal",
+        "Hard Heavy"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hard-heavy/hollywood-undead?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/torwar"
+    },
+    {
+      "id": 37,
+      "name": "John Summit",
+      "tour": "John Summit",
+      "date": "2027-02-11",
+      "time": "18:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Electronic"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/elektro-techno/john-summit?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/torwar"
+    },
+    {
+      "id": 38,
+      "name": "Everybody Knows Leonard Cohen",
+      "tour": "Everybody Knows Leonard Cohen",
+      "date": "2027-02-15",
+      "time": "20:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Live"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pozostale/everybody-knows-leonard-cohen?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/torwar"
+    },
+    {
+      "id": 39,
+      "name": "Beata x KAMP!",
+      "tour": "Beata x KAMP!",
+      "date": "2027-02-19",
+      "time": "20:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/beata-x-kamp?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/torwar"
+    },
+    {
+      "id": 40,
+      "name": "Trasa Legend Polskiego Rocka",
+      "tour": "Trasa Legend Polskiego Rocka",
+      "date": "2027-02-20",
+      "time": "18:30",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/legendy-polskiego-rocka?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/torwar"
+    },
+    {
+      "id": 41,
+      "name": "Golec uOrkiestra",
+      "tour": "Golec uOrkiestra",
+      "date": "2027-02-27",
+      "time": "19:30",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/golec-uorkiestra?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/torwar"
+    },
+    {
+      "id": 42,
+      "name": "Piotr Rubik - Psałterz Wrześniowy - Jubileusz 20 lat",
+      "tour": "Piotr Rubik - Psałterz Wrześniowy - Jubileusz 20 lat",
+      "date": "2027-03-04",
+      "time": "20:30",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/klasyka/koncert/piotr-rubik?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/torwar"
+    },
+    {
+      "id": 43,
+      "name": "Festiwal I Love Italia: Al Bano oraz Ricchi e Poveri",
+      "tour": "Festiwal I Love Italia: Al Bano oraz Ricchi e Poveri",
+      "date": "2027-03-06",
+      "time": "19:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/i-love-italia?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/torwar"
+    },
+    {
+      "id": 64,
+      "name": "Tede Forever Rap Live",
+      "tour": "Tede Forever Rap Live",
+      "date": "2027-03-07",
+      "time": "18:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "eventim",
+        "eventim-refresh"
+      ],
+      "url": "https://www.eventim.pl/event/tede-forever-rap-live-cos-torwar-22230564/",
+      "organizer": "Eventim",
+      "organizerWebsite": "https://www.eventim.pl/city/warszawa-243/venue/cos-torwar-18799/"
+    },
+    {
+      "id": 44,
+      "name": "Palaye Royale",
+      "tour": "Palaye Royale",
+      "date": "2027-03-09",
+      "time": "20:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/palaye-royale?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/torwar"
+    },
+    {
+      "id": 45,
+      "name": "Bonobo - Distance In Static Live Tour",
+      "tour": "Bonobo - Distance In Static Live Tour",
+      "date": "2027-03-10",
+      "time": "20:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Electronic"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/elektro-techno/bonobo",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/torwar"
+    },
+    {
+      "id": 46,
+      "name": "Polska Noc Kabaretowa 2027",
+      "tour": "Polska Noc Kabaretowa 2027",
+      "date": "2027-03-12",
+      "time": "20:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/widowiska/kabarety/polska-noc-kabaretowa-2027",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/torwar"
+    },
+    {
+      "id": 47,
+      "name": "Visual Concert 4",
+      "tour": "Visual Concert 4",
+      "date": "2027-03-13",
+      "time": "18:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "torwar",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/klasyka/muzyka-filmowa/visual-concert",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/torwar"
+    },
+    {
+      "id": 49,
+      "name": "JIMMY CARR: LAUGHS FUNNY",
+      "tour": "JIMMY CARR: LAUGHS FUNNY",
+      "date": "2027-03-18",
+      "time": "19:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "ticketmaster",
+        "seller-refresh"
+      ],
+      "url": "https://www.ticketmaster.pl/event/jimmy-carr-laughs-funny-bilety/891988823",
+      "organizer": "Ticketmaster",
+      "organizerWebsite": "https://www.ticketmaster.pl/venue/cos-torwar-warszawa-bilety/to1/101"
+    },
+    {
+      "id": 50,
+      "name": "KALEO - Way Down We Go Tour",
+      "tour": "KALEO - Way Down We Go Tour",
+      "date": "2027-03-19",
+      "time": "18:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "ticketmaster",
+        "seller-refresh"
+      ],
+      "url": "https://www.ticketmaster.pl/event/kaleo-way-down-we-go-tour-bilety/618161993",
+      "organizer": "Ticketmaster",
+      "organizerWebsite": "https://www.ticketmaster.pl/venue/cos-torwar-warszawa-bilety/to1/101"
+    },
+    {
+      "id": 56,
+      "name": "ELECTRO SYMPHONY: ORCHESTRA DANCE PARTY",
+      "tour": "ELECTRO SYMPHONY: ORCHESTRA DANCE PARTY",
+      "date": "2027-04-09",
+      "time": "20:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "biletomat",
+        "seller-refresh"
+      ],
+      "url": "https://biletomat.pl/wydarzenia/electro-symphony-orchestra-dance-party-33236?locationId=ea3ede04-35b6-4a2c-8e6f-11ca9256d7d3&eventId=353461",
+      "organizer": "Biletomat",
+      "organizerWebsite": "https://biletomat.pl/wydarzenia/w/warszawa/w/cos-torwar"
+    },
+    {
+      "id": 55,
+      "name": "Stand-up: Daniel Midas",
+      "tour": "Stand-up: Daniel Midas",
+      "date": "2027-05-23",
+      "time": "19:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "kupbilecik",
+        "seller-refresh"
+      ],
+      "url": "https://www.kupbilecik.pl/pl/event/206354/warszawa/stand-up-daniel-midas",
+      "organizer": "KupBilecik",
+      "organizerWebsite": "https://www.kupbilecik.pl/szukaj.html?q=Torwar"
+    },
+    {
+      "id": 51,
+      "name": "Roger Waters Presents Legacy",
+      "tour": "Roger Waters Presents Legacy",
+      "date": "2027-05-30",
+      "time": "18:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "ticketmaster",
+        "seller-refresh"
+      ],
+      "url": "https://www.ticketmaster.pl/event/roger-waters-presents-legacy-bilety/266002788",
+      "organizer": "Ticketmaster",
+      "organizerWebsite": "https://www.ticketmaster.pl/venue/cos-torwar-warszawa-bilety/to1/101"
+    },
+    {
+      "id": 52,
+      "name": "MESHUGGAH: THE FORTY-YEAR ANOMALY w/ Periphery & Vildhjarta",
+      "tour": "MESHUGGAH: THE FORTY-YEAR ANOMALY w/ Periphery & Vildhjarta",
+      "date": "2027-10-10",
+      "time": "18:00",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "ticketmaster",
+        "seller-refresh"
+      ],
+      "url": "https://www.ticketmaster.pl/event/meshuggah-the-forty-year-anomaly-w-periphery--vildhjarta-bilety/325258569",
+      "organizer": "Ticketmaster",
+      "organizerWebsite": "https://www.ticketmaster.pl/venue/cos-torwar-warszawa-bilety/to1/101"
+    },
+    {
+      "id": 53,
+      "name": "SOBEL | SEKSMISJA TRASA KONCERTOWA 2027",
+      "tour": "SOBEL | SEKSMISJA TRASA KONCERTOWA 2027",
+      "date": "2027-12-06",
+      "time": "20:22",
+      "venue": "Hala COS Torwar",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "ticketmaster",
+        "seller-refresh"
+      ],
+      "url": "https://www.ticketmaster.pl/event/sobel-%7C-seksmisja-trasa-koncertowa-2027-bilety/2025730800",
+      "organizer": "Ticketmaster",
+      "organizerWebsite": "https://www.ticketmaster.pl/venue/cos-torwar-warszawa-bilety/to1/101"
     }
   ]
 }

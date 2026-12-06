@@ -16,7 +16,7 @@ window.CHMURY_DATA = {
         "type": "indoor"
       }
     ],
-    "note": "Klubokawiarnia na podwórku 11 Listopada 22 (obok Hydrozagadki). Kalendarz: biletomat.pl + eBilet Places refresh 2026-09-09. Usunięto zmyślone wpisy i martwy fource.pl/bratty."
+    "note": "Klubokawiarnia na podwórku 11 Listopada 22 (obok Hydrozagadki). Kalendarz: biletomat.pl + eBilet Places refresh 2026-12-06. Usunięto zmyślone wpisy i martwy fource.pl/bratty."
   },
   "concerts": [
     {
@@ -240,6 +240,25 @@ window.CHMURY_DATA = {
       "organizerWebsite": "https://www.klubhydrozagadka.com/chmury/"
     },
     {
+      "id": 13,
+      "name": "Lauren Sanderson",
+      "tour": "Lauren Sanderson",
+      "date": "2027-02-14",
+      "time": "19:30",
+      "venue": "Chmury",
+      "genre": [
+        "Pop"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "chmury",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/pop/lauren-sanderson?city=Warszawa",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/chmury"
+    },
+    {
       "id": 12,
       "name": "Moyka",
       "tour": "Moyka",
@@ -255,6 +274,45 @@ window.CHMURY_DATA = {
         "ebilet"
       ],
       "url": "https://www.ebilet.pl/muzyka/pop/moyka",
+      "organizer": "eBilet",
+      "organizerWebsite": "https://www.ebilet.pl/miejsce/chmury"
+    },
+    {
+      "id": 15,
+      "name": "Sad Smiles",
+      "tour": "Sad Smiles",
+      "date": "2027-03-13",
+      "time": "19:00",
+      "venue": "Chmury",
+      "genre": [
+        "Live",
+        "Concert"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "kupbilecik",
+        "seller-refresh"
+      ],
+      "url": "https://www.kupbilecik.pl/pl/event/223924/warszawa/sad-smiles",
+      "organizer": "KupBilecik",
+      "organizerWebsite": "https://www.kupbilecik.pl/szukaj.html?q=Chmury"
+    },
+    {
+      "id": 14,
+      "name": "Hex Girlfriend",
+      "tour": "Hex Girlfriend",
+      "date": "2027-03-18",
+      "time": "20:00",
+      "venue": "Chmury",
+      "genre": [
+        "Rock"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "chmury",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/rock/hex-girlfriend?city=Warszawa",
       "organizer": "eBilet",
       "organizerWebsite": "https://www.ebilet.pl/miejsce/chmury"
     }

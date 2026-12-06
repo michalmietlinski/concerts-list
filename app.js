@@ -54,7 +54,10 @@ const VENUE_CODES = {
     'Soho Factory': '40',
     'Kino Iluzjon – Filmoteka Narodowa': '41',
     'Muzeum Historii Żydów Polskich POLIN': '42',
-    'LOT Kino Letnie': '43'
+    'LOT Kino Letnie': '43',
+    'Scena Relax': '44',
+    'Klub Mechanik': '45',
+    'Mechanik': '45'
 };
 
 // Reverse mapping: code to primary venue name (first alias wins)
@@ -388,7 +391,10 @@ function serializeFiltersToURL() {
     if (dateFilter) params.set('date', dateFilter);
     if (dateFrom) params.set('from', dateFrom);
     if (dateTo) params.set('to', dateTo);
-    if (durationFilter) params.set('duration', durationFilter);
+    // singular is the default — omit from URL unless overridden
+    if (durationFilter && durationFilter !== 'singular') {
+        params.set('duration', durationFilter); // all | multi
+    }
     if (currentView !== 'list') params.set('view', currentView);
     
     const newURL = params.toString() ? `${window.location.pathname}?${params.toString()}` : window.location.pathname;
@@ -421,7 +427,14 @@ function deserializeFiltersFromURL() {
         updateGenreDropdown();
     }
     if (statusFilter) document.getElementById('statusFilter').value = statusFilter;
-    if (durationFilter) document.getElementById('durationFilter').value = durationFilter;
+    // Default is singular; URL can override to all or multi (legacy "" = all)
+    if (durationFilter === null) {
+        document.getElementById('durationFilter').value = 'singular';
+    } else if (durationFilter === '' || durationFilter === 'all') {
+        document.getElementById('durationFilter').value = 'all';
+    } else {
+        document.getElementById('durationFilter').value = durationFilter;
+    }
     if (dateFilter) {
         document.getElementById('dateFilter').value = dateFilter;
         if (dateFilter === 'custom') {
@@ -445,7 +458,7 @@ function viewAllEventsOnDate(dateStr) {
     updateVenueDropdown();
     document.getElementById('genreFilter').value = '';
     document.getElementById('statusFilter').value = '';
-    document.getElementById('durationFilter').value = '';
+    document.getElementById('durationFilter').value = 'singular';
     
     // Set date filter to custom
     document.getElementById('dateFilter').value = 'custom';
@@ -658,7 +671,7 @@ function filterByDate(dateStr) {
         renderGenrePills();
         updateGenreDropdown();
         document.getElementById('statusFilter').value = '';
-        document.getElementById('durationFilter').value = '';
+        document.getElementById('durationFilter').value = 'singular';
         
         // Set date filter to custom
         document.getElementById('dateFilter').value = 'custom';
@@ -799,8 +812,10 @@ function updateClearButton() {
     const dateFrom = document.getElementById('dateFrom').value;
     const dateTo = document.getElementById('dateTo').value;
     const durationFilter = document.getElementById('durationFilter').value;
+    // "singular" is the default — don't treat it as an active filter
+    const hasDurationOverride = durationFilter && durationFilter !== 'singular';
     
-    const hasActiveFilters = searchInput || hasVenueFilter || hasGenreFilter || statusFilter || dateFilter || dateFrom || dateTo || durationFilter;
+    const hasActiveFilters = searchInput || hasVenueFilter || hasGenreFilter || statusFilter || dateFilter || dateFrom || dateTo || hasDurationOverride;
     
     const clearBtn = document.getElementById('clearFiltersBtn');
     clearBtn.style.display = hasActiveFilters ? 'block' : 'none';
@@ -816,7 +831,7 @@ function clearAllFilters() {
     renderGenrePills();
     updateGenreDropdown();
     document.getElementById('statusFilter').value = '';
-    document.getElementById('durationFilter').value = '';
+    document.getElementById('durationFilter').value = 'singular';
     document.getElementById('dateFilter').value = '';
     document.getElementById('dateFrom').value = '';
     document.getElementById('dateTo').value = '';
@@ -870,8 +885,10 @@ function applyFilters() {
         // Status filter
         const statusMatch = !statusFilter || concert.status === statusFilter;
 
-        // Duration filter (singular vs multi-day)
-        const durationMatch = !durationFilter ||
+        // Duration filter (singular vs multi-day); "all" / "" = no duration filter
+        const durationMatch =
+            !durationFilter ||
+            durationFilter === 'all' ||
             (durationFilter === 'singular' && !concert.multiDay) ||
             (durationFilter === 'multi' && concert.multiDay);
 
