@@ -220,6 +220,13 @@ async function loadConcertData() {
         datasets.push(window.MECHANIK_DATA);
     }
 
+    for (const data of [
+        window.PARDON_TO_TU_DATA, window.BIG_BOOK_CAFE_DATA, window.BIG_BOOK_CAFE_MDM_DATA,
+        window.KOPERNIK_DATA, window.FABRYKA_NORBLINA_DATA, window.DSH_DATA, window.ZODIAK_DATA, window.BOK_DATA
+    ]) {
+        if (data) datasets.push(data);
+    }
+
     if (window.INNE_WARSZAWA_DATA) {
         console.log('Loaded Inne Warszawa data');
         datasets.push(window.INNE_WARSZAWA_DATA);
@@ -276,6 +283,14 @@ async function loadConcertData() {
         'lot-kino-letnie.json',
         'scena-relax.json',
         'mechanik.json',
+        'pardon-to-tu.json',
+        'big-book-cafe.json',
+        'big-book-cafe-mdm.json',
+        'kopernik.json',
+        'fabryka-norblina.json',
+        'dsh.json',
+        'zodiak.json',
+        'bok.json',
         'inne-warszawa.json'
     ];
     

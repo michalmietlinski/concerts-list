@@ -3,21 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Warsaw Concerts Calendar</title>
+    <title>Warsaw Events · What's on</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     
-    <!-- Leaflet CSS for Map View -->
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
-     crossorigin=""/>
 </head>
 <body>
     <div class="background-gradient"></div>
 
     <main class="container">
+        <div class="masthead">
+            <h1><span data-pl="Warszawa">Warsaw</span> <span data-pl="Wydarzenia">Events</span></h1>
+            <span id="warsawClock"></span>
+            <div class="languages" role="group" aria-label="Język / Language">
+                <button data-lang="pl" lang="pl" aria-label="Polski">PL</button>
+                <button data-lang="en" lang="en" aria-label="English">EN</button>
+            </div>
+        </div>
         <!-- Controls Section -->
         <section class="controls">
             <!-- Basket Mode Indicator -->
@@ -25,69 +29,91 @@
                 <div class="basket-mode-content">
                     <span class="basket-mode-icon">🎫</span>
                     <span class="basket-mode-text">
-                        <strong>Basket Mode:</strong> Showing <span id="basketModeCount">0</span> selected concerts
+                        <strong data-pl="Udostępniony koszyk">Shared basket</strong> · <span id="basketModeCount">0</span>
                     </span>
                 </div>
-                <button id="exitBasketMode" class="basket-mode-exit">
-                    View All Concerts
+                <button id="exitBasketMode" class="basket-mode-exit" data-pl="Wróć do moich wydarzeń">
+                    Back to my events
                 </button>
             </div>
             
             <div class="filters-container">
                 <div class="filters-header">
-                    <button id="clearFiltersBtn" class="clear-filters-btn" style="display: none;">Clear All</button>
+                    <div class="quick-filters" role="group" aria-label="Quick filters" data-pl-aria="Szybkie filtry">
+                        <button data-date-preset="tonight" aria-pressed="false" data-pl="Dziś wieczorem">Tonight</button>
+                        <button data-date-preset="this_weekend" aria-pressed="false" data-pl="Ten weekend">This weekend</button>
+                        <button id="freeOnly" aria-pressed="false" data-pl="Bezpłatne">Free</button>
+                        <button id="newOnly" aria-pressed="false" data-pl="Nowe · 7 dni" hidden>New · 7 days</button>
+                        <button id="myPicks" aria-pressed="false" data-pl="★ Ulubione">★ My picks</button>
+                    </div>
+                    <button id="clearFiltersBtn" class="clear-filters-btn" style="display: none;" data-pl="Wyczyść filtry">Clear filters</button>
                 </div>
+                <p class="filter-hint" id="filterHint" aria-live="polite"></p>
                 
                 <div class="filters">
                     <div class="filter-group filter-search">
-                        <label for="searchInput">🔍 General search</label>
-                        <input type="text" id="searchInput" placeholder="Search artists, genres, venues..." />
+                        <label for="searchInput" data-pl="Szukaj">Search</label>
+                        <input type="search" id="searchInput" placeholder="Events, artists, venues…" />
                     </div>
 
                     <div class="filter-group filter-venues">
-                        <label for="venueFilter">🎪 Venue</label>
-                        <select id="venueFilter" class="venue-select">
-                            <option value="">+ Add venue...</option>
-                        </select>
+                        <label id="venueLabel" for="venueFilter" data-pl="Miejsce">Venue</label>
+                        <div class="venue-picker">
+                            <input type="search" id="venueFilter" role="combobox"
+                                   aria-autocomplete="list" aria-expanded="false" aria-controls="venueOptions"
+                                   autocomplete="off" spellcheck="false" placeholder="Find a venue…" />
+                            <div class="venue-menu" id="venueMenu" hidden>
+                                <div id="venueOptions" role="listbox" aria-labelledby="venueLabel"></div>
+                                <div id="venueEmpty" role="status" hidden data-pl="Nie znaleziono miejsca">No matching venues</div>
+                            </div>
+                        </div>
                         <div id="venuePills" class="venue-pills"></div>
                     </div>
 
                     <div class="filter-group">
-                        <label for="dateFilter">📅 Date Range</label>
+                        <label for="dateFilter" data-pl="Kiedy">When</label>
                         <select id="dateFilter">
-                            <option value="">All Dates</option>
-                            <option value="today">Today</option>
-                            <option value="tomorrow">Tomorrow</option>
-                            <option value="this_weekend">This Weekend</option>
-                            <option value="next_weekend">Next Weekend</option>
-                            <option value="this_week">This Week</option>
-                            <option value="next_week">Next Week</option>
-                            <option value="this_month">This Month</option>
-                            <option value="next_month">Next Month</option>
-                            <option value="custom">Custom Range</option>
+                            <option value="" data-pl="Wszystkie terminy">All Dates</option>
+                            <option value="today" data-pl="Dzisiaj">Today</option>
+                            <option value="tonight" data-pl="Dziś wieczorem">Tonight</option>
+                            <option value="tomorrow" data-pl="Jutro">Tomorrow</option>
+                            <option value="this_weekend" data-pl="Ten weekend">This Weekend</option>
+                            <option value="next_weekend" data-pl="Następny weekend">Next Weekend</option>
+                            <option value="this_week" data-pl="Ten tydzień">This Week</option>
+                            <option value="next_week" data-pl="Następny tydzień">Next Week</option>
+                            <option value="this_month" data-pl="Ten miesiąc">This Month</option>
+                            <option value="next_month" data-pl="Następny miesiąc">Next Month</option>
+                            <option value="custom" data-pl="Wybierz daty">Custom Range</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="typeFilter" data-pl="Rodzaj wydarzenia">Event type</label>
+                        <select id="typeFilter">
+                            <option value="" data-pl="Wszystkie rodzaje">All types</option>
                         </select>
                     </div>
 
                     <div id="customDateRange" class="filter-group custom-date-inputs" style="display: none;">
                         <div class="date-input-wrapper">
-                            <label for="dateFrom">From</label>
+                            <label for="dateFrom" data-pl="Od">From</label>
                             <input type="date" id="dateFrom" />
                         </div>
                         <div class="date-input-wrapper">
-                            <label for="dateTo">To</label>
+                            <label for="dateTo" data-pl="Do">To</label>
                             <input type="date" id="dateTo" />
                         </div>
                     </div>
                 </div>
                 
-                <button id="moreFiltersToggle" class="more-filters-toggle">
-                    <span class="toggle-icon">▼</span> More Filters
+                <button id="moreFiltersToggle" class="more-filters-toggle" aria-expanded="false" aria-controls="moreFiltersSection">
+                    <span class="toggle-icon">▼</span> <span data-pl="Więcej filtrów">More Filters</span>
                 </button>
                 
                 <div id="moreFiltersSection" class="more-filters" style="display: none;">
                     <div class="filters">
                         <div class="filter-group" style="flex: 100%; width: 100%;">
-                            <label>🎵 Genre</label>
+                            <label for="genreFilter" data-pl="Gatunek">Genre</label>
                             <select id="genreFilter" class="genre-select">
                                 <option value="">+ Add genre...</option>
                             </select>
@@ -95,25 +121,31 @@
                         </div>
 
                         <div class="filter-group">
-                            <label for="statusFilter">📊 Status</label>
+                            <label for="statusFilter">Status</label>
                             <select id="statusFilter">
-                                <option value="">All</option>
-                                <option value="on_sale">On Sale</option>
-                                <option value="sold_out">Sold Out</option>
-                                <option value="cancelled">Cancelled</option>
+                                <option value="" data-pl="Wszystkie">All</option>
+                                <option value="on_sale" data-pl="W sprzedaży">On Sale</option>
+                                <option value="sold_out" data-pl="Wyprzedane">Sold Out</option>
+                                <option value="cancelled" data-pl="Odwołane">Cancelled</option>
                             </select>
                         </div>
 
                         <div class="filter-group">
-                            <label for="durationFilter">🗓️ Duration</label>
+                            <label for="durationFilter" data-pl="Czas trwania">Duration</label>
                             <select id="durationFilter">
-                                <option value="singular" selected>Singular events only</option>
-                                <option value="all">All events</option>
-                                <option value="multi">Multi-day events only</option>
+                                <option value="singular" selected data-pl="Pojedyncze wydarzenia">Single events</option>
+                                <option value="all" data-pl="Wszystkie wydarzenia">All events</option>
+                                <option value="multi" data-pl="Tylko wielodniowe">Multi-day events only</option>
                             </select>
                         </div>
                     </div>
+                    <div class="preferences">
+                        <button id="savePicks" disabled data-pl="Zapisz miejsca i gatunki">Save venues &amp; genres</button>
+                        <button id="forgetPicks" hidden data-pl="Usuń ulubione">Forget picks</button>
+                        <span id="picksHint" role="status"></span>
+                    </div>
                 </div>
+                <p id="storageNotice" role="status" hidden data-pl="Brak dostępu do pamięci przeglądarki. Ustawienia znikną po odświeżeniu strony.">Storage unavailable. Your choices will only last until you reload.</p>
             </div>
 
         </section>
@@ -124,22 +156,18 @@
             <div class="view-controls-bar">
                 <!-- Results Count -->
                 <div class="results-overlay">
-                    <p id="resultsCount">Loading concerts...</p>
+                    <p id="resultsCount" role="status">Loading events…</p>
                 </div>
 
                 <!-- View Toggle -->
                 <div class="view-toggle-overlay">
                     <button id="listViewBtn" class="active">
                         <span class="button-icon">📋</span>
-                        <span>List View</span>
+                        <span data-pl="Lista">List</span>
                     </button>
                     <button id="calendarViewBtn">
                         <span class="button-icon">📅</span>
-                        <span>Calendar</span>
-                    </button>
-                    <button id="mapViewBtn">
-                        <span class="button-icon">🗺️</span>
-                        <span>Map</span>
+                        <span data-pl="Kalendarz">Calendar</span>
                     </button>
                 </div>
             </div>
@@ -152,9 +180,9 @@
         <!-- Calendar View -->
         <section id="calendarView" class="calendar-container" style="display: none;">
             <div class="calendar-header">
-                <button id="prevMonth">‹</button>
+                <button id="prevMonth" aria-label="Previous month" data-pl-aria="Poprzedni miesiąc">‹</button>
                 <h2 id="currentMonth"></h2>
-                <button id="nextMonth">›</button>
+                <button id="nextMonth" aria-label="Next month" data-pl-aria="Następny miesiąc">›</button>
             </div>
             <div class="calendar-grid" id="calendarGrid">
                 <!-- Calendar will be inserted here -->
@@ -165,6 +193,7 @@
         </section>
 
         <!-- Map View -->
+        <template id="disabledMap">
         <section id="mapView" class="map-container" style="display: none;">
             <div class="map-controls">
                 <div class="map-date-scroller">
@@ -187,14 +216,18 @@
                 </div>
             </div>
             <div id="map" class="map"></div>
+            <details id="unmapped" hidden>
+                <summary></summary>
+                <div></div>
+            </details>
         </section>
+        </template>
         </div>
     </main>
 
     <footer>
         <div class="container">
-            <p>Data sources: Multiple venues in Warsaw</p>
-            <p>Last updated: <span id="lastUpdated"></span></p>
+            <p data-pl="Czas warszawski · Godziny otwarcia i zasady wstępu sprawdź u organizatora.">Warsaw local time · Check opening hours and entry details with the organizer.</p>
         </div>
     </footer>
 
@@ -203,9 +236,9 @@
         <div class="date-modal-content">
             <h3 id="dateModalTitle">Show events for this date?</h3>
             <div class="date-modal-buttons">
-                <button id="dateModalFilter" class="modal-btn modal-btn-primary">Filter in this window</button>
-                <button id="dateModalNewTab" class="modal-btn modal-btn-secondary">Open in new tab</button>
-                <button id="dateModalCancel" class="modal-btn modal-btn-cancel">Cancel</button>
+                <button id="dateModalFilter" class="modal-btn modal-btn-primary" data-pl="Filtruj w tym oknie">Filter in this window</button>
+                <button id="dateModalNewTab" class="modal-btn modal-btn-secondary" data-pl="Otwórz w nowej karcie">Open in new tab</button>
+                <button id="dateModalCancel" class="modal-btn modal-btn-cancel" data-pl="Anuluj">Cancel</button>
             </div>
         </div>
     </div>
@@ -215,9 +248,9 @@
         <div class="date-modal-content">
             <h3 id="genreModalTitle">Filter by this genre?</h3>
             <div class="date-modal-buttons">
-                <button id="genreModalAdd" class="modal-btn modal-btn-primary">Add to current filters</button>
-                <button id="genreModalNewTab" class="modal-btn modal-btn-secondary">Open in new tab</button>
-                <button id="genreModalCancel" class="modal-btn modal-btn-cancel">Cancel</button>
+                <button id="genreModalAdd" class="modal-btn modal-btn-primary" data-pl="Dodaj do filtrów">Add to current filters</button>
+                <button id="genreModalNewTab" class="modal-btn modal-btn-secondary" data-pl="Otwórz w nowej karcie">Open in new tab</button>
+                <button id="genreModalCancel" class="modal-btn modal-btn-cancel" data-pl="Anuluj">Cancel</button>
             </div>
         </div>
     </div>
@@ -228,22 +261,22 @@
             <h3 id="venueModalTitle">Filter by this venue?</h3>
             <div id="venueDetails" class="venue-details">
                 <div class="venue-detail-item">
-                    <span class="venue-detail-label">📍 Address:</span>
+                    <span class="venue-detail-label" data-pl="📍 Adres:">📍 Address:</span>
                     <span id="venueAddress" class="venue-detail-value"></span>
                 </div>
                 <div class="venue-detail-item">
-                    <span class="venue-detail-label">🌐 Website:</span>
+                    <span class="venue-detail-label" data-pl="🌐 Strona:">🌐 Website:</span>
                     <a id="venueWebsite" class="venue-detail-link" target="_blank" rel="noopener noreferrer"></a>
                 </div>
                 <div class="venue-detail-item">
-                    <span class="venue-detail-label">🗺️ Coordinates:</span>
+                    <span class="venue-detail-label" data-pl="🗺️ Współrzędne:">🗺️ Coordinates:</span>
                     <a id="venueCoordinates" class="venue-detail-link" target="_blank" rel="noopener noreferrer"></a>
                 </div>
             </div>
             <div class="date-modal-buttons">
-                <button id="venueModalFilter" class="modal-btn modal-btn-primary">Add to current filters</button>
-                <button id="venueModalNewTab" class="modal-btn modal-btn-secondary">Open in new tab</button>
-                <button id="venueModalCancel" class="modal-btn modal-btn-cancel">Cancel</button>
+                <button id="venueModalFilter" class="modal-btn modal-btn-primary" data-pl="Dodaj do filtrów">Add to current filters</button>
+                <button id="venueModalNewTab" class="modal-btn modal-btn-secondary" data-pl="Otwórz w nowej karcie">Open in new tab</button>
+                <button id="venueModalCancel" class="modal-btn modal-btn-cancel" data-pl="Anuluj">Cancel</button>
             </div>
         </div>
     </div>
@@ -253,10 +286,10 @@
         <div class="basket-header">
             <h4>
                 <span class="basket-icon">🎫</span>
-                <span>My Basket</span>
+                <span id="basketTitle">My basket</span>
                 <span class="basket-count" id="basketCount">0</span>
             </h4>
-            <button id="basketToggle" class="basket-toggle">▼</button>
+            <button id="basketToggle" class="basket-toggle" aria-label="Toggle basket" data-pl-aria="Rozwiń lub zwiń koszyk" aria-expanded="false" aria-controls="basketContent">▼</button>
         </div>
         <div id="basketContent" class="basket-content" style="display: none;">
             <div id="basketItems" class="basket-items">
@@ -264,13 +297,13 @@
             </div>
             <div class="basket-actions">
                 <button id="printBasketBtn" class="basket-action-btn basket-print">
-                    <span>🖨️</span> Print plan
+                    <span>🖨️</span> <span data-pl="Drukuj plan">Print plan</span>
                 </button>
                 <button id="shareBasketBtn" class="basket-action-btn">
-                    <span>📋</span> Copy Share Link
+                    <span>📋</span> <span data-pl="Kopiuj link">Copy Share Link</span>
                 </button>
                 <button id="clearBasketBtn" class="basket-action-btn basket-clear">
-                    <span>🗑️</span> Clear All
+                    <span>🗑️</span> <span data-pl="Wyczyść">Clear All</span>
                 </button>
             </div>
         </div>
@@ -320,15 +353,18 @@
     <script src="lot-kino-letnie-data.js"></script>
     <script src="scena-relax-data.js"></script>
     <script src="mechanik-data.js"></script>
+    <script src="pardon-to-tu-data.js"></script>
+    <script src="big-book-cafe-data.js"></script>
+    <script src="big-book-cafe-mdm-data.js"></script>
+    <script src="kopernik-data.js"></script>
+    <script src="fabryka-norblina-data.js"></script>
+    <script src="dsh-data.js"></script>
+    <script src="zodiak-data.js"></script>
+    <script src="bok-data.js"></script>
     <script src="inne-warszawa-data.js"></script>
     
-    <!-- Leaflet JS for Map View -->
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-     integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
-     crossorigin=""></script>
-    
     <script src="data-loader.js"></script>
+    <script src="language.js"></script>
     <script src="app.js"></script>
-    <script src="map.js"></script>
 </body>
 </html>

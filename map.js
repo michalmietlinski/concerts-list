@@ -1,11 +1,13 @@
 // Map View Module
 let map = null;
 let markers = [];
-let currentMapFilter = 'all';
-let currentMapDate = null; // For specific date scrolling
 
 // Initialize map view
 function initMap() {
+    if (typeof L === 'undefined') {
+        document.getElementById('mapEventCount').textContent = 'Map unavailable. Use List to see all matching events.';
+        return;
+    }
     if (!map) {
         // Center on Warsaw
         map = L.map('map').setView([52.2297, 21.0122], 12);
@@ -17,156 +19,23 @@ function initMap() {
             maxZoom: 19
         }).addTo(map);
         
-        // Setup date preset buttons
+        // One date filter for all views. Map controls update the main selector too.
         document.querySelectorAll('.map-date-preset').forEach(btn => {
-            btn.addEventListener('click', (e) => {
-                const preset = e.target.dataset.preset;
-                currentMapFilter = preset;
-                currentMapDate = null; // Clear specific date when using presets
-                updateMapDateDisplay();
-                updateMapMarkers();
-                
-                // Update active state
-                document.querySelectorAll('.map-date-preset').forEach(b => b.classList.remove('active'));
-                e.target.classList.add('active');
-            });
+            btn.addEventListener('click', () => selectDate(btn.dataset.preset === 'all' ? '' : btn.dataset.preset));
         });
-        
-        // Setup date navigation buttons
-        document.getElementById('mapPrevDate').addEventListener('click', () => {
-            if (currentMapFilter === 'all') {
-                // Switch to today mode when starting to navigate
-                currentMapFilter = 'specific_date';
-                currentMapDate = new Date();
-                currentMapDate.setHours(0, 0, 0, 0);
-            }
-            
-            // Go to previous day
-            if (!currentMapDate) {
-                currentMapDate = new Date();
-                currentMapDate.setHours(0, 0, 0, 0);
-            }
-            currentMapDate.setDate(currentMapDate.getDate() - 1);
-            currentMapFilter = 'specific_date';
-            
-            updateMapDateDisplay();
-            updateMapMarkers();
-            clearPresetSelection();
-        });
-        
-        document.getElementById('mapNextDate').addEventListener('click', () => {
-            if (currentMapFilter === 'all') {
-                // Switch to today mode when starting to navigate
-                currentMapFilter = 'specific_date';
-                currentMapDate = new Date();
-                currentMapDate.setHours(0, 0, 0, 0);
-            }
-            
-            // Go to next day
-            if (!currentMapDate) {
-                currentMapDate = new Date();
-                currentMapDate.setHours(0, 0, 0, 0);
-            }
-            currentMapDate.setDate(currentMapDate.getDate() + 1);
-            currentMapFilter = 'specific_date';
-            
-            updateMapDateDisplay();
-            updateMapMarkers();
-            clearPresetSelection();
-        });
-        
-        // Set default to "All Dates"
-        document.querySelector('[data-preset="all"]').classList.add('active');
+        const move = days => selectDate('custom', formatLocalDate(addLocalDays(parseLocalDate(activeRange.from), days)));
+        document.getElementById('mapPrevDate').addEventListener('click', () => move(-1));
+        document.getElementById('mapNextDate').addEventListener('click', () => move(1));
     }
-    
-    // Update markers when map view is shown
-    updateMapDateDisplay();
+    const date = document.getElementById('dateFilter');
+    document.getElementById('mapPrevDate').disabled = activeRange.from <= clock.date;
+    document.getElementById('mapDateDisplay').textContent = date.value === 'custom'
+        ? [...new Set([activeRange.from, activeRange.to || 'onwards'])].join(' – ')
+        : date.selectedOptions[0]?.textContent || 'All dates';
+    document.querySelectorAll('.map-date-preset').forEach(btn =>
+        btn.classList.toggle('active', btn.dataset.preset === (date.value || 'all')));
+    map.invalidateSize();
     updateMapMarkers();
-    
-    // Refresh map size after a brief delay to ensure proper rendering
-    setTimeout(() => {
-        map.invalidateSize();
-    }, 100);
-}
-
-// Update date display text
-function updateMapDateDisplay() {
-    const displayEl = document.getElementById('mapDateDisplay');
-    
-    if (currentMapFilter === 'specific_date' && currentMapDate) {
-        const options = { weekday: 'short', year: 'numeric', month: 'short', day: 'numeric' };
-        displayEl.textContent = currentMapDate.toLocaleDateString('en-US', options);
-    } else if (currentMapFilter === 'today') {
-        displayEl.textContent = '📅 Today';
-    } else if (currentMapFilter === 'tomorrow') {
-        displayEl.textContent = '📅 Tomorrow';
-    } else if (currentMapFilter === 'this_weekend') {
-        displayEl.textContent = '📅 This Weekend';
-    } else if (currentMapFilter === 'this_week') {
-        displayEl.textContent = '📅 This Week';
-    } else if (currentMapFilter === 'this_month') {
-        displayEl.textContent = '📅 This Month';
-    } else {
-        displayEl.textContent = '📅 All Dates';
-    }
-}
-
-// Clear preset button selection
-function clearPresetSelection() {
-    document.querySelectorAll('.map-date-preset').forEach(b => b.classList.remove('active'));
-}
-
-// Get filtered concerts for map based on date filter
-function getFilteredConcertsForMap() {
-    const today = new Date();
-    today.setHours(0, 0, 0, 0);
-    
-    return filteredConcerts.filter(concert => {
-        const concertDate = new Date(concert.date);
-        concertDate.setHours(0, 0, 0, 0);
-        
-        switch (currentMapFilter) {
-            case 'specific_date':
-                if (!currentMapDate) return true;
-                return concertDate.getTime() === currentMapDate.getTime();
-            
-            case 'today':
-                return concertDate.getTime() === today.getTime();
-
-            case 'tomorrow': {
-                const tomorrow = new Date(today);
-                tomorrow.setDate(tomorrow.getDate() + 1);
-                return concertDate.getTime() === tomorrow.getTime();
-            }
-
-            case 'this_weekend': {
-                if (typeof getThisWeekendRange === 'function') {
-                    const { from, to } = getThisWeekendRange(today);
-                    return concertDate >= from && concertDate <= to;
-                }
-                return true;
-            }
-            
-            case 'this_week': {
-                const weekEnd = new Date(today);
-                weekEnd.setDate(weekEnd.getDate() + 7);
-                return concertDate >= today && concertDate <= weekEnd;
-            }
-            
-            case 'this_month':
-                const monthEnd = new Date(today.getFullYear(), today.getMonth() + 1, 0);
-                return concertDate >= today && concertDate <= monthEnd;
-            
-            case 'next_month':
-                const nextMonthStart = new Date(today.getFullYear(), today.getMonth() + 1, 1);
-                const nextMonthEnd = new Date(today.getFullYear(), today.getMonth() + 2, 0);
-                return concertDate >= nextMonthStart && concertDate <= nextMonthEnd;
-            
-            case 'all':
-            default:
-                return true;
-        }
-    });
 }
 
 // Update map markers
@@ -178,34 +47,35 @@ function updateMapMarkers() {
     markers = [];
     
     // Get concerts to display
-    const mapConcerts = getFilteredConcertsForMap();
+    const unmapped = [];
     
     // Group concerts by venue
     const venueMap = new Map();
     
-    mapConcerts.forEach(concert => {
-        // Find venue data from allVenues
-        const venueData = allVenues.find(v => v.name === concert.venueName);
-        
-        if (venueData && venueData.coordinates) {
-            const venueKey = concert.venueName;
-            
-            if (!venueMap.has(venueKey)) {
-                venueMap.set(venueKey, {
-                    venue: venueData,
-                    concerts: []
-                });
-            }
-            
-            venueMap.get(venueKey).concerts.push(concert);
+    filteredConcerts.forEach(concert => {
+        const name = concert.venueName;
+        const coords = concert.coordinates || allVenues.find(v => v.name === name)?.coordinates;
+        const latitude = Number(coords?.latitude);
+        const longitude = Number(coords?.longitude);
+        if (!latitude || !longitude || Math.abs(latitude) > 90 || Math.abs(longitude) > 180 || name === 'Inne (Warszawa)') {
+            unmapped.push(concert);
+            return;
         }
+        if (!venueMap.has(name)) {
+            venueMap.set(name, {venue: {name, coordinates: {latitude, longitude}}, concerts: []});
+        }
+        venueMap.get(name).concerts.push(concert);
     });
     
     // Update map info
-    const totalEvents = mapConcerts.length;
+    const totalEvents = filteredConcerts.length - unmapped.length;
     const totalVenues = venueMap.size;
     document.getElementById('mapEventCount').textContent = 
-        `${totalEvents} event${totalEvents !== 1 ? 's' : ''} at ${totalVenues} venue${totalVenues !== 1 ? 's' : ''}`;
+        `${totalEvents} mapped · ${totalVenues} venue${totalVenues === 1 ? '' : 's'} · ${unmapped.length} without pins`;
+    const details = document.getElementById('unmapped');
+    details.hidden = !unmapped.length;
+    details.querySelector('summary').textContent = `Events without map coordinates (${unmapped.length})`;
+    details.querySelector('div').innerHTML = unmapped.map(c => createConcertCard(c)).join('');
     
     // Create markers for each venue with events
     venueMap.forEach((data, venueName) => {
@@ -238,7 +108,7 @@ function updateMapMarkers() {
     // Fit map to show all markers if there are any
     if (markers.length > 0) {
         const group = new L.featureGroup(markers);
-        map.fitBounds(group.getBounds().pad(0.1));
+        map.fitBounds(group.getBounds().pad(0.1), { maxZoom: 15 });
     }
 }
 
@@ -249,11 +119,12 @@ function createPopupContent(venue, concerts) {
     const eventsToShow = sortedConcerts.slice(0, maxEventsToShow);
     const remainingCount = concerts.length - maxEventsToShow;
     
-    const venueName = venue.name.replace(/'/g, "\\'");
-    let html = `<div class="map-popup-venue" onclick="filterByVenue('${venueName}'); document.querySelector('.leaflet-popup-close-button').click();" style="cursor: pointer;" title="Click to filter by ${venue.name}">${venue.name}</div>`;
+    const venueName = escapeHtml(venue.name);
+    const showVenue = `data-venue="${venueName}" onclick="filterByVenue(this.dataset.venue); map.closePopup();"`;
+    let html = `<div class="map-popup-venue clickable" ${showVenue}>${venueName}</div>`;
     
     eventsToShow.forEach(concert => {
-        const date = new Date(concert.date);
+        const date = parseLocalDate(concert.ongoing ? concert.endDate : concert.date);
         const formattedDate = date.toLocaleDateString('en-US', { 
             month: 'short', 
             day: 'numeric',
@@ -263,7 +134,7 @@ function createPopupContent(venue, concerts) {
         const genres = Array.isArray(concert.genre) ? concert.genre.join(', ') : concert.genre || '';
         const concertId = getConcertId(concert);
         const isInBasket = basket.has(concertId);
-        const calendarUrl = getGoogleCalendarUrl(concert);
+        const calendarUrl = getGoogleCalendarUrl({ ...concert, date: displayDay(concert) });
         
         html += `
             <div class="map-popup-event">
@@ -273,9 +144,9 @@ function createPopupContent(venue, concerts) {
                        onchange="toggleBasket('${concertId}', this.checked)"
                        title="Add to basket">
                 <div class="map-popup-event-content">
-                    <div class="map-popup-event-name">${concert.name}</div>
-                    <div class="map-popup-event-date">📅 ${formattedDate}</div>
-                    ${genres ? `<div class="map-popup-event-genre">🎵 ${genres}</div>` : ''}
+                    <div class="map-popup-event-name">${escapeHtml(concert.name)}${concert.free ? ' · Free' : ''}</div>
+                    <div class="map-popup-event-date">${concert.ongoing ? 'Until ' : ''}${formattedDate} ${concert.time}</div>
+                    ${genres ? `<div class="map-popup-event-genre">${escapeHtml(genres)}</div>` : ''}
                     <a href="${calendarUrl}" target="_blank" class="map-popup-calendar-btn" onclick="event.stopPropagation();" title="Add to Google Calendar">
                         📅 Add to Calendar
                     </a>
@@ -285,8 +156,7 @@ function createPopupContent(venue, concerts) {
     });
     
     if (remainingCount > 0) {
-        const venueName = venue.name.replace(/'/g, "\\'");
-        html += `<div class="map-popup-more" onclick="filterByVenue('${venueName}'); document.querySelector('.leaflet-popup-close-button').click();" style="cursor: pointer;" title="Click to filter by ${venue.name}">+ ${remainingCount} more event${remainingCount !== 1 ? 's' : ''}</div>`;
+        html += `<div class="map-popup-more clickable" ${showVenue}>+ ${remainingCount} more event${remainingCount !== 1 ? 's' : ''}</div>`;
     }
     
     return html;

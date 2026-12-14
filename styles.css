@@ -5,15 +5,16 @@
 }
 
 :root {
-    --primary-color: #a78bfa;
+    color-scheme: dark;
+    --primary-color: #bca6ff;
     --secondary-color: #c4b5fd;
     --accent-color: #f472b6;
-    --dark-bg: #0f0a1f;
+    --dark-bg: #100f1d;
     --light-bg: #1a1333;
-    --card-bg: #1e1938;
+    --card-bg: #17152a;
     --text-dark: #f3f4f6;
     --text-light: #d1d5db;
-    --border-color: #4c1d95;
+    --border-color: #48415e;
     --success-color: #34d399;
     --warning-color: #fbbf24;
     --danger-color: #f87171;
@@ -38,7 +39,8 @@ body {
     left: 0;
     width: 100%;
     height: 100%;
-    background: linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #4c1d95 100%);
+    background: radial-gradient(ellipse at 12% 0, #332758, transparent 58%),
+                radial-gradient(ellipse at 100% 25%, #152b37, transparent 48%);
     opacity: 1;
     z-index: -1;
 }
@@ -55,32 +57,123 @@ body {
     }
 }
 
-/* Page Title */
-.page-title {
-    text-align: center;
-    margin-bottom: 2rem;
+.masthead, .preferences, .quick-filters {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .5rem;
 }
 
-.page-title h1 {
+.masthead {
+    justify-content: space-between;
+    padding: 1.3rem 0;
+}
+
+.masthead h1 {
     font-family: 'Poppins', sans-serif;
-    font-size: 3rem;
+    font-size: clamp(1.25rem, 3vw, 2rem);
     font-weight: 800;
-    color: white;
-    margin-bottom: 0.5rem;
-    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
-    letter-spacing: -0.02em;
+    letter-spacing: -.045em;
 }
 
-.page-title .stats {
-    color: rgba(255, 255, 255, 0.9);
-    font-size: 1rem;
-    font-weight: 500;
-    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+.masthead h1 span:last-child {
+    color: var(--primary-color);
 }
 
-.page-title .stats span {
-    font-weight: 700;
-    color: white;
+.languages {
+    display: flex;
+    padding: 3px;
+    gap: 2px;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    background: var(--card-bg);
+}
+
+.languages button {
+    min-width: 44px;
+    min-height: 40px;
+    font: 600 .85rem Inter, sans-serif;
+    color: var(--text-light);
+    background: transparent;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.languages [aria-pressed="true"] {
+    color: var(--dark-bg);
+    background: var(--primary-color);
+}
+
+#warsawClock {
+    margin-left: auto;
+    margin-right: .75rem;
+}
+
+@media (max-width: 600px) {
+    #warsawClock {
+        order: 3;
+        flex-basis: 100%;
+        margin: 0;
+    }
+    .masthead h1 {
+        font-size: clamp(1rem, 5vw, 1.25rem);
+    }
+}
+
+#warsawClock, .filter-hint, .preferences, #storageNotice {
+    color: #d7d3e7;
+    font-size: .85rem;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+}
+
+.filter-hint:not(:empty) {
+    margin-bottom: .8rem;
+}
+
+.preferences {
+    margin-top: .8rem;
+}
+
+.quick-filters button, .preferences button, .load-more {
+    background: #302c49;
+    color: var(--text-dark);
+    border: 1px solid #57506e;
+    border-radius: 24px;
+    padding: .55rem 1.1rem;
+    font: 600 .9rem Inter, sans-serif;
+    min-height: 44px;
+    cursor: pointer;
+}
+
+.quick-filters button:hover, .preferences button:hover, .load-more:hover {
+    border-color: var(--primary-color);
+}
+
+.quick-filters button[aria-pressed="true"] {
+    color: #191129;
+    background: var(--primary-color);
+}
+
+#freeOnly {
+    color: #84f5ca;
+    border-color: #448673;
+}
+
+#freeOnly[aria-pressed="true"] {
+    color: #07291c;
+    background: #79e8be;
+}
+
+button:disabled {
+    opacity: .55;
+    cursor: default;
+}
+
+:focus-visible {
+    outline: 3px solid #81e4d1;
+    outline-offset: 2px;
 }
 
 /* Main Content */
@@ -104,59 +197,62 @@ main {
 
 /* Controls */
 .controls {
-    margin-bottom: 2rem;
+    margin-bottom: 1rem;
 }
 
 .search-bar {
     margin-bottom: 1.5rem;
 }
 
-.filter-search {
-    flex: 2;
-    min-width: 300px;
-}
-
-.filter-search input {
+.filter-search input, .venue-picker input {
     width: 100%;
-    padding: 1rem 1.5rem;
+    padding: .75rem 1rem;
     font-size: 1rem;
-    border: 2px solid var(--border-color);
-    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
     background: var(--card-bg);
     color: var(--text-dark);
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     font-family: 'Inter', sans-serif;
 }
 
-.filter-search input::placeholder {
+.filter-search input::placeholder, .venue-picker input::placeholder {
     color: var(--text-light);
     font-weight: 400;
 }
 
-.filter-search input:focus {
+.filter-search input:focus, .venue-picker input:focus {
     outline: none;
     border-color: var(--primary-color);
     box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.3);
 }
 
 .filters {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: 1.6fr 1.2fr 1fr 1fr;
     gap: 1rem;
 }
 
-.filters:not(.more-filters .filters) {
-    margin-bottom: 1rem;
+.filters-container > .filters {
+    margin-bottom: .8rem;
 }
 
-.filters .filter-group:not(.filter-search):not(.filter-venues):not(.custom-date-inputs) {
-    flex: 1;
-    min-width: 200px;
+.filter-group, .date-input-wrapper, .filter-group input, .filter-group select {
+    min-width: 0;
+    max-width: 100%;
 }
 
-.filters .filter-venues {
-    flex: 1 1 100%;
-    min-width: 100%;
+.filter-group input, .filter-group select {
+    height: 46px;
+}
+
+.venue-pills:empty, .genre-pills:empty {
+    display: none;
+}
+
+.venue-pill, .genre-pill {
+    overflow-wrap: anywhere;
+    max-width: 100%;
 }
 
 /* Basket Mode Indicator */
@@ -212,18 +308,22 @@ main {
 }
 
 .filters-container {
-    background: rgba(30, 25, 56, 0.95);
+    position: relative;
+    z-index: 110;
+    background: rgb(31 29 51 / 94%);
     backdrop-filter: blur(10px);
     border-radius: 16px;
     padding: 1.5rem;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1rem;
     box-shadow: var(--shadow-lg);
     border: 1px solid rgba(167, 139, 250, 0.2);
 }
 
 .filters-header {
     display: flex;
-    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: .5rem;
+    justify-content: space-between;
     align-items: center;
     margin-bottom: 1rem;
 }
@@ -263,7 +363,7 @@ main {
     align-items: center;
     justify-content: center;
     gap: 0.5rem;
-    margin-bottom: 0.5rem;
+    min-height: 44px;
 }
 
 .more-filters-toggle:hover {
@@ -351,6 +451,7 @@ main {
 }
 
 .custom-date-inputs {
+    grid-column: 1 / -1;
     flex-direction: row;
     gap: 0.75rem;
     flex: 100%;
@@ -372,7 +473,7 @@ main {
 
 /* Content View Wrapper */
 .content-view-wrapper {
-    margin-top: 1.5rem;
+    margin-top: 1rem;
 }
 
 /* View Controls Bar */
@@ -386,18 +487,13 @@ main {
 
 /* Results Count */
 .results-overlay {
-    background: rgba(30, 25, 56, 0.95);
-    backdrop-filter: blur(10px);
-    padding: 0.4rem 0.8rem;
-    border-radius: 8px;
-    box-shadow: var(--shadow-sm);
-    border: 1px solid rgba(167, 139, 250, 0.3);
+    min-width: 0;
 }
 
 .results-overlay p {
     font-weight: 600;
     color: var(--text-dark);
-    font-size: 0.8rem;
+    font-size: .95rem;
     margin: 0;
 }
 
@@ -435,7 +531,7 @@ main {
 
 .view-toggle-overlay button.active {
     background: var(--primary-color);
-    color: white;
+    color: #171429;
     box-shadow: var(--shadow-sm);
 }
 
@@ -446,41 +542,44 @@ main {
 /* Concert Cards */
 .concerts-list {
     display: grid;
-    gap: 1rem;
+    grid-template-columns: minmax(0, 1fr);
+    gap: .75rem;
 }
 
-/* Today's Concerts Wrapper */
-.today-concerts-wrapper {
-    border: 3px solid #f87171;
-    border-radius: 16px;
-    padding: 1.5rem;
-    margin-bottom: 2rem;
-    background: linear-gradient(135deg, rgba(248, 113, 113, 0.15), rgba(239, 68, 68, 0.15));
-    box-shadow: 0 0 20px rgba(248, 113, 113, 0.3);
+.day-heading {
+    font: 600 1.05rem Inter, sans-serif;
+    margin-top: .6rem;
+    color: #e2ddff;
 }
 
-.today-concerts-title {
-    font-family: 'Poppins', sans-serif;
-    font-size: 1.5rem;
-    font-weight: 800;
-    color: #fca5a5;
-    margin: 0 0 1rem 0;
-    padding-bottom: 0.75rem;
-    border-bottom: 2px solid #f87171;
+details summary {
+    background: #282741;
+    border-radius: 10px;
+    padding: .85rem 1rem;
+    font-size: .9rem;
+    font-weight: 600;
+    color: #b7dcff;
+    cursor: pointer;
+}
+
+details .concert-card, .calendar-events .concert-card {
+    margin-top: .75rem;
+}
+
+.type-label {
+    color: var(--primary-color);
+    font-size: .7rem;
+    letter-spacing: .09em;
+    font-weight: 600;
     text-transform: uppercase;
-    letter-spacing: 0.05em;
-}
-
-.today-concerts-grid {
-    display: grid;
-    gap: 1rem;
+    margin-bottom: .2rem;
 }
 
 .concert-card {
     position: relative;
     z-index: 1;
-    background: rgba(30, 25, 56, 0.95);
-    backdrop-filter: blur(10px);
+    background: #201e34;
+    overflow-wrap: anywhere;
     border-radius: 12px;
     padding: 1rem;
     box-shadow: var(--shadow-md);
@@ -490,8 +589,7 @@ main {
 }
 
 .concert-card:hover {
-    transform: translateY(-4px);
-    box-shadow: var(--shadow-xl);
+    background: #28253f;
     z-index: 2;
 }
 
@@ -510,7 +608,7 @@ main {
 
 .concert-header {
     display: grid;
-    grid-template-columns: auto 1fr auto;
+    grid-template-columns: minmax(0, 1fr) minmax(235px, 30%);
     gap: 1rem;
     align-items: start;
 }
@@ -543,6 +641,7 @@ main {
 
 .concert-title {
     flex: 1;
+    min-width: 0;
 }
 
 .concert-title h3 {
@@ -567,8 +666,10 @@ main {
 
 .concert-date {
     text-align: center;
-    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-    color: white;
+    background: #393250;
+    border: 1px solid #564e72;
+    color: #ece8ff;
+    font-family: inherit;
     padding: 0.6rem 0.75rem;
     border-radius: 10px;
     font-weight: 700;
@@ -624,8 +725,9 @@ main {
 }
 
 .genre-tag {
-    background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
-    color: white;
+    background: #302d49;
+    border: 1px solid #514966;
+    color: #dfdcf4;
     padding: 0.25rem 0.7rem;
     border-radius: 20px;
     font-size: 0.75rem;
@@ -721,6 +823,12 @@ main {
 }
 
 .venue-link {
+    background: transparent;
+    border: none;
+    text-align: left;
+    font: inherit;
+    overflow-wrap: anywhere;
+    max-width: 100%;
     color: var(--secondary-color);
     font-weight: 600;
     text-decoration: none;
@@ -788,7 +896,7 @@ main {
 .concert-link {
     padding: 0.4rem 1rem;
     background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-    color: white;
+    color: #211532;
     text-decoration: none;
     border-radius: 8px;
     font-weight: 600;
@@ -962,7 +1070,7 @@ main {
 
 .calendar-grid {
     display: grid;
-    grid-template-columns: repeat(7, 1fr);
+    grid-template-columns: repeat(7, minmax(0, 1fr));
     gap: 1px;
     background: var(--border-color);
     border: 1px solid var(--border-color);
@@ -1071,11 +1179,10 @@ main {
 }
 
 .calendar-events {
-    max-height: 500px;
-    overflow-y: auto;
+    overflow-wrap: anywhere;
 }
 
-.calendar-events h3 {
+.calendar-events > h3 {
     color: var(--text-dark);
     margin-bottom: 1rem;
     padding-bottom: 0.5rem;
@@ -1088,7 +1195,7 @@ main {
     border: 1px solid rgba(167, 139, 250, 0.2);
     border-radius: 16px;
     padding: 0;
-    overflow: hidden;
+    overflow: visible;
 }
 
 .map-controls {
@@ -1394,7 +1501,7 @@ main {
 }
 
 .basket-content {
-    max-height: 400px;
+    max-height: min(400px, 65dvh);
     display: flex;
     flex-direction: column;
 }
@@ -1568,13 +1675,57 @@ footer p {
 }
 
 /* Responsive Design */
-@media (max-width: 768px) {
-    .page-title h1 {
-        font-size: 2rem;
-    }
-    
+@media (max-width: 920px) {
     .filters {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: .7rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .masthead {
+        padding: .8rem 0;
+    }
+
+    #warsawClock {
+        font-size: .73rem;
+    }
+
+    .filters-container, .calendar-container {
+        padding: .85rem;
+    }
+
+    .quick-filters {
+        gap: .4rem;
+        flex: 1 0 100%;
+    }
+
+    .quick-filters button {
+        flex: 1 0 auto;
+        font-size: .85rem;
+        padding: .45rem .7rem;
+    }
+
+    .filter-group label {
+        font-size: .8rem;
+        margin-bottom: .2rem;
+    }
+
+    .filter-group select, .filter-group input[type="date"], .filter-group input[type="search"] {
+        padding: .45rem;
+        font-size: 16px;
+    }
+
+    .custom-date-inputs {
+        flex-wrap: wrap;
+    }
+
+    .date-input-wrapper {
+        flex-basis: 130px;
+    }
+
+    .date-input-wrapper input {
+        width: 100%;
     }
     
     .concert-card {
@@ -1582,20 +1733,20 @@ footer p {
     }
 
     .concert-header {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 0.75rem;
     }
     
     .concert-left {
-        flex-direction: column;
-        gap: 0.75rem;
+        gap: .6rem;
         width: 100%;
     }
     
     .concert-date {
         align-self: flex-start;
-        min-width: 60px;
-        padding: 0.5rem 0.6rem;
+        min-width: 52px;
+        padding: .55rem .35rem;
+        flex-shrink: 0;
     }
     
     .concert-date .day {
@@ -1625,11 +1776,13 @@ footer p {
     .concert-right {
         width: 100%;
         align-items: stretch;
+        flex-direction: column-reverse;
     }
     
     .concert-actions {
         width: 100%;
-        flex-direction: column;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     
     .concert-link,
@@ -1637,6 +1790,9 @@ footer p {
     .add-to-calendar-btn {
         text-align: center;
         width: 100%;
+        display: flex;
+        align-items: center;
+        min-height: 44px;
         justify-content: center;
     }
 
@@ -1646,8 +1802,12 @@ footer p {
 
     .event-actions-menu {
         left: 0;
-        right: 0;
-        min-width: 0;
+        right: auto;
+        min-width: 190px;
+    }
+
+    .event-action-item {
+        min-height: 44px;
     }
     
     .concert-genres {
@@ -1670,25 +1830,46 @@ footer p {
 
     .calendar-day {
         min-height: 60px;
-        padding: 0.5rem;
+        padding: .3rem 0;
+        text-align: center;
+    }
+
+    .calendar-day-header {
+        font-size: .7rem;
+        padding: .6rem 0;
+    }
+
+    .calendar-day-events span, .view-toggle-overlay .button-icon {
+        display: none;
+    }
+
+    .calendar-header h2 {
+        font-size: 1.15rem;
+    }
+
+    .calendar-events > div:first-child {
+        flex-wrap: wrap;
+        gap: .5rem;
     }
     
     .view-controls-bar {
-        flex-direction: column;
-        gap: 0.5rem;
+        gap: .4rem;
+        flex-wrap: wrap;
     }
     
-    .results-overlay {
-        font-size: 0.75rem;
-        padding: 0.3rem 0.6rem;
+    .results-overlay p {
+        font-size: .8rem;
     }
     
-    .view-toggle-overlay button span:not(.button-icon) {
-        display: none;
+    .view-toggle-overlay {
+        padding: .15rem;
+        gap: 0;
     }
     
     .view-toggle-overlay button {
-        padding: 0.4rem 0.6rem;
+        padding: .35rem .55rem;
+        font-size: .8rem;
+        min-height: 42px;
     }
     
     .basket-panel {
@@ -1698,7 +1879,7 @@ footer p {
     }
     
     .basket-actions {
-        flex-direction: column;
+        flex-wrap: wrap;
     }
     
     .basket-mode-indicator {
@@ -1718,13 +1899,11 @@ footer p {
     }
     
     .map-date-scroller {
-        flex-direction: column;
-        align-items: stretch;
         gap: 0.5rem;
     }
     
     .map-date-nav {
-        width: 100%;
+        flex: 0 0 40px;
     }
     
     .map-date-options {
@@ -1733,7 +1912,7 @@ footer p {
     
     .map-date-preset {
         font-size: 0.75rem;
-        padding: 0.3rem 0.6rem;
+        padding: 0.5rem 0.6rem;
     }
     
     .map {
@@ -1995,8 +2174,53 @@ footer p {
     transform: scale(1.1);
 }
 
-.venue-select {
-    width: 100%;
+.venue-picker {
+    position: relative;
+}
+
+.venue-menu {
+    position: absolute;
+    z-index: 1;
+    top: calc(100% + .35rem);
+    left: 0;
+    width: max(100%, 20rem);
+    max-height: min(18rem, 38dvh);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    border-radius: 10px;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-lg);
+    padding: .25rem;
+}
+
+.venue-menu [role="option"], #venueEmpty {
+    padding: .65rem .75rem;
+    min-height: 44px;
+    font-size: .9rem;
+    overflow-wrap: anywhere;
+    border-radius: 7px;
+}
+
+.venue-menu [role="option"] {
+    cursor: pointer;
+}
+
+.venue-menu [aria-selected="false"]:hover {
+    background: #393250;
+}
+
+.venue-menu [aria-selected="true"] {
+    background: var(--primary-color);
+    color: var(--dark-bg);
+}
+
+@media (max-width: 920px) {
+    .venue-menu {
+        left: auto;
+        right: 0;
+        width: max(100%, min(21rem, calc(100vw - 4rem)));
+    }
 }
 
 /* Mobile responsive styles for venue modal */

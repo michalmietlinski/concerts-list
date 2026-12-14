@@ -1078,7 +1078,7 @@ window.HYDROZAGADKA_DATA = {
       "name": "5-lecie Vocalis – laboratorium głosu | Zimowy Koncert Vocalis",
       "tour": "5-lecie Vocalis – laboratorium głosu | Zimowy Koncert Vocalis",
       "date": "2026-12-16",
-      "time": "20:00",
+      "time": "19:00",
       "venue": "Klub Hydrozagadka",
       "genre": [
         "Live",
@@ -1313,7 +1313,7 @@ window.HYDROZAGADKA_DATA = {
       "name": "💧 Kartky – SKUP ŁEZ TOUR 💧",
       "tour": "💧 Kartky – SKUP ŁEZ TOUR 💧",
       "date": "2027-02-13",
-      "time": "20:00",
+      "time": "19:00",
       "venue": "Klub Hydrozagadka",
       "genre": [
         "Live",
@@ -1526,6 +1526,25 @@ window.HYDROZAGADKA_DATA = {
       "organizerWebsite": "https://www.ebilet.pl/miejsce/klub-hydrozagadka"
     },
     {
+      "id": 86,
+      "name": "X20 TOUR - Dwa Sławy",
+      "addedOn": "2026-12-14",
+      "date": "2027-03-13",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/dwa-slawy?city=Warszawa",
+      "organizer": "Revolume Sp. z o.o."
+    },
+    {
       "id": 63,
       "name": "NICE 2 MIÜ 2027",
       "tour": "NICE 2 MIÜ 2027",
@@ -1625,6 +1644,25 @@ window.HYDROZAGADKA_DATA = {
       "organizerWebsite": "https://www.klubhydrozagadka.com/"
     },
     {
+      "id": 87,
+      "name": "Asster – Central Tour 2027",
+      "addedOn": "2026-12-14",
+      "date": "2027-04-03",
+      "time": "20:00",
+      "venue": "Klub Hydrozagadka",
+      "genre": [
+        "Hip-Hop",
+        "Rap"
+      ],
+      "status": "on_sale",
+      "tags": [
+        "klub-hydrozagadka",
+        "ebilet"
+      ],
+      "url": "https://www.ebilet.pl/muzyka/hip-hop-rap/asster?city=Warszawa",
+      "organizer": "Revolume Sp. z o.o."
+    },
+    {
       "id": 78,
       "name": "Flower Face",
       "tour": "Flower Face",
@@ -1649,7 +1687,7 @@ window.HYDROZAGADKA_DATA = {
       "name": "TRAMHAUS",
       "tour": "TRAMHAUS",
       "date": "2027-04-15",
-      "time": "20:00",
+      "time": "19:00",
       "venue": "Klub Hydrozagadka",
       "genre": [
         "Live",
