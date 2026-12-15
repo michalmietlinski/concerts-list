@@ -261,56 +261,38 @@ function getGoogleCalendarUrl(concert) {
 // Initialize the application
 async function init() {
     setupLanguage();
-    await loadAllConcerts();
+    if (!await loadAllConcerts()) return;
     picks = readPicks();
     deserializeFiltersFromURL();
     deserializeBasketFromURL();
     setupEventListeners();
     applyFilters();
+    document.documentElement.classList.add('interactive');
     updateClock();
     setInterval(updateClock, 30000);
     document.addEventListener('visibilitychange', updateClock);
 }
 
-// Load concerts from data loader
+// The offline HTML build and the browser use the same records and ordering.
+function prepareEvents(datasets) {
+    const events = datasets.flatMap(({venue, concerts}) =>
+        expandMultiDayConcerts(concerts.map(row => normalizeEvent(row, venue))));
+    return events.sort((a, b) => a.date.localeCompare(b.date) ||
+        (a.time || '99').localeCompare(b.time || '99'));
+}
+
 async function loadAllConcerts() {
     try {
-        console.log('Loading concert data...');
-        
-        // Use the data loader function
         const results = await loadConcertData();
-        
-        console.log('Loaded data:', results);
-        
-        allConcerts = [];
-        allVenues = [];
-        results.forEach((data) => {
-            if (data && data.venue) {
-                // Store full venue information
-                allVenues.push(data.venue);
-                
-                if (data.concerts && data.concerts.length > 0) {
-                    console.log(`Loading ${data.concerts.length} concerts from ${data.venue.name}`);
-                    // Add venue information to each concert
-                    const concerts = data.concerts.map(row => normalizeEvent(row, data.venue));
-                    allConcerts.push(...expandMultiDayConcerts(concerts));
-                } else {
-                    console.log(`No concerts loaded from ${data.venue.name}`);
-                }
-            }
-        });
-
-        console.log(`Total concerts loaded: ${allConcerts.length}`);
-
-        // Sort concerts by date
-        allConcerts.sort((a, b) => a.date.localeCompare(b.date) ||
-            (a.time || '99').localeCompare(b.time || '99'));
-        
+        if (!results.length) throw new Error('No venue data loaded');
+        allConcerts = prepareEvents(results);
+        allVenues = results.map(data => data.venue);
         populateFilters();
-        
+        return true;
     } catch (error) {
         console.error('Error loading concerts:', error);
-        showError();
+        if (!document.getElementById('listView').querySelector('article')) showError();
+        return false;
     }
 }
 
@@ -579,6 +561,40 @@ function replaceQuery(params) {
     }
 }
 
+// Keep a listing's default filters implicit in its path. A cleared preset
+// must survive reloads without changing the base directory on file://.
+function listingDefaults() {
+    return new URLSearchParams(document.body?.dataset.filters);
+}
+
+function listingParams(search) {
+    const params = new URLSearchParams(search);
+    if (!params.has('basket') && !params.has('reset')) {
+        for (const [key, value] of listingDefaults()) {
+            if (!params.has(key)) params.set(key, value);
+        }
+    }
+    return params;
+}
+
+function compactListingParams(params) {
+    const defaults = listingDefaults();
+    params.delete('reset');
+    const matches = !params.has('basket') && [...defaults].every(([key, value]) =>
+        params.getAll(key).length === 1 && params.get(key) === value);
+    if (matches) {
+        for (const key of defaults.keys()) params.delete(key);
+    } else if (defaults.size && !params.has('basket')) {
+        params.set('reset', '1');
+    }
+    if (document.body?.dataset.titlePl) {
+        const heading = document.getElementById('pageHeading');
+        heading.textContent = matches ? heading.dataset[language] : tr('Events', 'Wydarzenia');
+        document.title = matches ? tr(document.body.dataset.titleEn, document.body.dataset.titlePl)
+            : tr('Warsaw Events', 'Wydarzenia w Warszawie');
+    }
+}
+
 // Serialize filters to URL
 function serializeFiltersToURL() {
     const params = new URLSearchParams(window.location.search);
@@ -610,13 +626,14 @@ function serializeFiltersToURL() {
         params.set('duration', durationFilter); // all | multi
     }
     if (currentView !== 'list') params.set('view', currentView);
-    
+
+    compactListingParams(params);
     replaceQuery(params);
 }
 
 // Deserialize filters from URL
 function deserializeFiltersFromURL() {
-    const params = new URLSearchParams(window.location.search);
+    const params = listingParams(window.location.search);
     
     const searchInput = params.get('search');
     // Accept legacy comma lists, but keep commas in actual venue names.
@@ -672,6 +689,13 @@ function viewAllEventsOnDate(dateStr) {
     selectDate('custom', dateStr);
 }
 
+function homeURL(params) {
+    const root = document.body?.dataset.root || './';
+    const url = new URL(root + (window.location.protocol === 'file:' ? 'index.html' : ''), window.location.href);
+    url.search = params.toString();
+    return url;
+}
+
 // Open events in new tab with date filter
 function openInNewTab(dateStr) {
     const params = new URLSearchParams();
@@ -680,8 +704,7 @@ function openInNewTab(dateStr) {
     params.set('to', dateStr);
     params.set('view', 'list');
     
-    const url = `${window.location.pathname}?${params.toString()}`;
-    window.open(url, '_blank');
+    window.open(homeURL(params).href, '_blank');
 }
 
 // Filter by venue (quick filter from card click) - Show modal
@@ -752,8 +775,7 @@ function filterByVenue(venueName) {
         const params = new URLSearchParams();
         params.set('venue', venueName);
         params.set('view', 'list');
-        const url = `${window.location.pathname}?${params.toString()}`;
-        window.open(url, '_blank');
+        window.open(homeURL(params).href, '_blank');
     });
     
     // Cancel
@@ -814,8 +836,7 @@ function filterByGenre(genre) {
         const params = new URLSearchParams();
         params.set('genre', genre);
         params.set('view', 'list');
-        const url = `${window.location.pathname}?${params.toString()}`;
-        window.open(url, '_blank');
+        window.open(homeURL(params).href, '_blank');
     });
     
     // Cancel
@@ -1001,6 +1022,17 @@ function clearAllFilters() {
     selectDate('');
 }
 
+// Shared by the static generator and the live filter controls.
+function matchesListing(concert, {range, free, type, venues, duration}) {
+    if (!overlaps(concert, range)) return false;
+    if (free && !concert.free) return false;
+    if (type && concert.type !== type) return false;
+    if (venues.length && !venues.includes(concert.venueName)) return false;
+    return !duration || duration === 'all' ||
+        (duration === 'singular' && !concert.multiDay) ||
+        (duration === 'multi' && concert.multiDay);
+}
+
 // Apply all filters
 function applyFilters() {
     const searchTerm = document.getElementById('searchInput').value.toLowerCase();
@@ -1014,17 +1046,16 @@ function applyFilters() {
         selectedCalendarDate = range.from === range.to ? currentDate : null;
     }
     activeRange = range;
+    const listing = {range, free: freeOnly, type: typeFilter, venues: selectedVenues, duration: durationFilter};
     const recent = formatLocalDate(addLocalDays(parseLocalDate(clock.date), -6));
     const isNew = event => event.addedOn >= recent && event.addedOn <= clock.date;
     document.getElementById('newOnly').hidden = !newOnly &&
         !allConcerts.some(c => isNew(c) && overlaps(c, { from: clock.date }));
     filteredConcerts = allConcerts.filter(concert => {
-        if (!overlaps(concert, range)) return false;
+        if (!matchesListing(concert, listing)) return false;
         if (dateFilter === 'tonight' && (!concert.time || concert.time < '18:00' ||
             concert.time < clock.time || concert.status === 'cancelled')) return false;
-        if (freeOnly && !concert.free) return false;
         if (newOnly && !isNew(concert)) return false;
-        if (typeFilter && concert.type !== typeFilter) return false;
         
         // Basket mode: only show selected concerts
         if (isBasketMode) {
@@ -1045,10 +1076,6 @@ function applyFilters() {
             (concert.venue && concert.venue.toLowerCase().includes(searchTerm)) ||
             (concert.supportActs && concert.supportActs.some(a => a.toLowerCase().includes(searchTerm)));
 
-        // Venue filter (match if concert is at ANY of the selected venues)
-        const venueMatch = selectedVenues.length === 0 ||
-            selectedVenues.includes(concert.venueName);
-
         // Genre filter (match if concert has ANY of the selected genres)
         const genreMatch = selectedGenres.length === 0 ||
             (concert.genre && concert.genre.some(g => selectedGenres.includes(g)));
@@ -1056,14 +1083,7 @@ function applyFilters() {
         // Status filter
         const statusMatch = !statusFilter || concert.status === statusFilter;
 
-        // Duration filter (singular vs multi-day); "all" / "" = no duration filter
-        const durationMatch =
-            !durationFilter ||
-            durationFilter === 'all' ||
-            (durationFilter === 'singular' && !concert.multiDay) ||
-            (durationFilter === 'multi' && concert.multiDay);
-
-        return searchMatch && venueMatch && genreMatch && statusMatch && durationMatch;
+        return searchMatch && genreMatch && statusMatch;
     });
 
     updateControls();
@@ -1216,6 +1236,23 @@ function switchView(view, shouldRender = true) {
     }
 }
 
+// Compact, linked entries for the HTML build and the not-yet-expanded list.
+function compactCard(event) {
+    const name = escapeHtml(event.name);
+    const link = /^https?:\/\//i.test(event.url) ? `<a href="${escapeHtml(event.url)}">${name}</a>` : name;
+    const date = event.ongoing ? event.endDate : event.date;
+    const info = [
+        `${event.ongoing ? tr('Until ', 'Do ') : ''}<time datetime="${date}">${date}</time>`,
+        !event.ongoing && concertTime(event),
+        escapeHtml(event.venue || event.venueName),
+        event.free ? tr('Free', 'Wstęp wolny') : escapeHtml(event.priceFrom),
+        escapeHtml(admissionInfo(event)),
+        event.status === 'cancelled' && tr('Cancelled', 'Odwołane'),
+        event.status === 'sold_out' && tr('Sold out', 'Wyprzedane')
+    ].filter(Boolean).join(' · ');
+    return `<article class="concert-card${event.free ? ' free-entry' : ''}" data-id="${escapeHtml(getConcertId(event))}"><h3>${link}</h3><p>${info}</p></article>`;
+}
+
 // Render concerts list
 function renderConcertsList(limit = 60) {
     const container = document.getElementById('listView');
@@ -1232,7 +1269,7 @@ function renderConcertsList(limit = 60) {
 
     const ongoing = filteredConcerts.filter(c => c.ongoing).sort((a, b) => a.endDate.localeCompare(b.endDate));
     const scheduled = filteredConcerts.filter(c => !c.ongoing);
-    const expand = !scheduled.length || ongoing.length <= 3 || container.querySelector('details[open]');
+    const expand = !scheduled.length || ongoing.length <= 3 || container.querySelector('.ongoing-group[open]');
     let html = ongoing.length ? `
         <details class="ongoing-group" ${expand ? 'open' : ''}>
             <summary>${tr('Ongoing events', 'Wydarzenia trwające')} (${ongoing.length}) · ${tr('Check opening hours', 'Sprawdź godziny otwarcia')}</summary>
@@ -1250,7 +1287,11 @@ function renderConcertsList(limit = 60) {
         html += createConcertCard(event);
     }
     if (scheduled.length > limit) {
-        html += `<button class="load-more" onclick="renderConcertsList(${limit + 60})">${tr('Show more', 'Pokaż więcej')} · ${tr('Remaining', 'Pozostało')}: ${scheduled.length - limit}</button>`;
+        // Keep every result in the DOM even before the visitor requests more interactive cards.
+        html += `<details class="more-events" ontoggle="if (this.open) renderConcertsList(${limit + 60})">
+            <summary class="load-more">${tr('Show more', 'Pokaż więcej')} · ${tr('Remaining', 'Pozostało')}: ${scheduled.length - limit}</summary>
+            ${scheduled.slice(limit).map(compactCard).join('')}
+        </details>`;
     }
     container.innerHTML = html;
 }
@@ -1308,7 +1349,7 @@ function createConcertCard(concert, dayToShow = displayDay(concert)) {
         : '';
 
     return `
-        <div class="${cardClass}${concert.free ? ' free-entry' : ''}${concert.ongoing ? ' ongoing-entry' : ''}">
+        <div class="${cardClass}${concert.free ? ' free-entry' : ''}${concert.ongoing ? ' ongoing-entry' : ''}" data-id="${escapeHtml(concertId)}">
             <div class="concert-header">
                 <div class="concert-left">
                     <button class="concert-date clickable" onclick="filterByDate('${dateStr}')" title="${tr('Filter by','Filtruj według daty')} ${dateStr}">
@@ -1540,8 +1581,7 @@ function deserializeBasketFromURL() {
 }
 
 async function shareBasket() {
-    const url = new URL(window.location.href);
-    url.search = new URLSearchParams({ basket: compactBasket() });
+    const url = homeURL(new URLSearchParams({ basket: compactBasket() }));
     try {
         await navigator.clipboard.writeText(url.href);
         const btn = document.getElementById('shareBasketBtn');
@@ -1990,9 +2030,8 @@ function showError() {
     `;
 }
 
-// Initialize when DOM is ready
-if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
-} else {
-    init();
+// The local static build loads these functions without a DOM.
+if (typeof document !== 'undefined') {
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+    else init();
 }

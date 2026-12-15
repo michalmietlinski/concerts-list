@@ -294,9 +294,10 @@ async function loadConcertData() {
         'inne-warszawa.json'
     ];
     
+    const root = window.document?.body?.dataset.root || '';
     for (const file of jsonFiles) {
         try {
-            const response = await fetch(file);
+            const response = await fetch(root + file);
             if (response.ok) {
                 const data = await response.json();
                 console.log(`Fetched ${file}`);

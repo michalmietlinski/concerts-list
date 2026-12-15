@@ -1,0 +1,8 @@
+{
+  "name": "concerts-list",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs --check"
+  }
+}

@@ -80,6 +80,45 @@ body {
     color: var(--primary-color);
 }
 
+/* The generated listings stay usable while scripts load or if JS is disabled. */
+html:not(.interactive) :is(.controls, .languages, .view-toggle-overlay, #basketPanel) {
+    display: none;
+}
+
+.masthead h1 a, article.concert-card a {
+    color: inherit;
+    text-decoration: none;
+}
+
+article.concert-card p {
+    color: var(--text-light);
+    font-size: .9rem;
+}
+
+.browse-link, .directory a {
+    color: var(--primary-color);
+    font-size: .9rem;
+    text-decoration: none;
+    padding: .55rem .25rem;
+}
+
+.directory > div, .directory details div {
+    display: flex;
+    justify-content: center;
+    gap: .25rem 1rem;
+    flex-wrap: wrap;
+}
+
+.directory details {
+    margin: .75rem auto;
+}
+
+.directory [aria-current], .masthead a:hover, .directory a:hover, article.concert-card a:hover {
+    text-decoration: underline;
+    text-underline-offset: .2em;
+    color: var(--text-dark);
+}
+
 .languages {
     display: flex;
     padding: 3px;
