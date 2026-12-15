@@ -14,7 +14,26 @@ A beautiful, interactive concert calendar for Warsaw venues.
 ## Quick Start
 
 ### Option 1: Open Directly (Easiest)
-Simply open `index.html` in your web browser. The concert data is embedded in JavaScript files to work around CORS restrictions.
+Open `index.html` or any generated listing in `miejsca/` or `wydarzenia/`.
+The HTML contains dates, venues and links without JavaScript. With JavaScript,
+the same page gets live filters, calendar, language selection and basket.
+
+### Rebuild the static site
+Use Node.js 20+ from the project root. No `npm install`, network access, or server is needed.
+
+```bash
+npm run build   # generate HTML and sitemap.xml using today's date in Warsaw
+npm run check   # verify the generated files are current without modifying them
+```
+
+Edit `_templates/index.html` rather than the generated pages. `build.mjs` uses the
+public `*-data.js` files and the same event and date functions as the browser.
+Rebuild after data or template changes, and before publishing to roll over
+date-sensitive listings (e.g. the weekend). The live interface recalculates dates
+on opening the page, but HTML snapshots stay at the last build date.
+Commit the regenerated `index.html`, `miejsca/`, `wydarzenia/` and `sitemap.xml`
+along with source changes. Only nonempty pages are linked. A rebuild removes
+obsolete generated listings, never historical event data.
 
 ### Option 2: Local Development Server (Recommended)
 For the best experience, run a local web server:
@@ -148,7 +167,7 @@ echo ";" | Add-Content venue-name-data.js
 powershell "echo 'window.VENUE_NAME_DATA = ' > venue-name-data.js; Get-Content venue-name.json | Add-Content venue-name-data.js; echo ';' | Add-Content venue-name-data.js"
 ```
 
-Then update two files:
+Then update the following:
 
 1. **data-loader.js** - Add your venue data variable:
 ```javascript
@@ -158,12 +177,13 @@ if (window.VENUE_NAME_DATA) {
 }
 ```
 
-2. **index.html** - Add the script tag before `data-loader.js`:
+2. **_templates/index.html** - Add the script tag before `data-loader.js`:
 ```html
-<script src="venue-name-data.js"></script>
+<script src="{{root}}venue-name-data.js"></script>
 ```
 
-That's it! The app will automatically merge and display concerts from all venues.
+3. **app.js** - Assign the venue a new, stable `VENUE_CODES` entry for basket links.
+4. Run `npm run build` and `npm run check`.
 
 ## JSON Structure
 
